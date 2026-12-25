@@ -1,0 +1,96 @@
+import type { BillingCycle } from "../lib/catalog";
+
+export interface ComparePair { slug: string; a: string; b: string; title: string; focus: string; }
+export interface BudgetScenario { slug: string; title: string; vehicles: number; deliveries: number; dispatchers: number; cycle: BillingCycle; summary: string; }
+export interface GuideMeta { slug: string; titleEn: string; titleZh: string; summaryEn: string; summaryZh: string; }
+
+export const COMPARE_PAIRS: ComparePair[] = [
+  { slug: "optimoroute-vs-upperinc", a: "optimoroute", b: "upperinc", title: "OptimoRoute vs Upper", focus: "Per-driver annual routing vs per-user tiered dispatch" },
+  { slug: "routific-vs-detrack", a: "routific", b: "detrack", title: "Routific vs Detrack", focus: "Flat order-tier delivery pricing vs per-driver POD seats" },
+  { slug: "optimoroute-vs-routific", a: "optimoroute", b: "routific", title: "OptimoRoute vs Routific", focus: "Driver-based cost scaling vs order-volume flat bands" },
+  { slug: "upperinc-vs-route4me", a: "upperinc", b: "route4me", title: "Upper vs Route4Me", focus: "Published route optimization tiers vs enterprise quotes" },
+  { slug: "spoke-vs-routific", a: "spoke", b: "routific", title: "Spoke vs Routific", focus: "Base fee plus $0.04/stop overage vs 1,000-order flat tiers" },
+  { slug: "shipday-vs-tookan", a: "shipday", b: "tookan", title: "Shipday vs Tookan", focus: "300/750 order tiers ($0.20 extra) vs 100-task free starter" },
+  { slug: "shipday-vs-detrack", a: "shipday", b: "detrack", title: "Shipday vs Detrack", focus: "Volume-based local delivery vs per-driver fleet tracking" },
+  { slug: "smartroutes-vs-optimoroute", a: "smartroutes", b: "optimoroute", title: "SmartRoutes vs OptimoRoute", focus: "Per-vehicle monthly tiers vs annual driver rates" },
+  { slug: "easyroutes-vs-detrack", a: "easyroutes", b: "detrack", title: "EasyRoutes vs Detrack", focus: "Shopify-friendly driver seats vs multi-dispatcher POD" },
+  { slug: "roadwarrior-vs-straightaway", a: "roadwarrior", b: "straightaway", title: "RoadWarrior vs Straightaway", focus: "Team base + driver fee vs solo $7.99/mo route planner" },
+  { slug: "route-savvy-vs-roadwarrior", a: "route-savvy", b: "roadwarrior", title: "RouteSavvy vs RoadWarrior", focus: "Flat $30/mo + setup vs $49 base + $20/driver" },
+  { slug: "zeo-vs-smartroutes", a: "zeo", b: "smartroutes", title: "Zeo vs SmartRoutes", focus: "Annual driver API bundle vs tiered vehicle plans" },
+  { slug: "onfleet-vs-shipday", a: "onfleet", b: "shipday", title: "Onfleet vs Shipday", focus: "Enterprise last-mile suite vs transparent order tiers" },
+  { slug: "onestepgps-vs-forcefleet", a: "onestepgps", b: "forcefleet", title: "One Step GPS vs Force Fleet", focus: "$13.95 no-contract GPS vs $10/$20 + hardware purchase" },
+  { slug: "onestepgps-vs-momentum-iot", a: "onestepgps", b: "momentum-iot", title: "One Step GPS vs Momentum IoT", focus: "Monthly flat vehicle rate vs annual $16/asset telematics" },
+  { slug: "forcefleet-vs-momentum-iot", a: "forcefleet", b: "momentum-iot", title: "Force Fleet vs Momentum IoT", focus: "Device upfront cost vs monthly asset-tracking rate" },
+  { slug: "samsara-vs-motive", a: "samsara", b: "motive", title: "Samsara vs Motive", focus: "Enterprise ELD telematics and safety camera quote checks" },
+  { slug: "geotab-vs-samsara", a: "geotab", b: "samsara", title: "Geotab vs Samsara", focus: "Partner-resold telematics vs direct fleet platform" },
+  { slug: "trucklogics-vs-roserocket", a: "trucklogics", b: "roserocket", title: "TruckLogics vs Rose Rocket", focus: "Small-carrier annual TMS vs modern broker TMS quotes" },
+  { slug: "stream-tech-vs-smartroutes", a: "stream-tech", b: "smartroutes", title: "Stream Logistics vs SmartRoutes", focus: "10-vehicle band ($65/mo) vs per-vehicle pricing" },
+  { slug: "stadia-maps-vs-geoapify", a: "stadia-maps", b: "geoapify", title: "Stadia Maps vs Geoapify", focus: "Routing API credit tiers vs monthly request-rate plans" },
+  { slug: "opendock-vs-datadocks", a: "opendock", b: "datadocks", title: "Opendock vs DataDocks", focus: "Warehouse dock appointment portals and quote factors" },
+  { slug: "goramp-vs-yardview", a: "goramp", b: "yardview", title: "GoRamp vs YardView", focus: "Dock booking workflows vs trailer yard visibility" },
+  { slug: "osrm-backend-vs-graphhopper-oss", a: "osrm-backend", b: "graphhopper-oss", title: "OSRM vs GraphHopper", focus: "BSD-2-Clause C++ routing vs Apache-2.0 Java engine" },
+  { slug: "vroom-oss-vs-or-tools", a: "vroom-oss", b: "or-tools", title: "VROOM vs Google OR-Tools", focus: "Fast C++ VRP machine vs broad Apache-2.0 solver suite" },
+  { slug: "pyvrp-vs-jsprit", a: "pyvrp", b: "jsprit", title: "PyVRP vs jsprit", focus: "MIT Python routing solver vs Apache-2.0 Java toolkit" },
+  { slug: "timefold-solver-vs-or-tools", a: "timefold-solver", b: "or-tools", title: "Timefold Solver vs OR-Tools", focus: "JVM constraint optimization vs multi-language OR toolkit" },
+  { slug: "traccar-oss-vs-dawarich", a: "traccar-oss", b: "dawarich", title: "Traccar vs Dawarich", focus: "Apache-2.0 GPS fleet server vs AGPL-3.0 location history" },
+  { slug: "fleetbase-oss-vs-traccar-oss", a: "fleetbase-oss", b: "traccar-oss", title: "Fleetbase vs Traccar", focus: "AGPL-3.0 logistics OS vs Apache-2.0 GPS tracking core" },
+  { slug: "pgrouting-vs-openrouteservice-app", a: "pgrouting", b: "openrouteservice-app", title: "pgRouting vs OpenRouteService", focus: "GPL-2.0 PostGIS extension vs GPL-3.0 routing API" },
+];
+
+export const BUDGET_SCENARIOS: BudgetScenario[] = [
+  { slug: "solo-courier-1-veh", title: "Solo courier (1 vehicle, 250 stops)", vehicles: 1, deliveries: 250, dispatchers: 1, cycle: "annual", summary: "Entry mobile routing apps and free starter task plans." },
+  { slug: "local-shop-3-veh-300-stops", title: "Local shop (3 vans, 300 orders)", vehicles: 3, deliveries: 300, dispatchers: 1, cycle: "annual", summary: "Comparing $99 order tier vs 3 per-driver seats." },
+  { slug: "bakery-5-veh-800-stops", title: "Bakery fleet (5 vans, 800 orders)", vehicles: 5, deliveries: 800, dispatchers: 1, cycle: "annual", summary: "Small daily delivery loop under 1,000 monthly orders." },
+  { slug: "bakery-5-veh-monthly", title: "Bakery fleet (5 vans, monthly)", vehicles: 5, deliveries: 800, dispatchers: 1, cycle: "monthly", summary: "Month-to-month flexibility for seasonal delivery volume." },
+  { slug: "florist-8-veh-1k-stops", title: "Florist & gifts (8 drivers, 1k stops)", vehicles: 8, deliveries: 1000, dispatchers: 2, cycle: "annual", summary: "Flat 1,000-order plan vs 8 driver seats." },
+  { slug: "fleet-15-veh-1k-stops", title: "Regional fleet (15 vans, 1k stops)", vehicles: 15, deliveries: 1000, dispatchers: 3, cycle: "annual", summary: "Balanced benchmark across route, GPS, and dispatch suites." },
+  { slug: "fleet-15-veh-monthly", title: "Regional fleet (15 vans, monthly)", vehicles: 15, deliveries: 1000, dispatchers: 3, cycle: "monthly", summary: "Monthly list rates for 15 vehicles and 3 dispatchers." },
+  { slug: "meal-prep-10-veh-3k-stops", title: "Meal prep (10 drivers, 3k orders)", vehicles: 10, deliveries: 3000, dispatchers: 2, cycle: "annual", summary: "High stop density testing per-order overage fees." },
+  { slug: "pharmacy-20-veh-5k-stops", title: "Local courier (20 vans, 5k stops)", vehicles: 20, deliveries: 5000, dispatchers: 3, cycle: "annual", summary: "Overage math where flat per-vehicle rates beat order bands." },
+  { slug: "service-25-veh-gps", title: "GPS tracking (25 vans, annual)", vehicles: 25, deliveries: 500, dispatchers: 2, cycle: "annual", summary: "Vehicle tracking cost per unit for a 25-van operation." },
+  { slug: "service-25-veh-monthly", title: "GPS tracking (25 vans, monthly)", vehicles: 25, deliveries: 500, dispatchers: 2, cycle: "monthly", summary: "No-contract monthly GPS pricing for 25 vehicles." },
+  { slug: "distribution-30-veh-2500-stops", title: "Distributor (30 trucks, 2.5k stops)", vehicles: 30, deliveries: 2500, dispatchers: 4, cycle: "annual", summary: "Multi-dispatcher route planning and delivery proof." },
+  { slug: "wholesale-40-veh-6k-stops", title: "Wholesale (40 trucks, 6k stops)", vehicles: 40, deliveries: 6000, dispatchers: 5, cycle: "annual", summary: "Comparing commercial route platforms against self-hosted VROOM." },
+  { slug: "metro-50-veh-10k-stops", title: "Metro fleet (50 vans, 10k orders)", vehicles: 50, deliveries: 10000, dispatchers: 6, cycle: "annual", summary: "Order-based overage surge vs flat driver licenses." },
+  { slug: "metro-50-veh-monthly", title: "Metro fleet (50 vans, monthly)", vehicles: 50, deliveries: 10000, dispatchers: 6, cycle: "monthly", summary: "Peak-season monthly budget for 50 active drivers." },
+  { slug: "parcel-60-veh-15k-stops", title: "Parcel hub (60 vans, 15k stops)", vehicles: 60, deliveries: 15000, dispatchers: 8, cycle: "annual", summary: "High-volume dispatch testing API and solver break-even." },
+  { slug: "carrier-12-trucks-tms", title: "Small carrier (12 trucks, TMS)", vehicles: 12, deliveries: 400, dispatchers: 2, cycle: "annual", summary: "Carrier TMS and dispatch baseline for 12 tractors." },
+  { slug: "carrier-35-trucks-tms", title: "Mid carrier (35 trucks, TMS)", vehicles: 35, deliveries: 1200, dispatchers: 5, cycle: "annual", summary: "Evaluating GPS + TMS stack costs across 35 trucks." },
+  { slug: "enterprise-100-veh-15k-stops", title: "Regional 3PL (100 veh, 15k stops)", vehicles: 100, deliveries: 15000, dispatchers: 10, cycle: "annual", summary: "100-vehicle break-even comparing SaaS vs open-source routing." },
+  { slug: "enterprise-150-veh-annual", title: "Large fleet (150 veh, 20k stops)", vehicles: 150, deliveries: 20000, dispatchers: 15, cycle: "annual", summary: "Annual scaling check for large commercial delivery fleets." },
+  { slug: "enterprise-150-veh-monthly", title: "Large fleet (150 veh, monthly)", vehicles: 150, deliveries: 20000, dispatchers: 15, cycle: "monthly", summary: "Impact of monthly list rates at 150 active vehicles." },
+  { slug: "api-routing-startup", title: "Routing API dev (1M–7.5M credits)", vehicles: 10, deliveries: 5000, dispatchers: 2, cycle: "annual", summary: "Comparing hosted mapping API plans vs self-hosted OSRM." },
+  { slug: "low-stop-high-veh-20", title: "Field sales (20 reps, 300 visits)", vehicles: 20, deliveries: 300, dispatchers: 2, cycle: "annual", summary: "Territory route optimization with low daily stop count." },
+  { slug: "oss-routing-eval-40-veh", title: "OSS routing audit (40 vehicles)", vehicles: 40, deliveries: 8000, dispatchers: 4, cycle: "annual", summary: "Comparing commercial route fees against $0-license OSS engines." },
+];
+
+export const GUIDES: GuideMeta[] = [
+  {
+    slug: "route-optimization-and-last-mile-pricing-2026",
+    titleEn: "2026 Route Optimization & Last-Mile Delivery Pricing Guide",
+    titleZh: "2026 年路径优化与末端配送软件定价指南",
+    summaryEn: "Per-driver seats vs order-volume bands, overage surges at 1k–15k stops, and API pricing.",
+    summaryZh: "对比按司机席位与按单量分档计费、1,000 至 15,000 单超额费用与地图接口定价。",
+  },
+  {
+    slug: "fleet-gps-and-eld-telematics-fees-2026",
+    titleEn: "2026 Fleet GPS Tracking & Telematics Fee Breakdown",
+    titleZh: "2026 年车队 GPS 追踪与远程信息处理费用解析",
+    summaryEn: "Software-only monthly rates vs upfront hardware charges, contracts, and quote checklists.",
+    summaryZh: "拆分纯软件月费与硬件一次性费用、合约绑定条款及签约前询价清单。",
+  },
+  {
+    slug: "freight-tms-and-yard-scheduling-pricing-2026",
+    titleEn: "2026 Freight TMS & Yard Dock Scheduling Software Costs",
+    titleZh: "2026 年货运 TMS 与月台预约软件选购成本指南",
+    summaryEn: "Small-carrier published TMS pricing, quote-only enterprise suites, and dock booking factors.",
+    summaryZh: "梳理中小车队公开 TMS 报价、大中型询价软件维度与月台预约评估清单。",
+  },
+  {
+    slug: "open-source-routing-vrp-and-fleet-audit-2026",
+    titleEn: "2026 Open-Source Routing, VRP & GPS Audit (18 Repos)",
+    titleZh: "2026 年开源路径规划、VRP 求解与车队定位审查（18 个仓库）",
+    summaryEn: "Verbatim GitHub stars, SPDX license obligations, and self-hosted break-even planning.",
+    summaryZh: "完整列出 18 个活跃开源仓库星标、SPDX 协议义务及自托管盈亏平衡测算。",
+  },
+];

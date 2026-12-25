@@ -1,0 +1,1035 @@
+{
+  "slug": "open-source-routing-vrp-and-fleet-audit-2026",
+  "title": "2026 年开源路径规划、VRP 求解与车队定位审查（18 个仓库）",
+  "subtitle": "完整核验 18 个开源物流仓库（累计 68,060 个 GitHub Stars）、SPDX 开源协议义务对照表、OpenStreetMap 地图数据与内存规划、商业版与自建盈亏平衡测算及 8 步迁移检查清单。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本指南仅供采购与技术选型信息对比参考，不构成 FMCSA 或 ELD 合规认证、DOT 驾驶工时法规法律意见、危险品运输路线审批，也不构成 IFTA 燃油税申报建议。文中开源协议说明仅供工程与采购初筛参考，不构成正式法律意见；对外分发软件或提供商业 SaaS 服务前请咨询专业知识产权律师。文中所有自建云资源与人工工时数字均为示例规划测算，不代表任何云厂商或服务商正式报价。",
+  "sections": [
+    {
+      "heading": "1. 审查概览：18 个已核验开源仓库，累计 68,060 Stars",
+      "paragraphs": [
+        "打算自建物流系统的团队，最先面临的是开源生态分布不均的问题。截至 2026-12-25，RouteHarrier 收录的 186 款产品中有 18 个开源仓库（占目录总数 9.7%），合计 68,060 个 GitHub Stars。其中路线优化类占 14 个（42,014 Stars），车队 GPS 与轨迹类占 3 个（20,860 Stars），末端配送类占 1 个（5,186 Stars）。需要特别指出的是，货运 TMS 与堆场月台预约两个分类目前均为 0 个开源项目。",
+        "协议合规性同样不容忽视。18 个仓库中有 14 个（占仓库数 77.8%、48,165 Stars，占星标总数 70.8%）采用宽松型 SPDX 协议：Apache-2.0 共 6 个（35,013 Stars）、BSD-2-Clause 共 5 个（10,962 Stars）、MIT 共 3 个（2,190 Stars）。其余 4 个（占仓库数 22.2%、19,895 Stars，占星标总数 29.2%）采用互惠型（Copyleft）协议：AGPL-3.0 共 2 个（16,422 Stars）、GPL-3.0 共 1 个（2,020 Stars）、GPL-2.0 共 1 个（1,453 Stars）。",
+        "从维护活跃度看，18 个项目中有 17 个在 2026 年 11 月至 12 月均有代码更新（距核验日期约五周内）。仅 VROOM-Project/vroom-express 的最近推送日期停留在 2025-10-17（距核验日约 14 个月）。计划选用该 Node-Express 封装服务的团队，上线前应仔细审查依赖包安全更新，或评估直接调用持续维护的 VROOM 主程序。"
+      ],
+      "bullets": [
+        "全量核验范围：18/18 个已核验开源仓库，星标总数严格核对为 68,060（核验日期 2026-12-25）。",
+        "分类缺口提示：开源力量集中在路径规划、VRP 求解与 GPS 定位，货运 TMS 与月台预约暂无收录。",
+        "协议结构分布：14 个宽松协议（Apache-2.0、BSD-2-Clause、MIT），4 个互惠协议（AGPL-3.0、GPL-3.0、GPL-2.0）。",
+        "活跃度提醒：17 个仓库于 2026 年 11–12 月更新，VROOM-Project/vroom-express 最近推送为 2025-10-17。"
+      ],
+      "table": {
+        "headers": [
+          "软件分类",
+          "仓库数",
+          "仓库占比",
+          "累计 Stars",
+          "星标占比",
+          "SPDX 协议构成"
+        ],
+        "rows": [
+          [
+            "路线优化与求解",
+            "14",
+            "77.8%",
+            "42,014",
+            "61.7%",
+            "BSD-2-Clause (5), Apache-2.0 (4), MIT (3), GPL-3.0 (1), GPL-2.0 (1)"
+          ],
+          [
+            "车队 GPS 与轨迹",
+            "3",
+            "16.7%",
+            "20,860",
+            "30.6%",
+            "Apache-2.0 (2), AGPL-3.0 (1)"
+          ],
+          [
+            "末端配送操作系统",
+            "1",
+            "5.6%",
+            "5,186",
+            "7.6%",
+            "AGPL-3.0 (1)"
+          ],
+          [
+            "货运 TMS（无开源）",
+            "0",
+            "0.0%",
+            "0",
+            "0.0%",
+            "—"
+          ],
+          [
+            "堆场与月台预约（无开源）",
+            "0",
+            "0.0%",
+            "0",
+            "0.0%",
+            "—"
+          ],
+          [
+            "合计（已核验开源仓库）",
+            "18",
+            "100.0%",
+            "68,060",
+            "100.0%",
+            "宽松 14 / 强互惠 4"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. 全量核验清单：18 个开源仓库原样快照",
+      "paragraphs": [
+        "下表完整列出全部 18 个已核验开源仓库的原始 GitHub 名称、SPDX 协议、Stars 数量及最近推送日期（pushedAt），全部字段均与 RouteHarrier 2026-12-25 目录快照一致，星标总和精确等于 68,060。",
+        "按技术职责划分，这 18 个仓库分属四个层次，而不是彼此等价的替代品。第一层是路径与矩阵引擎（OSRM、GraphHopper、OpenRouteService、pgRouting、BRouter、RoutingKit、MOTIS 以及文字指引工具 OSRM Text Instructions），负责在路网上算路和生成耗时矩阵。第二层是 VRP 车辆路径与排班求解器（Google OR-Tools、Timefold Solver、jsprit、VROOM、VROOM Express、PyVRP），负责在时间窗与载重限制下分配订单。第三层是模块化物流操作系统 Fleetbase。第四层是 GPS 接入、网页看板与位置历史工具（Traccar、Traccar Web 与 Dawarich）。",
+        "阅读星标数时也要看清定位边界。Dawarich 拥有 11,236 Stars，但其定位是可自建的个人位置时间轴替代方案；Traccar（8,409 Stars）才面向 200+ 种设备协议的车队 GPS 追踪。此外，这 18 个仓库均不构成经过官方注册的 FMCSA ELD 设备或危险品路线许可。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库",
+          "分类",
+          "SPDX 协议",
+          "Stars",
+          "最近推送 (pushedAt)",
+          "主要用途"
+        ],
+        "rows": [
+          [
+            "OpenRouteService",
+            "GIScience/openrouteservice",
+            "route-opt",
+            "GPL-3.0",
+            "2,020",
+            "2026-12-25",
+            "基于 OSM 的全功能路径规划 HTTP 接口"
+          ],
+          [
+            "GraphHopper",
+            "graphhopper/graphhopper",
+            "route-opt",
+            "Apache-2.0",
+            "6,867",
+            "2026-12-22",
+            "Java 路径规划引擎与独立 Web 服务（OSM）"
+          ],
+          [
+            "OSRM",
+            "Project-OSRM/osrm-backend",
+            "route-opt",
+            "BSD-2-Clause",
+            "8,320",
+            "2026-12-24",
+            "高速 C++ 开源路径规划后端引擎（OSM）"
+          ],
+          [
+            "VROOM",
+            "VROOM-Project/vroom",
+            "route-opt",
+            "BSD-2-Clause",
+            "1,958",
+            "2026-12-23",
+            "开源车辆路径优化求解引擎（C++）"
+          ],
+          [
+            "Google OR-Tools",
+            "google/or-tools",
+            "route-opt",
+            "Apache-2.0",
+            "14,771",
+            "2026-12-24",
+            "谷歌运筹优化与 VRP 约束求解工具包"
+          ],
+          [
+            "jsprit",
+            "graphhopper/jsprit",
+            "route-opt",
+            "Apache-2.0",
+            "1,843",
+            "2026-11-19",
+            "面向复杂车辆路径问题的 Java 工具包"
+          ],
+          [
+            "PyVRP",
+            "PyVRP/PyVRP",
+            "route-opt",
+            "MIT",
+            "756",
+            "2026-12-24",
+            "易用的 Python 车辆路径优化求解包"
+          ],
+          [
+            "pgRouting",
+            "pgRouting/pgrouting",
+            "route-opt",
+            "GPL-2.0",
+            "1,453",
+            "2026-12-23",
+            "PostgreSQL/PostGIS 数据库空间路由扩展"
+          ],
+          [
+            "BRouter",
+            "abrensch/brouter",
+            "route-opt",
+            "MIT",
+            "771",
+            "2026-12-18",
+            "支持高程感知的可配置离线 OSM 路由器"
+          ],
+          [
+            "RoutingKit",
+            "RoutingKit/RoutingKit",
+            "route-opt",
+            "BSD-2-Clause",
+            "491",
+            "2026-12-24",
+            "面向高级路径规划的 C++ 算法库"
+          ],
+          [
+            "MOTIS",
+            "motis-project/motis",
+            "route-opt",
+            "MIT",
+            "663",
+            "2026-12-24",
+            "多式联运路由、地理编码与地图瓦片服务"
+          ],
+          [
+            "Timefold Solver",
+            "TimefoldAI/timefold-solver",
+            "route-opt",
+            "Apache-2.0",
+            "1,908",
+            "2026-12-23",
+            "Java/Kotlin 排班与车辆路径约束求解器"
+          ],
+          [
+            "OSRM Text Instructions",
+            "Project-OSRM/osrm-text-instructions",
+            "route-opt",
+            "BSD-2-Clause",
+            "107",
+            "2026-12-19",
+            "将 OSRM 返回结果转换为逐段文字指引"
+          ],
+          [
+            "VROOM Express",
+            "VROOM-Project/vroom-express",
+            "route-opt",
+            "BSD-2-Clause",
+            "86",
+            "2025-10-17",
+            "面向 VROOM 接口的 Node-Express 封装服务"
+          ],
+          [
+            "Fleetbase",
+            "fleetbase/fleetbase",
+            "last-mile",
+            "AGPL-3.0",
+            "5,186",
+            "2026-12-24",
+            "模块化物流与供应链操作系统"
+          ],
+          [
+            "Traccar",
+            "traccar/traccar",
+            "fleet-gps",
+            "Apache-2.0",
+            "8,409",
+            "2026-12-24",
+            "支持 200+ 种设备协议的 GPS 追踪服务端"
+          ],
+          [
+            "Traccar Web",
+            "traccar/traccar-web",
+            "fleet-gps",
+            "Apache-2.0",
+            "1,215",
+            "2026-12-24",
+            "Traccar 开源 GPS 追踪平台的网页界面"
+          ],
+          [
+            "Dawarich",
+            "Freika/dawarich",
+            "fleet-gps",
+            "AGPL-3.0",
+            "11,236",
+            "2026-12-25",
+            "可自建的 Google 时间轴位置历史替代工具"
+          ],
+          [
+            "合计（18/18 仓库）",
+            "—",
+            "—",
+            "6 类 SPDX 协议",
+            "68,060",
+            "2026-12-25",
+            "RouteHarrier 已核验快照"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. SPDX 开源协议义务对照表（自用、商业 SaaS 与闭源分发）",
+      "paragraphs": [
+        "在未核查协议义务前就把开源仓库引入商业产品，很容易在客户合规审查或融资尽职调查时受阻，甚至被迫公开内部源码。下表总结了本次 18 个仓库涉及的全部 6 类 SPDX 协议的常见工程与商业注意事项。正式商用或对外分发前，请务必由专业知识产权律师审核具体版本与依赖库。",
+        "14 个宽松协议仓库（MIT、BSD-2-Clause 与 Apache-2.0）通常允许企业内部使用、商业化 SaaS 托管与闭源分发，只需保留版权声明与免责条款。其中 Apache-2.0 额外包含明确的专利授权条款，并要求保留 NOTICE 文件及标明修改记录。",
+        "4 个互惠协议仓库则需要重点把关。GPL-2.0（pgRouting/pgrouting）与 GPL-3.0（GIScience/openrouteservice）在对外分发修改后的衍生作品时要求开放对应源码；若仅作内部接口服务运行，仍建议请法务确认边界。AGPL-3.0（fleetbase/fleetbase 与 Freika/dawarich）的要求更严格：若对源码做了修改并通过网络向外部用户提供服务，通常也须向网络用户提供对应源码，因此多租户商业化改造前必须提前审查。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 协议",
+          "对应仓库（数量与全名）",
+          "企业内部自用",
+          "修改后对外 SaaS 托管",
+          "闭源软件分发",
+          "专利授权条款",
+          "主要声明与源码义务"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "3 — PyVRP/PyVRP, abrensch/brouter, motis-project/motis",
+            "允许",
+            "允许（无开源触发）",
+            "允许",
+            "未单列",
+            "保留版权声明与许可文本"
+          ],
+          [
+            "BSD-2-Clause",
+            "5 — Project-OSRM/osrm-backend, VROOM-Project/vroom, RoutingKit/RoutingKit, Project-OSRM/osrm-text-instructions, VROOM-Project/vroom-express",
+            "允许",
+            "允许（无开源触发）",
+            "允许",
+            "未单列",
+            "源码与二进制均保留版权及免责声明"
+          ],
+          [
+            "Apache-2.0",
+            "6 — graphhopper/graphhopper, google/or-tools, graphhopper/jsprit, TimefoldAI/timefold-solver, traccar/traccar, traccar/traccar-web",
+            "允许",
+            "允许（无开源触发）",
+            "允许",
+            "有（含反制条款）",
+            "保留 LICENSE、NOTICE 文件并标明改动"
+          ],
+          [
+            "GPL-2.0",
+            "1 — pgRouting/pgrouting",
+            "通常允许内部使用",
+            "需请律师核查调用与分发边界",
+            "分发衍生品需开源",
+            "未单列",
+            "对外分发修改版须遵守 GPL-2.0"
+          ],
+          [
+            "GPL-3.0",
+            "1 — GIScience/openrouteservice",
+            "通常允许内部使用",
+            "独立服务 vs 静态链接须律师审查",
+            "分发衍生品需开源",
+            "有（明确专利授权）",
+            "分发时须附源码与安装说明"
+          ],
+          [
+            "AGPL-3.0",
+            "2 — fleetbase/fleetbase, Freika/dawarich",
+            "未修改内部使用亦建议审查",
+            "修改后联网提供服务须开放源码",
+            "分发衍生品需开源",
+            "有（明确专利授权）",
+            "须向远程网络用户提供对应源码"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. OpenStreetMap 地图数据、瓦片、地理编码与内存规划",
+      "paragraphs": [
+        "不少团队下载开源求解器后，以为就能立刻零成本替代商业地图，很快却发现开源算法代码本身并不自带在线地图瓦片、实时路况或地址解析接口。例如 Google OR-Tools、PyVRP、Timefold Solver、jsprit 和 VROOM 等纯求解器，都必须先拿到距离或耗时矩阵，才能开始排线计算。",
+        "自建 OpenStreetMap（OSM）路网服务主要带来三类持续成本：第一是地区或全球 .osm.pbf 数据包的下载带宽与硬盘空间；第二是预处理阶段的内存峰值——构建路网图索引时所需的内存常常远高于日常查询内存，建议用按次启动的临时计算节点完成构建；第三是定期更新维护，否则新建小区、禁止左转和限速变动无法及时生效。",
+        "商用卡车运输还需注意安全限制：OSM 中关于桥梁限高、轴重限制、季节性禁行与危险品通道的社区标注在很多地区并不完整。绝对不能把默认 OSM 货车路由配置直接当成危险品路线审批或合法通行依据。",
+        "实践中更务实的折中方案是混合搭配：核心排线求解器（如 OR-Tools、PyVRP 或 VROOM）自行部署，同时购买公开报价的第三方地图瓦片或地理编码接口。RouteHarrier 已核验的两个适用基准为：Stadia Maps（免费档 20 万积分，$20/月含 100 万，$80/月含 750 万，$250/月含 2,500 万）与 Geoapify（按请求速率档位 $59 / $109 / $179 / $299 每月）。无论哪种部署方式，使用 OSM 数据都须遵守 ODbL 署名规范。"
+      ],
+      "bullets": [
+        "把构建图索引时的内存峰值与日常线上查询内存分开规划，避免全年为短暂峰值买单。",
+        "提前明确谁负责地址解析（纠错）与地图渲染，纯 VRP 求解器不会自动生成可视化底图。",
+        "重型卡车调度前须人工核验当地 OSM 限高限重标注；默认路网速度不含早晚高峰拥堵。",
+        "混合捷径：自建 OR-Tools/PyVRP/VROOM 求解器，搭配 Stadia Maps 或 Geoapify 公开档位接口，大幅降低运维工作量。"
+      ],
+      "table": {
+        "headers": [
+          "OSM 数据范围（示例规划*）",
+          "典型 PBF 原始体量*",
+          "图预处理峰值内存*",
+          "日常运行规格参考*",
+          "建议更新频率*",
+          "主要运维权衡"
+        ],
+        "rows": [
+          [
+            "都会区/单州省",
+            "区域切片（约 0.2–1.5 GB）",
+            "低–中（突发 4–8 GB）",
+            "2 vCPU / 4–8 GB 内存",
+            "每周或每月",
+            "重建快，无法跨全国长途算路"
+          ],
+          [
+            "单一中等国家",
+            "国家切片（约 1.5–6 GB）",
+            "中等（突发 8–24 GB）",
+            "4 vCPU / 8–16 GB 内存",
+            "每周或双周",
+            "单市场配送车队性价比均衡"
+          ],
+          [
+            "洲级（北美/欧洲）",
+            "多国切片（约 10–35 GB）",
+            "高（突发 32–96+ GB）",
+            "4–8 vCPU / 32–64 GB 内存",
+            "每月（独立构建机）",
+            "需单独临时构建机与高速 SSD"
+          ],
+          [
+            "全球路网",
+            "全量地球包（约 70–85+ GB）",
+            "极高（突发 128–256+ GB）",
+            "8–16 vCPU / 96–192 GB 内存",
+            "每月或分区滚动",
+            "存储、内存、备份与测试负担重"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. 自建总成本示例测算（规划假设，非厂商正式报价）",
+      "paragraphs": [
+        "从 GitHub 拉取代码不花许可费，但稳定运行生产环境会产生云服务器、数据库备份、监控告警、地图接口和工程师维护费。下表所有服务器与工时单价均明确标记为【示例规划假设】，仅用于帮采购方避免误判成零预算，绝非任何云厂商或服务商的正式报价。",
+        "为方便不同团队对照，表格把现金云资源费用（计算节点、构建机、备份监控与可选 Stadia Maps/Geoapify 已核验档位）和分配维护人工（按示例均价 $75/小时估算）分开列示。自有富余开发人力的技术团队有时只看现金账单，但缺乏专职工程人员的中小车队老板必须把人员时间与夜间故障风险一并算入。",
+        "此外，这些示例并未包含司机手机应用开发（拍照电子签收、扫码、离线同步）、GPS 车载硬件与流量卡、安装人工、ELD 合规设备以及知识产权律师审查费。一旦加上这些环节，首年总成本还会继续上升。带星号（*）项均为示例规划假设，不代表厂商报价。"
+      ],
+      "table": {
+        "headers": [
+          "示例场景*",
+          "代表性开源组合",
+          "云资源与备份*",
+          "地图/瓦片 API（核验档）",
+          "仅现金小计*",
+          "示例维护人工（@$75/时）*",
+          "含人工月均规划估算*"
+        ],
+        "rows": [
+          [
+            "A. 轻量路由+VRP 接口（区域）",
+            "OSRM + VROOM（或 PyVRP）",
+            "$75–$150/月",
+            "$0–$20/月（Stadia Maps）",
+            "$75–$170/月",
+            "4 小时 = $300/月",
+            "$375–$470/月（中值约 $450）"
+          ],
+          [
+            "B. 多引擎路由+GPS（国家级）",
+            "GraphHopper/OR-Tools + Traccar/Web",
+            "$220–$420/月",
+            "$59–$109/月（Geoapify）",
+            "$279–$529/月",
+            "10–12 小时 = $750–$900/月",
+            "$1,029–$1,429/月（中值约 $1,300）"
+          ],
+          [
+            "C. 完整末端系统+GPS（多区域）",
+            "Fleetbase + OSRM/VROOM + Traccar",
+            "$450–$900/月",
+            "$80–$250/月（Stadia Maps）",
+            "$530–$1,150/月",
+            "20–28 小时 = $1,500–$2,100/月",
+            "$2,030–$3,250/月（中值约 $2,640）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. 商业版与开源自建盈亏平衡分析（按司机/按车辆）",
+      "paragraphs": [
+        "为了直观衡量自建何时才真的省钱，下表严格采用 RouteHarrier 已核验的 2026 年商业版公开单价，分别测算 5、10、25 与 50 辆车（或司机）的月度账单，并标注超过两个示例自建中值（A 场景 $450/月、B 场景 $1,300/月）所需的车辆临界数量。",
+        "数据呈现出清晰规律：常规单价在 $32–$50/司机/月的商业路线优化软件，在 10 到 15 名司机左右就会超过 $450/月的轻量自建假设，在 27 到 41 名司机左右超过 $1,300/月的含人工自建假设（Upper Optimize 为 $71/人/月，19 人即超过 $1,300/月）。不过不要忘记，商业 SaaS 通常已包含现成司机端手机应用与技术支持。",
+        "相比之下，单价较低的纯 GPS 定位 SaaS 需要大得多的车队规模才值得自建 Traccar 并配备工程维护：Force Fleet Tracking 入门版（$10/设备/月，另加 $59 或 $149 硬件）在 45 台设备才超过 $450/月、130 台才超过 $1,300/月；One Step GPS（$13.95/辆/月含免费设备）分别在 33 辆与 94 辆；Momentum IoT（年付 $16/资产/月）分别在 29 与 82 资产。Straightaway（固定 $7.99/月，限每线 250 点）与 RouteSavvy（$30/月加 $99 开户费）属于固定档位而非按人线性累加，故未放入此线性表。"
+      ],
+      "table": {
+        "headers": [
+          "已核验商业平台（2026）",
+          "分类",
+          "核验单价",
+          "5 辆/人",
+          "10 辆/人",
+          "25 辆/人",
+          "50 辆/人",
+          "盈亏平衡数（$450 / $1,300）*"
+        ],
+        "rows": [
+          [
+            "Force Fleet Tracking（入门） (+$59/$149 硬件)",
+            "fleet-gps",
+            "$10.00",
+            "$50.00",
+            "$100.00",
+            "$250.00",
+            "$500.00",
+            "45 / 130"
+          ],
+          [
+            "One Step GPS (含免费设备)",
+            "fleet-gps",
+            "$13.95",
+            "$69.75",
+            "$139.50",
+            "$348.75",
+            "$697.50",
+            "33 / 94"
+          ],
+          [
+            "Momentum IoT（年付） (按年计费)",
+            "fleet-gps",
+            "$16.00",
+            "$80.00",
+            "$160.00",
+            "$400.00",
+            "$800.00",
+            "29 / 82"
+          ],
+          [
+            "Momentum IoT（月付） (按月计费)",
+            "fleet-gps",
+            "$20.00",
+            "$100.00",
+            "$200.00",
+            "$500.00",
+            "$1,000.00",
+            "23 / 65"
+          ],
+          [
+            "Force Fleet Tracking（专业） (+$59/$149 硬件)",
+            "fleet-gps",
+            "$20.00",
+            "$100.00",
+            "$200.00",
+            "$500.00",
+            "$1,000.00",
+            "23 / 65"
+          ],
+          [
+            "Detrack（标准） (含 5 后台账号)",
+            "last-mile",
+            "$29.00",
+            "$145.00",
+            "$290.00",
+            "$725.00",
+            "$1,450.00",
+            "16 / 45"
+          ],
+          [
+            "SmartRoutes（起步档） (可选 $54/$65 档)",
+            "route-opt",
+            "$32.00",
+            "$160.00",
+            "$320.00",
+            "$800.00",
+            "$1,600.00",
+            "15 / 41"
+          ],
+          [
+            "OptimoRoute Lite（年付） (年付省 10%)",
+            "route-opt",
+            "$35.10",
+            "$175.50",
+            "$351.00",
+            "$877.50",
+            "$1,755.00",
+            "13 / 38"
+          ],
+          [
+            "OptimoRoute Lite（月付） (月付参考价)",
+            "route-opt",
+            "$39.00",
+            "$195.00",
+            "$390.00",
+            "$975.00",
+            "$1,950.00",
+            "12 / 34"
+          ],
+          [
+            "EasyRoutes（标准） (高级版 $59)",
+            "route-opt",
+            "$39.00",
+            "$195.00",
+            "$390.00",
+            "$975.00",
+            "$1,950.00",
+            "12 / 34"
+          ],
+          [
+            "Detrack（高级） (按司机计费)",
+            "last-mile",
+            "$39.00",
+            "$195.00",
+            "$390.00",
+            "$975.00",
+            "$1,950.00",
+            "12 / 34"
+          ],
+          [
+            "Upper（入门） (250 停靠点/线)",
+            "route-opt",
+            "$40.00",
+            "$200.00",
+            "$400.00",
+            "$1,000.00",
+            "$2,000.00",
+            "12 / 33"
+          ],
+          [
+            "OptimoRoute Pro（年付） (按年计费)",
+            "route-opt",
+            "$44.10",
+            "$220.50",
+            "$441.00",
+            "$1,102.50",
+            "$2,205.00",
+            "11 / 30"
+          ],
+          [
+            "Upper（专业） (500 停靠点/线)",
+            "route-opt",
+            "$48.00",
+            "$240.00",
+            "$480.00",
+            "$1,200.00",
+            "$2,400.00",
+            "10 / 28"
+          ],
+          [
+            "Zeo Route Planner ($599/年含接口)",
+            "route-opt",
+            "$49.92",
+            "$249.60",
+            "$499.20",
+            "$1,248.00",
+            "$2,496.00",
+            "10 / 27"
+          ],
+          [
+            "Upper（优化） (1,500 停靠点/线)",
+            "route-opt",
+            "$71.00",
+            "$355.00",
+            "$710.00",
+            "$1,775.00",
+            "$3,550.00",
+            "7 / 19"
+          ],
+          [
+            "RoadWarrior Teams（含1司机基础$49+$20/车）",
+            "route-opt",
+            "$49+$20",
+            "$129.00",
+            "$229.00",
+            "$529.00",
+            "$1,029.00",
+            "22 / 64"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. 按单量计费与固定档位平台盈亏平衡对照",
+      "paragraphs": [
+        "并不是所有商业配送软件都按司机人头收费。RouteHarrier 目录里还有多款采用按单量区间或固定月费并附带公开超额单价的产品。下表仅在厂商公开了明确超量单价的区间内进行精确计算，对于未公开的高单量档位绝不擅自外推。",
+        "增长型配送团队可以重点关注三个关键交点：Spoke（Circuit）每月 $125 含 1,000 个停靠点，超出部分 $0.04/点，到达 5,000 点为 $285/月、10,000 点为 $485/月（约超过 9,125 点后高于 $450/月轻量自建中值）。Shipday 的 $99 档（含 300 单，超出 $0.20/单）在单仓 1,800 单时恰好等于 $399 不限量档，超过后直接选 $399 档更划算；选 $199 档（含 750 单）前请先核对是否含额外所需功能。Tookan 免费含 100 任务与 2 名员工，超出部分 $0.10/任务，5,000 任务时达到 $490/月（全年 $5,880），恰好落入其公开的企业年付授权区间（$4,999–$6,999）。"
+      ],
+      "table": {
+        "headers": [
+          "已核验商业平台（2026）",
+          "公开计费规则",
+          "1,000 单/月",
+          "2,000 单/月",
+          "5,000 单/月",
+          "10,000 单/月",
+          "与自建示例对照说明"
+        ],
+        "rows": [
+          [
+            "Routific",
+            "$150/月含 1,000 单（≤100 单免费），不限司机",
+            "$150.00",
+            "更高档位*",
+            "更高档位*",
+            "更高档位*",
+            "1,000 单以上未公开标准单价，不做外推"
+          ],
+          [
+            "Spoke (Circuit)",
+            "$125/月含 1,000 点 + $0.04/超额点",
+            "$125.00",
+            "$165.00",
+            "$285.00",
+            "$485.00",
+            "超过 9,125 点后高于 $450/月轻量自建"
+          ],
+          [
+            "Shipday（$99 档测算）",
+            "$99/月含 300 单 + $0.20/超额单",
+            "$239.00",
+            "$439.00",
+            "$1,039.00",
+            "$2,039.00",
+            "单仓低于 1,800 单时比 $399 不限量更省"
+          ],
+          [
+            "Shipday（$199 档测算）",
+            "$199/月含 750 单 + $0.20/超额单",
+            "$249.00",
+            "$449.00",
+            "$1,049.00",
+            "$2,049.00",
+            "请核实相对 $99 档新增的功能差异"
+          ],
+          [
+            "Shipday（$399 不限量）",
+            "$399/月每站点不限单量",
+            "$399.00",
+            "$399.00",
+            "$399.00",
+            "$399.00",
+            "单仓封顶价低于 $450/月轻量自建假设"
+          ],
+          [
+            "Tookan（按量）",
+            "$0/月含 100 任务与 2 账号 + $0.10/超额任务",
+            "$90.00",
+            "$190.00",
+            "$490.00",
+            "$990.00",
+            "公开企业年付授权参考为 $4,999–$6,999"
+          ],
+          [
+            "Stream Logistics（固定）",
+            "£50(约$65) ≤10 车；£200(约$259)；£350(约$452)",
+            "约 $65–$452",
+            "按车辆分档",
+            "按车辆分档",
+            "按车辆分档",
+            "按车辆上限分档而非按单量计费"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. 技术组合建议与常见自建坑点",
+      "paragraphs": [
+        "自建项目最容易失败的做法是一次性堆砌过多仓库。最稳妥的方式是根据团队熟悉的主力语言挑选精简且相互配合的组件：",
+        "第一，偏好高性能 C++ 服务的团队常组合 OSRM（BSD-2-Clause，8,320 Stars）与 VROOM（BSD-2-Clause，1,958 Stars），两者均为宽松协议、算路速度极快；如需自定义文字导航指引可补充 OSRM Text Instructions（BSD-2-Clause），但对 VROOM Express（2025-10-17 后未再推送）须提前核查依赖安全性。第二，Java/Kotlin 企业团队多选用 GraphHopper（Apache-2.0，6,867 Stars）搭配 jsprit（Apache-2.0，1,843 Stars）或 Timefold Solver（Apache-2.0，1,908 Stars），方便定义复杂车辆约束。第三，Python 算法团队常用 PyVRP（MIT，756 Stars）或 Google OR-Tools（Apache-2.0，14,771 Stars）搭配 Geoapify 或 Stadia Maps 商用地图接口。第四，自建 GPS 团队主要围绕 Traccar 与 Traccar Web（均为 Apache-2.0，支持 200+ 种设备协议），而评估 Dawarich（AGPL-3.0）或 Fleetbase（AGPL-3.0）时则应先明确网络源码披露风险。",
+        "自建过程中最常见的五大坑点包括：忽视静态 OSM 路速与早晚高峰拥堵偏差、低估司机端手机拍照签收与离线功能研发量、漏算车载 GPS 硬件和物联网流量卡费用、忽略合规边界（FMCSA/ELD、工时法、危险品审批与报税），以及未经法务审查就在闭源商业产品中混用 GPL/AGPL 代码。"
+      ],
+      "bullets": [
+        "路况时效偏差：静态 OSM 速度未包含高峰拥堵，若不结合历史轨迹校准或实时路况接口，预计到达时间容易失准。",
+        "移动端功能缺口：求解器只输出经纬度结果，不包含照片签收、手写签名、客户查询链接与扫码装车界面。",
+        "硬件与流量卡另算：Traccar 省下的是软件席位费，车载设备采购、流量卡月租与安装人工仍需单列预算。",
+        "数据库依赖约束：pgRouting（GPL-2.0）适合已有 PostgreSQL/PostGIS 团队，但对外分发前须请律师审查。",
+        "旧封装维护提醒：VROOM-Project/vroom-express 最近更新为 2025-10-17，上线前请固定版本并评估直接调用 VROOM 核心程序。"
+      ]
+    },
+    {
+      "heading": "9. 8 步开源迁移与评估检查清单",
+      "paragraphs": [
+        "切勿刚拉下开源仓库就直接替换正在跑业务的商业调度系统。建议严格按照以下 8 个检查步骤逐项验收技术精度、协议安全、真实成本与应急回退方案，通过后再逐步切换生产流量。",
+        "其中第 5 步“用过去 30 天真实历史订单做并行对比”最具参考价值：把实际收发地址、绕行里程、超时比例、求解耗时与峰值内存全部跑一遍，远比演示样例更能暴露地址解析误差和路网限制漏洞。"
+      ],
+      "table": {
+        "headers": [
+          "步骤",
+          "评估动作",
+          "交付物",
+          "负责人",
+          "通过标准",
+          "中止/回退触发条件"
+        ],
+        "rows": [
+          [
+            "1",
+            "拆分核心与外围需求",
+            "功能边界清单（算路/求解/应用/GPS/TMS）",
+            "运营 + 技术主管",
+            "明确哪些自建、哪些保留商业购买",
+            "指望开源路由替代认证 ELD 或完整 TMS"
+          ],
+          [
+            "2",
+            "SPDX 协议法务审查",
+            "含 NOTICE 与 AGPL 核查的签署清单",
+            "法务/知产律师",
+            "商业托管与分发均无未批准开源风险",
+            "存在无法解决的 AGPL-3.0 修改公开义务"
+          ],
+          [
+            "3",
+            "活跃度与维护评估",
+            "更新快照（pushedAt、漏洞、封装状态）",
+            "技术负责人",
+            "主仓库持续维护且依赖无严重高危漏洞",
+            "旧封装（如 vroom-express）存在未修漏洞"
+          ],
+          [
+            "4",
+            "OSM 目标区域核查",
+            "抽检 100 个常用仓库、小巷、桥梁与转弯",
+            "运营 + 地图工程",
+            "地址匹配率 ≥98%，无明显违规货车路径",
+            "主干线路缺失限高限重或禁行规则"
+          ],
+          [
+            "5",
+            "30 天历史订单并行测试",
+            "对比报告（里程、准点率、内存、耗时）",
+            "工程 + 调度台",
+            "排线效果不逊于现有系统且内存达标",
+            "预计到达偏差剧增或高峰批量求解超时"
+          ],
+          [
+            "6",
+            "完整三年成本核算",
+            "36 个月预算（服务器+构建机+瓦片+人工）",
+            "财务 + 工程",
+            "相比商业 SaaS 具备清晰净节约或定制收益",
+            "无定制需求且含人工成本高于商业版"
+          ],
+          [
+            "7",
+            "安全隐私与应急演练",
+            "TLS、权限分级、定位隐私与备用接口方案",
+            "安全/运维",
+            "备份可完整恢复且备用商业接口随时可切",
+            "定位数据明文传输或备份无法还原"
+          ],
+          [
+            "8",
+            "单仓试点与分批切换",
+            "10% 线路试运行指标与一键回退步骤",
+            "运营 + 技术主管",
+            "连续 2–4 周指标稳定后再停用旧订阅",
+            "调度每周被迫回退 >2 次或服务违约"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "10. 实用决策原则：何时自建，何时直接买商业 SaaS",
+      "paragraphs": [
+        "开源路径规划、VRP 求解与车队定位工具在匹配的规模和团队条件下非常划算，但并非人人适用。建议按以下直接原则做取舍："
+      ],
+      "bullets": [
+        "直接购买商业 SaaS：路线规划少于 10–15 名司机、纯 GPS 追踪少于 30–80 辆车、没有专职运维工程师，或需要马上使用现成司机手机签收与客户短信追踪功能。",
+        "采用混合组合：具备一定定制需求但运维人力紧张时，自建宽松协议求解器（OR-Tools、PyVRP 或 VROOM），搭配公开价位的商业地图/矩阵接口（Stadia Maps $0–$250/月或 Geoapify $59–$299/月）。",
+        "全面自建开源方案：拥有 25–100+ 辆车、需要将算法集成进自家对外产品（选用宽松协议）、有严格本地数据存放要求，或内部已经具备成熟的 PostgreSQL/PostGIS 与服务器运维团队。",
+        "绝不混淆合规资质：自建开源软件不能替代 FMCSA/ELD 认证设备、DOT 驾驶工时合规记录、危险品运输路线审批或正式 IFTA 燃油税申报工具。",
+        "货运 TMS 与月台预约请走商业询价流程：因 RouteHarrier 核验的 18 个开源仓库中这两类数量为 0，请结合本站《2026 年货运 TMS 与月台预约软件选购成本指南》进行采购评估。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "RouteHarrier 2026 年审查一共核验了多少个开源仓库，星标总数是多少？",
+      "a": "截至 2026-12-25，RouteHarrier 共核验 18 个开源仓库，GitHub 星标总数精确为 68,060 个：路线优化 14 个（42,014 Stars）、车队 GPS 与轨迹 3 个（20,860 Stars）、末端配送 1 个（5,186 Stars）。货运 TMS 与堆场月台预约两类均为 0 个。"
+    },
+    {
+      "q": "商业物流软件优先选择哪些 SPDX 开源协议最稳妥？",
+      "a": "名单中 14 个宽松协议仓库分别使用 MIT（3 个）、BSD-2-Clause（5 个）与 Apache-2.0（6 个）。它们通常允许闭源分发与商业 SaaS 托管，只需按规定保留版权声明及 Apache-2.0 NOTICE/修改说明。最终上线前仍应请知识产权律师确认。"
+    },
+    {
+      "q": "GPL-2.0、GPL-3.0 与 AGPL-3.0 在托管车队平台时有什么区别？",
+      "a": "GPL-2.0（pgRouting/pgrouting）与 GPL-3.0（GIScience/openrouteservice）主要在对外分发修改后的衍生作品时触发开源义务。AGPL-3.0（fleetbase/fleetbase 与 Freika/dawarich）进一步覆盖网络访问场景——修改源码并通过网络对外提供服务时，通常须向远程用户开放对应源码。商用前请让法务逐一核查。"
+    },
+    {
+      "q": "为什么本指南单独提醒关注 VROOM-Project/vroom-express？",
+      "a": "18 个仓库中有 17 个在 2026 年 11–12 月均有更新，只有 VROOM-Project/vroom-express 的最近推送停留在 2025-10-17，距核验日约 14 个月。如需在公网生产环境使用，建议排查依赖漏洞或改为直接调用持续更新的 VROOM 核心程序。"
+    },
+    {
+      "q": "Traccar、Dawarich 或 Fleetbase 能否替代官方注册的 FMCSA ELD？",
+      "a": "不能。这 18 个开源仓库都不属于 FMCSA 注册的电子行车记录仪（ELD），也不能提供 DOT 驾驶工时合规保证或 IFTA 正式报税认证。Traccar 负责多协议 GPS 数据接收，Dawarich 面向自建位置历史记录，Fleetbase 是模块化物流操作系统；法定 ELD 合规设备请另行核验采购。"
+    },
+    {
+      "q": "能否直接用默认 OpenStreetMap 路网给重卡或危险品车辆排线？",
+      "a": "不能直接依赖。OSM 路网中关于限高、轴重、季节性禁行与危险品通道的社区标注在很多地区并不齐全。实际派车前必须结合本地路况与法规核实，涉及危险品路线时应通过具备资质的渠道获取审批。"
+    },
+    {
+      "q": "自建路线优化通常在多少辆车规模下达到成本平衡？",
+      "a": "按已核验的常规商业单价（约 $32–$50/司机/月）对比示例含人工自建预算：区域级轻量接口（中值约 $450/月）约在 10–15 名司机持平，国家级高可用路由加 GPS 方案（中值约 $1,300/月）约在 27–41 名司机持平。若不计算内部工程师时间只看现金云账单，临界点数会明显下降，但隐含了人员机会成本。"
+    },
+    {
+      "q": "小车队为了省下每月 $10–$16 的定位费，是否值得自建 Traccar？",
+      "a": "如果单纯为了省钱且需要付运维工时费，通常不划算。Force Fleet Tracking 入门版（$10/设备/月）、One Step GPS（$13.95/辆/月）与 Momentum IoT（年付 $16/资产/月），分别需要 29–45 辆车才能达到 $450/月示例线，需要 82–130 辆车才达到 $1,300/月。若团队已有现成运维或必须接入特殊设备协议并私有存储数据，自建 Traccar 则更有价值。"
+    },
+    {
+      "q": "从商业 SaaS 转向开源自建时，哪些隐性成本最容易漏算？",
+      "a": "最容易漏算的包括：OSM 路网图预处理临时高内存服务器、地图瓦片与地址解析 API 费用、司机手机端拍照签收与离线同步研发、车载 GPS 硬件采购与流量卡费、安全漏洞修复与夜间值守人工，以及 GPL/AGPL 协议相关的法务审查费用。"
+    },
+    {
+      "q": "能否把开源 VRP 求解器与商业地图接口混合搭配使用？",
+      "a": "完全可以，这也是很多务实团队的首选。企业可在内部部署 MIT 或 Apache-2.0 求解器（如 PyVRP、Google OR-Tools 或 VROOM），同时按需购买公开价位的地图瓦片、地理编码或耗时矩阵接口，例如 Stadia Maps（$0/$20/$80/$250 月档）或 Geoapify（$59/$109/$179/$299 月档）。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenRouteService (GIScience/openrouteservice)",
+      "url": "https://github.com/GIScience/openrouteservice"
+    },
+    {
+      "label": "GraphHopper (graphhopper/graphhopper)",
+      "url": "https://github.com/graphhopper/graphhopper"
+    },
+    {
+      "label": "OSRM (Project-OSRM/osrm-backend)",
+      "url": "https://github.com/Project-OSRM/osrm-backend"
+    },
+    {
+      "label": "VROOM (VROOM-Project/vroom)",
+      "url": "https://github.com/VROOM-Project/vroom"
+    },
+    {
+      "label": "Google OR-Tools (google/or-tools)",
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "label": "jsprit (graphhopper/jsprit)",
+      "url": "https://github.com/graphhopper/jsprit"
+    },
+    {
+      "label": "PyVRP (PyVRP/PyVRP)",
+      "url": "https://github.com/PyVRP/PyVRP"
+    },
+    {
+      "label": "pgRouting (pgRouting/pgrouting)",
+      "url": "https://github.com/pgRouting/pgrouting"
+    },
+    {
+      "label": "BRouter (abrensch/brouter)",
+      "url": "https://github.com/abrensch/brouter"
+    },
+    {
+      "label": "RoutingKit (RoutingKit/RoutingKit)",
+      "url": "https://github.com/RoutingKit/RoutingKit"
+    },
+    {
+      "label": "MOTIS (motis-project/motis)",
+      "url": "https://github.com/motis-project/motis"
+    },
+    {
+      "label": "Timefold Solver (TimefoldAI/timefold-solver)",
+      "url": "https://github.com/TimefoldAI/timefold-solver"
+    },
+    {
+      "label": "OSRM Text Instructions (Project-OSRM/osrm-text-instructions)",
+      "url": "https://github.com/Project-OSRM/osrm-text-instructions"
+    },
+    {
+      "label": "VROOM Express (VROOM-Project/vroom-express)",
+      "url": "https://github.com/VROOM-Project/vroom-express"
+    },
+    {
+      "label": "Fleetbase (fleetbase/fleetbase)",
+      "url": "https://github.com/fleetbase/fleetbase"
+    },
+    {
+      "label": "Traccar (traccar/traccar)",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "label": "Traccar Web (traccar/traccar-web)",
+      "url": "https://github.com/traccar/traccar-web"
+    },
+    {
+      "label": "Dawarich (Freika/dawarich)",
+      "url": "https://github.com/Freika/dawarich"
+    },
+    {
+      "label": "OptimoRoute Pricing (Verified 2026-12-25)",
+      "url": "https://optimoroute.com/pricing/"
+    },
+    {
+      "label": "Upper Pricing (Verified 2026-12-25)",
+      "url": "https://www.upperinc.com/pricing/"
+    },
+    {
+      "label": "Routific Pricing (Verified 2026-12-25)",
+      "url": "https://www.routific.com/pricing"
+    },
+    {
+      "label": "Spoke / Circuit Pricing (Verified 2026-12-25)",
+      "url": "https://www.spoke.com/dispatch/pricing"
+    },
+    {
+      "label": "Zeo Route Planner Pricing (Verified 2026-12-25)",
+      "url": "https://zeorouteplanner.com/pricing/"
+    },
+    {
+      "label": "Straightaway Pricing (Verified 2026-12-25)",
+      "url": "https://www.getstraightaway.com/pricing"
+    },
+    {
+      "label": "SmartRoutes Pricing (Verified 2026-12-25)",
+      "url": "https://smartroutes.io/pricing/"
+    },
+    {
+      "label": "RouteSavvy Pricing (Verified 2026-12-25)",
+      "url": "https://www.routesavvy.com/pricing/"
+    },
+    {
+      "label": "RoadWarrior Pricing (Verified 2026-12-25)",
+      "url": "https://roadwarrior.app/pricing/"
+    },
+    {
+      "label": "EasyRoutes Pricing (Verified 2026-12-25)",
+      "url": "https://www.easyroutes.app/pricing"
+    },
+    {
+      "label": "Detrack Pricing (Verified 2026-12-25)",
+      "url": "https://www.detrack.com/pricing/"
+    },
+    {
+      "label": "Shipday Pricing (Verified 2026-12-25)",
+      "url": "https://www.shipday.com/pricing"
+    },
+    {
+      "label": "Tookan Pricing (Verified 2026-12-25)",
+      "url": "https://jungleworks.com/tookan/pricing/"
+    },
+    {
+      "label": "Stream Logistics Pricing (Verified 2026-12-25)",
+      "url": "https://www.go2stream.com/pricing/"
+    },
+    {
+      "label": "One Step GPS Pricing (Verified 2026-12-25)",
+      "url": "https://www.onestepgps.com/pricing"
+    },
+    {
+      "label": "Force Fleet Tracking Pricing (Verified 2026-12-25)",
+      "url": "https://www.forcefleettracking.com/pricing"
+    },
+    {
+      "label": "Momentum IoT Pricing (Verified 2026-12-25)",
+      "url": "https://momentumiot.com/pricing/"
+    },
+    {
+      "label": "Geoapify Pricing (Verified 2026-12-25)",
+      "url": "https://www.geoapify.com/pricing"
+    },
+    {
+      "label": "Stadia Maps Pricing (Verified 2026-12-25)",
+      "url": "https://stadiamaps.com/pricing/"
+    }
+  ]
+}

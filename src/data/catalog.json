@@ -1,0 +1,2184 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "optimoroute",
+      "name": "OptimoRoute",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://optimoroute.com",
+      "pricingUrl": "https://optimoroute.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Lite / Pro",
+        "annualMonthly": 35.1,
+        "monthlyRate": 39.0,
+        "note": "Screenshot verified: Lite $35.10/driver/mo billed annually (10% annual savings -> ~$39 monthly list); Pro $44.10/driver/mo billed annually.",
+        "sourceUrl": "https://optimoroute.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "upperinc",
+      "name": "Upper",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.upperinc.com",
+      "pricingUrl": "https://www.upperinc.com/pricing/",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter / Professional / Optimize",
+        "annualMonthly": 40,
+        "monthlyRate": 40,
+        "note": "Screenshot verified: Starter $40/user/mo (250 stops/route), Professional $48/user/mo (500 stops), Optimize $71/user/mo (1,500 stops); optional in-app nav $20/driver.",
+        "sourceUrl": "https://www.upperinc.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "routific",
+      "name": "Routific",
+      "cat": "route-opt",
+      "model": "freemium",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.routific.com",
+      "pricingUrl": "https://www.routific.com/pricing",
+      "rate": {
+        "unit": "per_order_band",
+        "planName": "Flat Order Tiers",
+        "annualMonthly": 150,
+        "monthlyRate": 150,
+        "includedOrders": 1000,
+        "freeTier": true,
+        "bands": [
+          {
+            "upTo": 100,
+            "annualMonthly": 0,
+            "monthlyRate": 0
+          },
+          {
+            "upTo": 1000,
+            "annualMonthly": 150,
+            "monthlyRate": 150
+          }
+        ],
+        "note": "Screenshot verified: flat $150/mo for up to 1,000 orders/mo (unlimited drivers & dispatchers); free starter tier up to 100 orders; higher bands scale by volume.",
+        "sourceUrl": "https://www.routific.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "route4me",
+      "name": "Route4Me",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://route4me.com",
+      "pricingUrl": "https://route4me.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "spoke",
+      "name": "Spoke (Circuit)",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.spoke.com",
+      "pricingUrl": "https://www.spoke.com/dispatch/pricing",
+      "rate": {
+        "unit": "per_order_band",
+        "planName": "Base + Stop Overage",
+        "annualMonthly": 125,
+        "monthlyRate": 125,
+        "includedOrders": 1000,
+        "overagePerOrder": 0.04,
+        "note": "Live verified: $125/mo base (higher tier $200/mo) plus $0.04 per extra stop over plan allowance.",
+        "sourceUrl": "https://www.spoke.com/dispatch/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "badgermaps",
+      "name": "Badger Maps",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.badgermapping.com",
+      "pricingUrl": "https://www.badgermapping.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "myrouteonline",
+      "name": "MyRouteOnline",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.myrouteonline.com",
+      "pricingUrl": "https://www.myrouteonline.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "zeo",
+      "name": "Zeo Route Planner",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://zeorouteplanner.com",
+      "pricingUrl": "https://zeorouteplanner.com/pricing/",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Fleet Annual",
+        "annualMonthly": 49.92,
+        "monthlyRate": 49.92,
+        "note": "Live verified: $599/yr per driver (~$49.92/mo) including API access.",
+        "sourceUrl": "https://zeorouteplanner.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "straightaway",
+      "name": "Straightaway",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.getstraightaway.com",
+      "pricingUrl": "https://www.getstraightaway.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Annual / Monthly Solo",
+        "annualMonthly": 7.99,
+        "monthlyRate": 7.99,
+        "note": "Live verified: $95.99/yr ($7.99/mo) up to 250 stops per route.",
+        "sourceUrl": "https://www.getstraightaway.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "smartroutes",
+      "name": "SmartRoutes",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://smartroutes.io",
+      "pricingUrl": "https://smartroutes.io/pricing/",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Standard / Pro / Enterprise",
+        "annualMonthly": 32,
+        "monthlyRate": 32,
+        "note": "Live verified: $32 / $54 / $65 per vehicle/mo tiers (optional $15/vehicle add-on).",
+        "sourceUrl": "https://smartroutes.io/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "route-savvy",
+      "name": "RouteSavvy",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.routesavvy.com",
+      "pricingUrl": "https://www.routesavvy.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Monthly Subscription",
+        "annualMonthly": 30,
+        "monthlyRate": 30,
+        "note": "Live verified: $30/mo recurring plus $99 one-time new account setup fee.",
+        "sourceUrl": "https://www.routesavvy.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "roadwarrior",
+      "name": "RoadWarrior",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://roadwarrior.app",
+      "pricingUrl": "https://roadwarrior.app/pricing/",
+      "rate": {
+        "unit": "base_plus_vehicle",
+        "planName": "Solo ($10) / Teams",
+        "baseMonthly": 49,
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "note": "Live verified: Teams $49/mo base (includes 1 driver) + $20/additional driver/mo; Solo plan $10/mo ($120/yr).",
+        "sourceUrl": "https://roadwarrior.app/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mapline",
+      "name": "Mapline",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://mapline.com",
+      "pricingUrl": "https://mapline.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "nextbillion",
+      "name": "NextBillion.ai",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://nextbillion.ai",
+      "pricingUrl": "https://nextbillion.ai/pricing",
+      "rate": null
+    },
+    {
+      "slug": "radar",
+      "name": "Radar",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://radar.com",
+      "pricingUrl": "https://radar.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "workwave-route",
+      "name": "WorkWave Route Manager",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.workwave.com",
+      "pricingUrl": "https://www.workwave.com/route-planning-software",
+      "rate": null
+    },
+    {
+      "slug": "descartes-route",
+      "name": "Descartes Route Planner",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.descartes.com",
+      "pricingUrl": "https://www.descartes.com/",
+      "rate": null
+    },
+    {
+      "slug": "ptv-route",
+      "name": "PTV Group",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.ptvgroup.com",
+      "pricingUrl": "https://www.ptvgroup.com/",
+      "rate": null
+    },
+    {
+      "slug": "mappoint-here",
+      "name": "HERE Routing",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.here.com",
+      "pricingUrl": "https://www.here.com/get-started/pricing",
+      "rate": null
+    },
+    {
+      "slug": "mapbox-opt",
+      "name": "Mapbox Navigation",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.mapbox.com",
+      "pricingUrl": "https://www.mapbox.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "tomtom-maps",
+      "name": "TomTom Routing API",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.tomtom.com",
+      "pricingUrl": "https://developer.tomtom.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "geoapify",
+      "name": "Geoapify",
+      "cat": "route-opt",
+      "model": "freemium",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.geoapify.com",
+      "pricingUrl": "https://www.geoapify.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "API Tiers",
+        "annualMonthly": 59,
+        "monthlyRate": 59,
+        "freeTier": true,
+        "note": "Live verified: $59 / $109 / $179 / $299 per month billed monthly by request rate cap.",
+        "sourceUrl": "https://www.geoapify.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "stadia-maps",
+      "name": "Stadia Maps",
+      "cat": "route-opt",
+      "model": "freemium",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://stadiamaps.com",
+      "pricingUrl": "https://stadiamaps.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Free / Starter / Standard / Pro",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "freeTier": true,
+        "note": "Live verified: $0/mo (200k credits), $20/mo (1M credits), $80/mo (7.5M credits), $250/mo (25M credits).",
+        "sourceUrl": "https://stadiamaps.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "openrouteservice-app",
+      "name": "OpenRouteService",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "🌍 The open source route planner api with plenty of features.",
+      "url": "https://openrouteservice.org",
+      "pricingUrl": "https://github.com/GIScience/openrouteservice",
+      "rate": null,
+      "oss": {
+        "repo": "GIScience/openrouteservice",
+        "license": "GPL-3.0",
+        "stars": 2020,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "easyroutes",
+      "name": "EasyRoutes",
+      "cat": "route-opt",
+      "model": "commercial",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.easyroutes.app",
+      "pricingUrl": "https://www.easyroutes.app/pricing",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Standard / Premium Driver",
+        "annualMonthly": 39,
+        "monthlyRate": 39,
+        "note": "Live verified: $39/driver seat/mo Standard, $59/driver seat/mo Premium.",
+        "sourceUrl": "https://www.easyroutes.app/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "speedyroute",
+      "name": "Speedy Route",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.speedyroute.com",
+      "pricingUrl": "https://www.speedyroute.com/",
+      "rate": null
+    },
+    {
+      "slug": "routexl",
+      "name": "RouteXL",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.routexl.com",
+      "pricingUrl": "https://www.routexl.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "routezilla",
+      "name": "Routezilla",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.routezilla.com",
+      "pricingUrl": "https://www.routezilla.com/",
+      "rate": null
+    },
+    {
+      "slug": "salesrabbit",
+      "name": "SalesRabbit",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.salesrabbit.com",
+      "pricingUrl": "https://www.salesrabbit.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "spotio",
+      "name": "SPOTIO",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://spotio.com",
+      "pricingUrl": "https://spotio.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "logvrp",
+      "name": "LogVRP",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://logvrp.com",
+      "pricingUrl": "https://logvrp.com/",
+      "rate": null
+    },
+    {
+      "slug": "graphhopper-oss",
+      "name": "GraphHopper",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server.",
+      "url": "https://github.com/graphhopper/graphhopper",
+      "pricingUrl": "https://github.com/graphhopper/graphhopper",
+      "rate": null,
+      "oss": {
+        "repo": "graphhopper/graphhopper",
+        "license": "Apache-2.0",
+        "stars": 6867,
+        "pushedAt": "2026-12-22"
+      }
+    },
+    {
+      "slug": "osrm-backend",
+      "name": "OSRM",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Open Source Routing Machine - C++ backend",
+      "url": "https://github.com/Project-OSRM/osrm-backend",
+      "pricingUrl": "https://github.com/Project-OSRM/osrm-backend",
+      "rate": null,
+      "oss": {
+        "repo": "Project-OSRM/osrm-backend",
+        "license": "BSD-2-Clause",
+        "stars": 8320,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "vroom-oss",
+      "name": "VROOM",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Vehicle Routing Open-source Optimization Machine",
+      "url": "https://github.com/VROOM-Project/vroom",
+      "pricingUrl": "https://github.com/VROOM-Project/vroom",
+      "rate": null,
+      "oss": {
+        "repo": "VROOM-Project/vroom",
+        "license": "BSD-2-Clause",
+        "stars": 1958,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "or-tools",
+      "name": "Google OR-Tools",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Google's Operations Research tools:",
+      "url": "https://github.com/google/or-tools",
+      "pricingUrl": "https://github.com/google/or-tools",
+      "rate": null,
+      "oss": {
+        "repo": "google/or-tools",
+        "license": "Apache-2.0",
+        "stars": 14771,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "jsprit",
+      "name": "jsprit",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "jsprit is a java based, open source toolkit for solving rich vehicle routing problems",
+      "url": "https://github.com/graphhopper/jsprit",
+      "pricingUrl": "https://github.com/graphhopper/jsprit",
+      "rate": null,
+      "oss": {
+        "repo": "graphhopper/jsprit",
+        "license": "Apache-2.0",
+        "stars": 1843,
+        "pushedAt": "2026-11-19"
+      }
+    },
+    {
+      "slug": "pyvrp",
+      "name": "PyVRP",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Open-source, state-of-the-art vehicle routing problem solver in an easy-to-use Python package.",
+      "url": "https://github.com/PyVRP/PyVRP",
+      "pricingUrl": "https://github.com/PyVRP/PyVRP",
+      "rate": null,
+      "oss": {
+        "repo": "PyVRP/PyVRP",
+        "license": "MIT",
+        "stars": 756,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "pgrouting",
+      "name": "pgRouting",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Repository contains pgRouting library. Development branch is \"develop\", stable branch is \"master\"",
+      "url": "https://github.com/pgRouting/pgrouting",
+      "pricingUrl": "https://github.com/pgRouting/pgrouting",
+      "rate": null,
+      "oss": {
+        "repo": "pgRouting/pgrouting",
+        "license": "GPL-2.0",
+        "stars": 1453,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "brouter",
+      "name": "BRouter",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "configurable OSM offline router with elevation awareness, Java + Android",
+      "url": "https://github.com/abrensch/brouter",
+      "pricingUrl": "https://github.com/abrensch/brouter",
+      "rate": null,
+      "oss": {
+        "repo": "abrensch/brouter",
+        "license": "MIT",
+        "stars": 771,
+        "pushedAt": "2026-12-18"
+      }
+    },
+    {
+      "slug": "routingkit",
+      "name": "RoutingKit",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "RoutingKit is a C++ library that provides advanced route planning functionality.",
+      "url": "https://github.com/RoutingKit/RoutingKit",
+      "pricingUrl": "https://github.com/RoutingKit/RoutingKit",
+      "rate": null,
+      "oss": {
+        "repo": "RoutingKit/RoutingKit",
+        "license": "BSD-2-Clause",
+        "stars": 491,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "motis",
+      "name": "MOTIS",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "multimodal routing, geocoding, and map tiles",
+      "url": "https://github.com/motis-project/motis",
+      "pricingUrl": "https://github.com/motis-project/motis",
+      "rate": null,
+      "oss": {
+        "repo": "motis-project/motis",
+        "license": "MIT",
+        "stars": 663,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "timefold-solver",
+      "name": "Timefold Solver",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, emp",
+      "url": "https://github.com/TimefoldAI/timefold-solver",
+      "pricingUrl": "https://github.com/TimefoldAI/timefold-solver",
+      "rate": null,
+      "oss": {
+        "repo": "TimefoldAI/timefold-solver",
+        "license": "Apache-2.0",
+        "stars": 1908,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "osrm-text",
+      "name": "OSRM Text Instructions",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Text instructions from OSRM route responses",
+      "url": "https://github.com/Project-OSRM/osrm-text-instructions",
+      "pricingUrl": "https://github.com/Project-OSRM/osrm-text-instructions",
+      "rate": null,
+      "oss": {
+        "repo": "Project-OSRM/osrm-text-instructions",
+        "license": "BSD-2-Clause",
+        "stars": 107,
+        "pushedAt": "2026-12-19"
+      }
+    },
+    {
+      "slug": "vroom-express",
+      "name": "VROOM Express",
+      "cat": "route-opt",
+      "model": "oss",
+      "desc": "Out of the box Node-express server to use VROOM as a web API.",
+      "url": "https://github.com/VROOM-Project/vroom-express",
+      "pricingUrl": "https://github.com/VROOM-Project/vroom-express",
+      "rate": null,
+      "oss": {
+        "repo": "VROOM-Project/vroom-express",
+        "license": "BSD-2-Clause",
+        "stars": 86,
+        "pushedAt": "2025-10-17"
+      }
+    },
+    {
+      "slug": "onfleet",
+      "name": "Onfleet",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://onfleet.com",
+      "pricingUrl": "https://onfleet.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "detrack",
+      "name": "Detrack",
+      "cat": "last-mile",
+      "model": "commercial",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.detrack.com",
+      "pricingUrl": "https://www.detrack.com/pricing/",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Standard / Advanced",
+        "annualMonthly": 29,
+        "monthlyRate": 29,
+        "note": "Live verified: $29/driver/mo (5 office users free); Advanced $39/driver/mo.",
+        "sourceUrl": "https://www.detrack.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "shipday",
+      "name": "Shipday",
+      "cat": "last-mile",
+      "model": "freemium",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.shipday.com",
+      "pricingUrl": "https://www.shipday.com/pricing",
+      "rate": {
+        "unit": "per_order_band",
+        "planName": "300 / 750 / Unlimited Orders",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "includedOrders": 300,
+        "overagePerOrder": 0.2,
+        "freeTier": true,
+        "note": "Live verified: $99/mo includes 300 orders (+$0.20/extra), $199/mo includes 750 orders (+$0.20/extra), $399/mo unlimited per location.",
+        "sourceUrl": "https://www.shipday.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "locate2u",
+      "name": "Locate2u",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.locate2u.com",
+      "pricingUrl": "https://www.locate2u.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "tookan",
+      "name": "Tookan",
+      "cat": "last-mile",
+      "model": "freemium",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://jungleworks.com/tookan/",
+      "pricingUrl": "https://jungleworks.com/tookan/pricing/",
+      "rate": {
+        "unit": "per_order_band",
+        "planName": "Free 100 Tasks + Overage",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "includedOrders": 100,
+        "overagePerOrder": 0.1,
+        "freeTier": true,
+        "note": "Live verified: $0/mo includes 100 tasks & 2 agents, then $0.10 per additional task (annual enterprise licenses $4,999–$6,999).",
+        "sourceUrl": "https://jungleworks.com/tookan/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gsmtasks",
+      "name": "GSMtasks",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://gsmtasks.com",
+      "pricingUrl": "https://gsmtasks.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "elogii",
+      "name": "eLogii",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://elogii.com",
+      "pricingUrl": "https://elogii.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "fareye",
+      "name": "FarEye",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://fareye.com",
+      "pricingUrl": "https://fareye.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "locus",
+      "name": "Locus",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://locus.sh",
+      "pricingUrl": "https://locus.sh/pricing",
+      "rate": null
+    },
+    {
+      "slug": "bringg",
+      "name": "Bringg",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.bringg.com",
+      "pricingUrl": "https://www.bringg.com/",
+      "rate": null
+    },
+    {
+      "slug": "bringoz",
+      "name": "Bringoz",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.bringoz.com",
+      "pricingUrl": "https://www.bringoz.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "dispatchtrack",
+      "name": "DispatchTrack",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.dispatchtrack.com",
+      "pricingUrl": "https://www.dispatchtrack.com/",
+      "rate": null
+    },
+    {
+      "slug": "dispatch-science",
+      "name": "Dispatch Science",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.dispatchscience.com",
+      "pricingUrl": "https://www.dispatchscience.com/",
+      "rate": null
+    },
+    {
+      "slug": "on-time-360",
+      "name": "OnTime 360",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.ontime360.com",
+      "pricingUrl": "https://www.ontime360.com/pricing.aspx",
+      "rate": null
+    },
+    {
+      "slug": "track-pod",
+      "name": "Track-POD",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.track-pod.com",
+      "pricingUrl": "https://www.track-pod.com/",
+      "rate": null
+    },
+    {
+      "slug": "cigo-tracker",
+      "name": "Cigo Tracker",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://cigotracker.com",
+      "pricingUrl": "https://cigotracker.com/",
+      "rate": null
+    },
+    {
+      "slug": "loginext",
+      "name": "LogiNext",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.loginextsolutions.com",
+      "pricingUrl": "https://www.loginextsolutions.com/",
+      "rate": null
+    },
+    {
+      "slug": "shipsy",
+      "name": "Shipsy",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://shipsy.io",
+      "pricingUrl": "https://shipsy.io/",
+      "rate": null
+    },
+    {
+      "slug": "urbantz",
+      "name": "Urbantz",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://urbantz.com",
+      "pricingUrl": "https://urbantz.com/",
+      "rate": null
+    },
+    {
+      "slug": "one-rail",
+      "name": "OneRail",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.onerail.com",
+      "pricingUrl": "https://www.onerail.com/",
+      "rate": null
+    },
+    {
+      "slug": "parcel-perform",
+      "name": "Parcel Perform",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.parcelperform.com",
+      "pricingUrl": "https://www.parcelperform.com/",
+      "rate": null
+    },
+    {
+      "slug": "project44",
+      "name": "project44",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.project44.com",
+      "pricingUrl": "https://www.project44.com/",
+      "rate": null
+    },
+    {
+      "slug": "fourkites",
+      "name": "FourKites",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.fourkites.com",
+      "pricingUrl": "https://www.fourkites.com/",
+      "rate": null
+    },
+    {
+      "slug": "nash-delivery",
+      "name": "Nash",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.usenash.com",
+      "pricingUrl": "https://www.usenash.com/",
+      "rate": null
+    },
+    {
+      "slug": "stupefy-stuart",
+      "name": "Stuart",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://stuart.com",
+      "pricingUrl": "https://stuart.com/",
+      "rate": null
+    },
+    {
+      "slug": "burq",
+      "name": "Burq",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.burqup.com",
+      "pricingUrl": "https://www.burqup.com/",
+      "rate": null
+    },
+    {
+      "slug": "local-express",
+      "name": "Local Express",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://local.express",
+      "pricingUrl": "https://local.express/",
+      "rate": null
+    },
+    {
+      "slug": "stream-tech",
+      "name": "Stream Logistics",
+      "cat": "last-mile",
+      "model": "commercial",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.go2stream.com",
+      "pricingUrl": "https://www.go2stream.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "10-Vehicle Starter Band",
+        "annualMonthly": 65,
+        "monthlyRate": 65,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 65,
+            "monthlyRate": 65
+          },
+          {
+            "upTo": 30,
+            "annualMonthly": 259,
+            "monthlyRate": 259
+          },
+          {
+            "upTo": 10000,
+            "annualMonthly": 452,
+            "monthlyRate": 452
+          }
+        ],
+        "note": "Live verified: £50 (~$65 USD/mo) up to 10 vehicles, £200 (~$259 USD/mo) tier, £350 (~$452 USD/mo) tier.",
+        "sourceUrl": "https://www.go2stream.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "delivery-biz",
+      "name": "DeliveryBizPro",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.deliverybizpro.com",
+      "pricingUrl": "https://www.deliverybizpro.com/",
+      "rate": null
+    },
+    {
+      "slug": "dispatch-it",
+      "name": "Dispatch",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.dispatchit.com",
+      "pricingUrl": "https://www.dispatchit.com/",
+      "rate": null
+    },
+    {
+      "slug": "curri",
+      "name": "Curri",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.curri.com",
+      "pricingUrl": "https://www.curri.com/",
+      "rate": null
+    },
+    {
+      "slug": "fleetbase-oss",
+      "name": "Fleetbase",
+      "cat": "last-mile",
+      "model": "oss",
+      "desc": "Modular logistics and supply chain operating system (LSOS)",
+      "url": "https://github.com/fleetbase/fleetbase",
+      "pricingUrl": "https://github.com/fleetbase/fleetbase",
+      "rate": null,
+      "oss": {
+        "repo": "fleetbase/fleetbase",
+        "license": "AGPL-3.0",
+        "stars": 5186,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "deliv-app",
+      "name": "Delivery Solutions",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.deliverysolutions.co",
+      "pricingUrl": "https://www.deliverysolutions.co/",
+      "rate": null
+    },
+    {
+      "slug": "late-shipment",
+      "name": "LateShipment",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.lateshipment.com",
+      "pricingUrl": "https://www.lateshipment.com/",
+      "rate": null
+    },
+    {
+      "slug": "shipper-hq",
+      "name": "ShipperHQ",
+      "cat": "last-mile",
+      "model": "quote",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://shipperhq.com",
+      "pricingUrl": "https://shipperhq.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "onestepgps",
+      "name": "One Step GPS",
+      "cat": "fleet-gps",
+      "model": "commercial",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.onestepgps.com",
+      "pricingUrl": "https://www.onestepgps.com/pricing",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "No-Contract GPS",
+        "annualMonthly": 13.95,
+        "monthlyRate": 13.95,
+        "note": "Screenshot verified: $13.95/vehicle/mo with free tracking device and no long-term contract.",
+        "sourceUrl": "https://www.onestepgps.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "samsara",
+      "name": "Samsara",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.samsara.com",
+      "pricingUrl": "https://www.samsara.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "motive",
+      "name": "Motive",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://gomotive.com",
+      "pricingUrl": "https://gomotive.com/",
+      "rate": null
+    },
+    {
+      "slug": "geotab",
+      "name": "Geotab",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.geotab.com",
+      "pricingUrl": "https://www.geotab.com/",
+      "rate": null
+    },
+    {
+      "slug": "verizon-connect",
+      "name": "Verizon Connect",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.verizonconnect.com",
+      "pricingUrl": "https://www.verizonconnect.com/",
+      "rate": null
+    },
+    {
+      "slug": "lytx",
+      "name": "Lytx",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.lytx.com",
+      "pricingUrl": "https://www.lytx.com/",
+      "rate": null
+    },
+    {
+      "slug": "linxup",
+      "name": "Linxup",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.linxup.com",
+      "pricingUrl": "https://www.linxup.com/pricing.html",
+      "rate": null
+    },
+    {
+      "slug": "azuga",
+      "name": "Azuga",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.azuga.com",
+      "pricingUrl": "https://www.azuga.com/",
+      "rate": null
+    },
+    {
+      "slug": "zubie",
+      "name": "Zubie",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://zubie.com",
+      "pricingUrl": "https://zubie.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "clearpathgps",
+      "name": "ClearPathGPS",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.clearpathgps.com",
+      "pricingUrl": "https://www.clearpathgps.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "gpstrackit",
+      "name": "GPS Trackit",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://gpstrackit.com",
+      "pricingUrl": "https://gpstrackit.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "forcefleet",
+      "name": "Force Fleet Tracking",
+      "cat": "fleet-gps",
+      "model": "commercial",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.forcefleettracking.com",
+      "pricingUrl": "https://www.forcefleettracking.com/pricing",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Starter / Pro GPS",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "note": "Live verified: $10/device/mo starter, $20/device/mo pro; hardware $59 or $149 one-time.",
+        "sourceUrl": "https://www.forcefleettracking.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gps-insight",
+      "name": "GPS Insight",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.gpsinsight.com",
+      "pricingUrl": "https://www.gpsinsight.com/",
+      "rate": null
+    },
+    {
+      "slug": "teletrac-navman",
+      "name": "Teletrac Navman",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.teletracnavman.com",
+      "pricingUrl": "https://www.teletracnavman.com/",
+      "rate": null
+    },
+    {
+      "slug": "webfleet",
+      "name": "Webfleet",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.webfleet.com",
+      "pricingUrl": "https://www.webfleet.com/",
+      "rate": null
+    },
+    {
+      "slug": "quartix",
+      "name": "Quartix",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.quartix.com",
+      "pricingUrl": "https://www.quartix.com/en-us/",
+      "rate": null
+    },
+    {
+      "slug": "bouncie",
+      "name": "Bouncie",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.bouncie.com",
+      "pricingUrl": "https://www.bouncie.com/",
+      "rate": null
+    },
+    {
+      "slug": "mastrack",
+      "name": "MasTrack",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.mastrack.com",
+      "pricingUrl": "https://www.mastrack.com/",
+      "rate": null
+    },
+    {
+      "slug": "spytec",
+      "name": "Spytec GPS",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.spytec.com",
+      "pricingUrl": "https://www.spytec.com/",
+      "rate": null
+    },
+    {
+      "slug": "trimble-trans",
+      "name": "Trimble Transportation",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://transportation.trimble.com",
+      "pricingUrl": "https://transportation.trimble.com/",
+      "rate": null
+    },
+    {
+      "slug": "omnitracs",
+      "name": "Omnitracs",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.omnitracs.com",
+      "pricingUrl": "https://www.omnitracs.com/",
+      "rate": null
+    },
+    {
+      "slug": "netradyne",
+      "name": "Netradyne",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.netradyne.com",
+      "pricingUrl": "https://www.netradyne.com/",
+      "rate": null
+    },
+    {
+      "slug": "fleetx",
+      "name": "Fleetx",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.fleetx.io",
+      "pricingUrl": "https://www.fleetx.io/",
+      "rate": null
+    },
+    {
+      "slug": "wialon",
+      "name": "Wialon",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://wialon.com",
+      "pricingUrl": "https://wialon.com/",
+      "rate": null
+    },
+    {
+      "slug": "fleetup",
+      "name": "FleetUp",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://fleetup.com",
+      "pricingUrl": "https://fleetup.com/",
+      "rate": null
+    },
+    {
+      "slug": "radius-telematics",
+      "name": "Radius",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.radius.com",
+      "pricingUrl": "https://www.radius.com/",
+      "rate": null
+    },
+    {
+      "slug": "bigroad",
+      "name": "BigRoad",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.bigroad.com",
+      "pricingUrl": "https://www.bigroad.com/",
+      "rate": null
+    },
+    {
+      "slug": "switchboard-eld",
+      "name": "Switchboard",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.onswitchboard.com",
+      "pricingUrl": "https://www.onswitchboard.com/",
+      "rate": null
+    },
+    {
+      "slug": "hos247",
+      "name": "HOS247",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://hos247.com",
+      "pricingUrl": "https://hos247.com/",
+      "rate": null
+    },
+    {
+      "slug": "truckx",
+      "name": "TruckX",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://truckx.com",
+      "pricingUrl": "https://truckx.com/",
+      "rate": null
+    },
+    {
+      "slug": "trackyourtruck",
+      "name": "Track Your Truck",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.trackyourtruck.com",
+      "pricingUrl": "https://www.trackyourtruck.com/",
+      "rate": null
+    },
+    {
+      "slug": "traccar-oss",
+      "name": "Traccar",
+      "cat": "fleet-gps",
+      "model": "oss",
+      "desc": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+      "url": "https://github.com/traccar/traccar",
+      "pricingUrl": "https://github.com/traccar/traccar",
+      "rate": null,
+      "oss": {
+        "repo": "traccar/traccar",
+        "license": "Apache-2.0",
+        "stars": 8409,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "traccar-web",
+      "name": "Traccar Web",
+      "cat": "fleet-gps",
+      "model": "oss",
+      "desc": "Web dashboard for Traccar, the open source GPS tracking platform",
+      "url": "https://github.com/traccar/traccar-web",
+      "pricingUrl": "https://github.com/traccar/traccar-web",
+      "rate": null,
+      "oss": {
+        "repo": "traccar/traccar-web",
+        "license": "Apache-2.0",
+        "stars": 1215,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "dawarich",
+      "name": "Dawarich",
+      "cat": "fleet-gps",
+      "model": "oss",
+      "desc": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+      "url": "https://github.com/Freika/dawarich",
+      "pricingUrl": "https://github.com/Freika/dawarich",
+      "rate": null,
+      "oss": {
+        "repo": "Freika/dawarich",
+        "license": "AGPL-3.0",
+        "stars": 11236,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fleet-hawk",
+      "name": "GPSwox",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.gpswox.com",
+      "pricingUrl": "https://www.gpswox.com/en/pricing",
+      "rate": null
+    },
+    {
+      "slug": "matrack",
+      "name": "Matrack",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.matrackinc.com",
+      "pricingUrl": "https://www.matrackinc.com/",
+      "rate": null
+    },
+    {
+      "slug": "momentum-iot",
+      "name": "Momentum IoT",
+      "cat": "fleet-gps",
+      "model": "commercial",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://momentumiot.com",
+      "pricingUrl": "https://momentumiot.com/pricing/",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Eagle One GPS",
+        "annualMonthly": 16,
+        "monthlyRate": 20,
+        "note": "Live verified: $16/asset/mo billed annually ($20/asset/mo month-to-month).",
+        "sourceUrl": "https://momentumiot.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "roserocket",
+      "name": "Rose Rocket",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.roserocket.com",
+      "pricingUrl": "https://www.roserocket.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "trucklogics",
+      "name": "TruckLogics",
+      "cat": "freight-tms",
+      "model": "commercial",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.trucklogics.com",
+      "pricingUrl": "https://www.trucklogics.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Small / Fleet TMS",
+        "annualMonthly": 35.96,
+        "monthlyRate": 35.96,
+        "note": "Live verified: $35.96/mo billed yearly starter TMS; larger carrier tier $89.96/mo billed yearly.",
+        "sourceUrl": "https://www.trucklogics.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tailwindtms",
+      "name": "Tailwind TMS",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.tailwindtransportationsoftware.com",
+      "pricingUrl": "https://www.tailwindtransportationsoftware.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "alvys",
+      "name": "Alvys",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://alvys.com",
+      "pricingUrl": "https://alvys.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "drdispatch",
+      "name": "Dr Dispatch",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.drdispatch.com",
+      "pricingUrl": "https://www.drdispatch.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "ascendtms",
+      "name": "AscendTMS",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.inmotionglobal.com",
+      "pricingUrl": "https://www.inmotionglobal.com/",
+      "rate": null
+    },
+    {
+      "slug": "tai-software",
+      "name": "Tai Software",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://tai-software.com",
+      "pricingUrl": "https://tai-software.com/",
+      "rate": null
+    },
+    {
+      "slug": "turvo",
+      "name": "Turvo",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.turvo.com",
+      "pricingUrl": "https://www.turvo.com/",
+      "rate": null
+    },
+    {
+      "slug": "magaya",
+      "name": "Magaya",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.magaya.com",
+      "pricingUrl": "https://www.magaya.com/",
+      "rate": null
+    },
+    {
+      "slug": "cargowise",
+      "name": "CargoWise",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.cargowise.com",
+      "pricingUrl": "https://www.cargowise.com/",
+      "rate": null
+    },
+    {
+      "slug": "flexport",
+      "name": "Flexport",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.flexport.com",
+      "pricingUrl": "https://www.flexport.com/",
+      "rate": null
+    },
+    {
+      "slug": "manhattan-tms",
+      "name": "Manhattan Associates",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.manh.com",
+      "pricingUrl": "https://www.manh.com/",
+      "rate": null
+    },
+    {
+      "slug": "kuebix",
+      "name": "Kuebix",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.kuebix.com",
+      "pricingUrl": "https://www.kuebix.com/",
+      "rate": null
+    },
+    {
+      "slug": "freightpop",
+      "name": "FreightPOP",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.freightpop.com",
+      "pricingUrl": "https://www.freightpop.com/",
+      "rate": null
+    },
+    {
+      "slug": "transporeon",
+      "name": "Transporeon",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.transporeon.com",
+      "pricingUrl": "https://www.transporeon.com/",
+      "rate": null
+    },
+    {
+      "slug": "shipwell",
+      "name": "Shipwell",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.shipwell.com",
+      "pricingUrl": "https://www.shipwell.com/",
+      "rate": null
+    },
+    {
+      "slug": "dat-solutions",
+      "name": "DAT Freight",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.dat.com",
+      "pricingUrl": "https://www.dat.com/",
+      "rate": null
+    },
+    {
+      "slug": "truckstop",
+      "name": "Truckstop",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://truckstop.com",
+      "pricingUrl": "https://truckstop.com/",
+      "rate": null
+    },
+    {
+      "slug": "loadsmart",
+      "name": "Loadsmart",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://loadsmart.com",
+      "pricingUrl": "https://loadsmart.com/",
+      "rate": null
+    },
+    {
+      "slug": "central-dispatch",
+      "name": "Central Dispatch",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.centraldispatch.com",
+      "pricingUrl": "https://www.centraldispatch.com/",
+      "rate": null
+    },
+    {
+      "slug": "revent-tms",
+      "name": "PCS Software",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.pcssoft.com",
+      "pricingUrl": "https://www.pcssoft.com/",
+      "rate": null
+    },
+    {
+      "slug": "its-dispatch",
+      "name": "ITS Dispatch",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.truckstop.com/product/tms/",
+      "pricingUrl": "https://www.truckstop.com/product/tms/",
+      "rate": null
+    },
+    {
+      "slug": "3gtms",
+      "name": "3GTMS",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.3gtms.com",
+      "pricingUrl": "https://www.3gtms.com/",
+      "rate": null
+    },
+    {
+      "slug": "bluejay",
+      "name": "e2open TMS",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.e2open.com",
+      "pricingUrl": "https://www.e2open.com/",
+      "rate": null
+    },
+    {
+      "slug": "logistically",
+      "name": "Logistically",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.logisticallyinc.com",
+      "pricingUrl": "https://www.logisticallyinc.com/",
+      "rate": null
+    },
+    {
+      "slug": "easy-dispatch",
+      "name": "Torqata",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.qwyk.io",
+      "pricingUrl": "https://www.qwyk.io/",
+      "rate": null
+    },
+    {
+      "slug": "freightos",
+      "name": "Freightos",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.freightos.com",
+      "pricingUrl": "https://www.freightos.com/",
+      "rate": null
+    },
+    {
+      "slug": "nshift",
+      "name": "nShift",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://nshift.com",
+      "pricingUrl": "https://nshift.com/",
+      "rate": null
+    },
+    {
+      "slug": "alpega",
+      "name": "Alpega TMS",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.alpegagroup.com",
+      "pricingUrl": "https://www.alpegagroup.com/",
+      "rate": null
+    },
+    {
+      "slug": "carlo-tms",
+      "name": "Cargoo",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.cargoo.com",
+      "pricingUrl": "https://www.cargoo.com/",
+      "rate": null
+    },
+    {
+      "slug": "opendock",
+      "name": "Opendock",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.opendock.com",
+      "pricingUrl": "https://www.opendock.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "datadocks",
+      "name": "DataDocks",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://datadocks.com",
+      "pricingUrl": "https://datadocks.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "goramp",
+      "name": "GoRamp",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.goramp.com",
+      "pricingUrl": "https://www.goramp.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "yardview",
+      "name": "YardView",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.yardview.com",
+      "pricingUrl": "https://www.yardview.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "c3solutions",
+      "name": "C3 Solutions",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.c3solutions.com",
+      "pricingUrl": "https://www.c3solutions.com/",
+      "rate": null
+    },
+    {
+      "slug": "kaleris",
+      "name": "Kaleris",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.kaleris.com",
+      "pricingUrl": "https://www.kaleris.com/",
+      "rate": null
+    },
+    {
+      "slug": "yard-mgmt-inc",
+      "name": "Yard Management Solutions",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.yardmanagementsolutions.com",
+      "pricingUrl": "https://www.yardmanagementsolutions.com/",
+      "rate": null
+    },
+    {
+      "slug": "exotrac",
+      "name": "Exotrac",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.exotrac.com",
+      "pricingUrl": "https://www.exotrac.com/",
+      "rate": null
+    },
+    {
+      "slug": "pinclick-yms",
+      "name": "Peripass",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.peripass.com",
+      "pricingUrl": "https://www.peripass.com/",
+      "rate": null
+    },
+    {
+      "slug": "cargoclix",
+      "name": "Cargoclix",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.cargoclix.com",
+      "pricingUrl": "https://www.cargoclix.com/",
+      "rate": null
+    },
+    {
+      "slug": "gospotcheck-dock",
+      "name": "MyCarrier",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://go.mycarrier.io",
+      "pricingUrl": "https://go.mycarrier.io/",
+      "rate": null
+    },
+    {
+      "slug": "docksch",
+      "name": "DockScheduler",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.myq.io",
+      "pricingUrl": "https://www.myq.io/",
+      "rate": null
+    },
+    {
+      "slug": "trinity-yms",
+      "name": "Transplace",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.uberfreight.com",
+      "pricingUrl": "https://www.uberfreight.com/",
+      "rate": null
+    },
+    {
+      "slug": "blue-yonder-yms",
+      "name": "Blue Yonder",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://blueyonder.com",
+      "pricingUrl": "https://blueyonder.com/",
+      "rate": null
+    },
+    {
+      "slug": "kinaxis",
+      "name": "Oracle OTM",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.oracle.com/scm/logistics/transportation-management/",
+      "pricingUrl": "https://www.oracle.com/scm/logistics/transportation-management/",
+      "rate": null
+    },
+    {
+      "slug": "dcs-dock",
+      "name": "Körber Yard",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.koerber-supplychain.com",
+      "pricingUrl": "https://www.koerber-supplychain.com/",
+      "rate": null
+    },
+    {
+      "slug": "depot-dock",
+      "name": "Generix Group",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.generixgroup.com",
+      "pricingUrl": "https://www.generixgroup.com/",
+      "rate": null
+    },
+    {
+      "slug": "softeon",
+      "name": "Softeon",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.softeon.com",
+      "pricingUrl": "https://www.softeon.com/",
+      "rate": null
+    },
+    {
+      "slug": "tec-sys",
+      "name": "Tecsys",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.tecsys.com",
+      "pricingUrl": "https://www.tecsys.com/",
+      "rate": null
+    },
+    {
+      "slug": "made4net",
+      "name": "Made4net",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://made4net.com",
+      "pricingUrl": "https://made4net.com/",
+      "rate": null
+    },
+    {
+      "slug": "infios",
+      "name": "Infios",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.infios.com",
+      "pricingUrl": "https://www.infios.com/",
+      "rate": null
+    },
+    {
+      "slug": "cartoncloud",
+      "name": "CartonCloud",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.cartoncloud.com",
+      "pricingUrl": "https://www.cartoncloud.com/pricing/",
+      "rate": null
+    },
+    {
+      "slug": "extensiv",
+      "name": "Extensiv",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.extensiv.com",
+      "pricingUrl": "https://www.extensiv.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "deposco",
+      "name": "Deposco",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://deposco.com",
+      "pricingUrl": "https://deposco.com/",
+      "rate": null
+    },
+    {
+      "slug": "descartes-yms",
+      "name": "Descartes YMS",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.descartes.com/solutions/transportation-management",
+      "pricingUrl": "https://www.descartes.com/solutions/transportation-management",
+      "rate": null
+    },
+    {
+      "slug": "napse-dock",
+      "name": "Qad Precision",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.qad.com",
+      "pricingUrl": "https://www.qad.com/",
+      "rate": null
+    },
+    {
+      "slug": "shipper-dock",
+      "name": "ShipX",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.shipx.com",
+      "pricingUrl": "https://www.shipx.com/",
+      "rate": null
+    },
+    {
+      "slug": "dockflow",
+      "name": "Dockflow",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.dockflow.com",
+      "pricingUrl": "https://www.dockflow.com/",
+      "rate": null
+    },
+    {
+      "slug": "route-manager",
+      "name": "RouteManager",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://www.workwave.com/route-manager",
+      "pricingUrl": "https://www.workwave.com/route-manager",
+      "rate": null
+    },
+    {
+      "slug": "route-perfect",
+      "name": "Geotab Route",
+      "cat": "route-opt",
+      "model": "quote",
+      "desc": "Multi-stop route planning, territory sequencing, and vehicle routing optimization platform.",
+      "url": "https://marketplace.geotab.com",
+      "pricingUrl": "https://marketplace.geotab.com/",
+      "rate": null
+    },
+    {
+      "slug": "fleet-io",
+      "name": "Fleetio",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.fleetio.com",
+      "pricingUrl": "https://www.fleetio.com/pricing",
+      "rate": null
+    },
+    {
+      "slug": "rta-fleet",
+      "name": "RTA Fleet",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://rtafleet.com",
+      "pricingUrl": "https://rtafleet.com/",
+      "rate": null
+    },
+    {
+      "slug": "fleet-pal",
+      "name": "FleetPal",
+      "cat": "fleet-gps",
+      "model": "quote",
+      "desc": "Vehicle GPS tracking, driver telematics, dashcam safety, and ELD hardware-software platform.",
+      "url": "https://www.fleetpal.io",
+      "pricingUrl": "https://www.fleetpal.io/",
+      "rate": null
+    },
+    {
+      "slug": "trucker-path",
+      "name": "Trucker Path",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://truckerpath.com",
+      "pricingUrl": "https://truckerpath.com/",
+      "rate": null
+    },
+    {
+      "slug": "freight-tiger",
+      "name": "FreightTiger",
+      "cat": "freight-tms",
+      "model": "quote",
+      "desc": "Freight brokerage, carrier dispatch, load management, and transportation management system.",
+      "url": "https://www.freighttiger.com",
+      "pricingUrl": "https://www.freighttiger.com/",
+      "rate": null
+    },
+    {
+      "slug": "open-dock-app",
+      "name": "AppointmentPlus",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.daySmart.com/appointments/",
+      "pricingUrl": "https://www.daysmart.com/appointments/",
+      "rate": null
+    },
+    {
+      "slug": "cargo-stream",
+      "name": "CargoStream",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.cargostream.com",
+      "pricingUrl": "https://www.cargostream.com/",
+      "rate": null
+    },
+    {
+      "slug": "goramp-dock",
+      "name": "TransFollow",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.transfollow.org",
+      "pricingUrl": "https://www.transfollow.org/",
+      "rate": null
+    },
+    {
+      "slug": "shipedge",
+      "name": "Shipedge",
+      "cat": "yard-dock",
+      "model": "quote",
+      "desc": "Warehouse dock appointment booking, trailer yard visibility, and gate check-in software.",
+      "url": "https://www.shipedge.com",
+      "pricingUrl": "https://www.shipedge.com/",
+      "rate": null
+    },
+    {
+      "slug": "ship-bob",
+      "name": "EasyPost",
+      "cat": "last-mile",
+      "model": "freemium",
+      "desc": "Last-mile delivery dispatch, live ETA tracking, and electronic proof of delivery software.",
+      "url": "https://www.easypost.com",
+      "pricingUrl": "https://www.easypost.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "EasyPost Developer / Growth",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "freeTier": true,
+        "note": "Live verified: $20/mo platform fee plus per-label shipping charges ($0.03/shipment enterprise reference).",
+        "sourceUrl": "https://www.easypost.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    }
+  ]
+}

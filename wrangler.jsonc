@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "route-harrier-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "route-harrier-dir-dev",
+      "routes": [{ "pattern": "routeharrier-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "80c93739a4b89f4e97bd938584c57fd4"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "route-harrier-dir-db-dev",
+          "database_id": "8a82f394-28e1-4f1a-9e2d-fa6e204c3cf9"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "route-harrier-dir",
+      "routes": [{ "pattern": "routeharrier.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["41 9 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "80c93739a4b89f4e97bd938584c57fd4"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "route-harrier-dir-db",
+          "database_id": "c5725e07-e10b-49a4-8c40-c047c9566627"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

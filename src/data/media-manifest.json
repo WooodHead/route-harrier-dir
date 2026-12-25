@@ -1,0 +1,1280 @@
+{
+  "optimoroute": {
+    "logo": "/media/items/logos/optimoroute.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/optimoroute.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upperinc": {
+    "logo": "/media/items/logos/upperinc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/upperinc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spoke": {
+    "logo": "/media/items/logos/spoke.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spoke.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "myrouteonline": {
+    "logo": "/media/items/logos/myrouteonline.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/myrouteonline.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "route4me": {
+    "logo": "/media/items/logos/route4me.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/route4me.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "badgermaps": {
+    "logo": "/media/items/logos/badgermaps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/badgermaps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routific": {
+    "logo": "/media/items/logos/routific.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/routific.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "roadwarrior": {
+    "logo": "/media/items/logos/roadwarrior.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/roadwarrior.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "straightaway": {
+    "logo": "/media/items/logos/straightaway.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/straightaway.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zeo": {
+    "logo": "/media/items/logos/zeo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zeo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartroutes": {
+    "logo": "/media/items/logos/smartroutes.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smartroutes.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "route-savvy": {
+    "logo": "/media/items/logos/route-savvy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/route-savvy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mapline": {
+    "logo": "/media/items/logos/mapline.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mapline.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "radar": {
+    "logo": "/media/items/logos/radar.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/radar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nextbillion": {
+    "logo": "/media/items/logos/nextbillion.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/nextbillion.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "workwave-route": {
+    "logo": "/media/items/logos/workwave-route.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/workwave-route.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "descartes-route": {
+    "logo": "/media/items/logos/descartes-route.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/descartes-route.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mappoint-here": {
+    "logo": "/media/items/logos/mappoint-here.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mappoint-here.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tomtom-maps": {
+    "logo": "/media/items/logos/tomtom-maps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tomtom-maps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "geoapify": {
+    "logo": "/media/items/logos/geoapify.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/geoapify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mapbox-opt": {
+    "logo": "/media/items/logos/mapbox-opt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mapbox-opt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ptv-route": {
+    "logo": "/media/items/logos/ptv-route.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ptv-route.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyroutes": {
+    "logo": "/media/items/logos/easyroutes.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyroutes.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stadia-maps": {
+    "logo": "/media/items/logos/stadia-maps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stadia-maps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "speedyroute": {
+    "logo": "/media/items/logos/speedyroute.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/speedyroute.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routezilla": {
+    "logo": "/media/items/logos/routezilla.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/routezilla.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "graphhopper-oss": {
+    "logo": "/media/items/logos/graphhopper-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/graphhopper-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "routexl": {
+    "logo": "/media/items/logos/routexl.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/routexl.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "osrm-backend": {
+    "logo": "/media/items/logos/osrm-backend.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/osrm-backend.jpg",
+    "previewSource": "github-og"
+  },
+  "vroom-oss": {
+    "logo": "/media/items/logos/vroom-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/vroom-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "or-tools": {
+    "logo": "/media/items/logos/or-tools.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/or-tools.jpg",
+    "previewSource": "github-og"
+  },
+  "salesrabbit": {
+    "logo": "/media/items/logos/salesrabbit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/salesrabbit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jsprit": {
+    "logo": "/media/items/logos/jsprit.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/jsprit.jpg",
+    "previewSource": "github-og"
+  },
+  "logvrp": {
+    "logo": "/media/items/logos/logvrp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/logvrp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pyvrp": {
+    "logo": "/media/items/logos/pyvrp.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pyvrp.jpg",
+    "previewSource": "github-og"
+  },
+  "spotio": {
+    "logo": "/media/items/logos/spotio.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/spotio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "openrouteservice-app": {
+    "logo": "/media/items/logos/openrouteservice-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/openrouteservice-app.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brouter": {
+    "logo": "/media/items/logos/brouter.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/brouter.jpg",
+    "previewSource": "github-og"
+  },
+  "pgrouting": {
+    "logo": "/media/items/logos/pgrouting.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pgrouting.jpg",
+    "previewSource": "github-og"
+  },
+  "routingkit": {
+    "logo": "/media/items/logos/routingkit.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/routingkit.jpg",
+    "previewSource": "github-og"
+  },
+  "vroom-express": {
+    "logo": "/media/items/logos/vroom-express.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/vroom-express.jpg",
+    "previewSource": "github-og"
+  },
+  "osrm-text": {
+    "logo": "/media/items/logos/osrm-text.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/osrm-text.jpg",
+    "previewSource": "github-og"
+  },
+  "motis": {
+    "logo": "/media/items/logos/motis.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/motis.jpg",
+    "previewSource": "github-og"
+  },
+  "timefold-solver": {
+    "logo": "/media/items/logos/timefold-solver.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/timefold-solver.jpg",
+    "previewSource": "github-og"
+  },
+  "onfleet": {
+    "logo": "/media/items/logos/onfleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onfleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "locate2u": {
+    "logo": "/media/items/logos/locate2u.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/locate2u.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipday": {
+    "logo": "/media/items/logos/shipday.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shipday.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "detrack": {
+    "logo": "/media/items/logos/detrack.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/detrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "elogii": {
+    "logo": "/media/items/logos/elogii.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/elogii.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tookan": {
+    "logo": "/media/items/logos/tookan.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tookan.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gsmtasks": {
+    "logo": "/media/items/logos/gsmtasks.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gsmtasks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fareye": {
+    "logo": "/media/items/logos/fareye.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fareye.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bringg": {
+    "logo": "/media/items/logos/bringg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bringg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beans-ai": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "dispatchtrack": {
+    "logo": "/media/items/logos/dispatchtrack.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dispatchtrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "locus": {
+    "logo": "/media/items/logos/locus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/locus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bringoz": {
+    "logo": "/media/items/logos/bringoz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bringoz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "track-pod": {
+    "logo": "/media/items/logos/track-pod.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/track-pod.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dispatch-science": {
+    "logo": "/media/items/logos/dispatch-science.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dispatch-science.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "on-time-360": {
+    "logo": "/media/items/logos/on-time-360.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/on-time-360.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "getswift": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "cigo-tracker": {
+    "logo": "/media/items/logos/cigo-tracker.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cigo-tracker.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "one-rail": {
+    "logo": "/media/items/logos/one-rail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/one-rail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "urbantz": {
+    "logo": "/media/items/logos/urbantz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/urbantz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipsy": {
+    "logo": "/media/items/logos/shipsy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shipsy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "loginext": {
+    "logo": "/media/items/logos/loginext.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loginext.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "parcel-perform": {
+    "logo": "/media/items/logos/parcel-perform.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/parcel-perform.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "project44": {
+    "logo": "/media/items/logos/project44.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/project44.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fourkites": {
+    "logo": "/media/items/logos/fourkites.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fourkites.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nash-delivery": {
+    "logo": "/media/items/logos/nash-delivery.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nash-delivery.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "local-express": {
+    "logo": "/media/items/logos/local-express.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/local-express.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetbase-oss": {
+    "logo": "/media/items/logos/fleetbase-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/fleetbase-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "burq": {
+    "logo": "/media/items/logos/burq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/burq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dispatch-it": {
+    "logo": "/media/items/logos/dispatch-it.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dispatch-it.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stupefy-stuart": {
+    "logo": "/media/items/logos/stupefy-stuart.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/stupefy-stuart.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "parcellab": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "curri": {
+    "logo": "/media/items/logos/curri.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/curri.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stream-tech": {
+    "logo": "/media/items/logos/stream-tech.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/stream-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routin": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "deliv-app": {
+    "logo": "/media/items/logos/deliv-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/deliv-app.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onestepgps": {
+    "logo": "/media/items/logos/onestepgps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onestepgps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "delivery-biz": {
+    "logo": "/media/items/logos/delivery-biz.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/delivery-biz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipper-hq": {
+    "logo": "/media/items/logos/shipper-hq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shipper-hq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "late-shipment": {
+    "logo": "/media/items/logos/late-shipment.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/late-shipment.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "motive": {
+    "logo": "/media/items/logos/motive.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/motive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lytx": {
+    "logo": "/media/items/logos/lytx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lytx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "samsara": {
+    "logo": "/media/items/logos/samsara.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/samsara.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "verizon-connect": {
+    "logo": "/media/items/logos/verizon-connect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/verizon-connect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linxup": {
+    "logo": "/media/items/logos/linxup.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/linxup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clearpathgps": {
+    "logo": "/media/items/logos/clearpathgps.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/clearpathgps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "geotab": {
+    "logo": "/media/items/logos/geotab.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/geotab.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "azuga": {
+    "logo": "/media/items/logos/azuga.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/azuga.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gpstrackit": {
+    "logo": "/media/items/logos/gpstrackit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gpstrackit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zubie": {
+    "logo": "/media/items/logos/zubie.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zubie.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gps-insight": {
+    "logo": "/media/items/logos/gps-insight.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/gps-insight.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mastrack": {
+    "logo": "/media/items/logos/mastrack.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mastrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "forcefleet": {
+    "logo": "/media/items/logos/forcefleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/forcefleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teletrac-navman": {
+    "logo": "/media/items/logos/teletrac-navman.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teletrac-navman.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bouncie": {
+    "logo": "/media/items/logos/bouncie.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bouncie.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleet-complete": {
+    "logo": "/media/items/logos/fleet-complete.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "webfleet": {
+    "logo": "/media/items/logos/webfleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/webfleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quartix": {
+    "logo": "/media/items/logos/quartix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quartix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "netradyne": {
+    "logo": "/media/items/logos/netradyne.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/netradyne.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spytec": {
+    "logo": "/media/items/logos/spytec.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spytec.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "omnitracs": {
+    "logo": "/media/items/logos/omnitracs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/omnitracs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "radius-telematics": {
+    "logo": "/media/items/logos/radius-telematics.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/radius-telematics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trimble-trans": {
+    "logo": "/media/items/logos/trimble-trans.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trimble-trans.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "geometris": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "wialon": {
+    "logo": "/media/items/logos/wialon.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wialon.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "titan-gps": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "traccar-oss": {
+    "logo": "/media/items/logos/traccar-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/traccar-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "fleetx": {
+    "logo": "/media/items/logos/fleetx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleetx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "traccar-web": {
+    "logo": "/media/items/logos/traccar-web.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/traccar-web.jpg",
+    "previewSource": "github-og"
+  },
+  "dawarich": {
+    "logo": "/media/items/logos/dawarich.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/dawarich.jpg",
+    "previewSource": "github-og"
+  },
+  "bigroad": {
+    "logo": "/media/items/logos/bigroad.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bigroad.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hos247": {
+    "logo": "/media/items/logos/hos247.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hos247.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "switchboard-eld": {
+    "logo": "/media/items/logos/switchboard-eld.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/switchboard-eld.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleetup": {
+    "logo": "/media/items/logos/fleetup.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fleetup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "truckx": {
+    "logo": "/media/items/logos/truckx.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/truckx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trackyourtruck": {
+    "logo": "/media/items/logos/trackyourtruck.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trackyourtruck.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "roserocket": {
+    "logo": "/media/items/logos/roserocket.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/roserocket.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleet-hawk": {
+    "logo": "/media/items/logos/fleet-hawk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleet-hawk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mcleod": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "matrack": {
+    "logo": "/media/items/logos/matrack.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/matrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "momentum-iot": {
+    "logo": "/media/items/logos/momentum-iot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/momentum-iot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "drdispatch": {
+    "logo": "/media/items/logos/drdispatch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/drdispatch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trucklogics": {
+    "logo": "/media/items/logos/trucklogics.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trucklogics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "alvys": {
+    "logo": "/media/items/logos/alvys.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/alvys.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mercurygate": {
+    "logo": "/media/items/logos/mercurygate.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "ascendtms": {
+    "logo": "/media/items/logos/ascendtms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ascendtms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tai-software": {
+    "logo": "/media/items/logos/tai-software.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tai-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flexport": {
+    "logo": "/media/items/logos/flexport.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flexport.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tailwindtms": {
+    "logo": "/media/items/logos/tailwindtms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tailwindtms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "turvo": {
+    "logo": "/media/items/logos/turvo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/turvo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "globaltranz": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "magaya": {
+    "logo": "/media/items/logos/magaya.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/magaya.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cargowise": {
+    "logo": "/media/items/logos/cargowise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cargowise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipwell": {
+    "logo": "/media/items/logos/shipwell.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shipwell.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "super-dispatch": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "freightpop": {
+    "logo": "/media/items/logos/freightpop.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/freightpop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kuebix": {
+    "logo": "/media/items/logos/kuebix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kuebix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "axon-software": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "manhattan-tms": {
+    "logo": "/media/items/logos/manhattan-tms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/manhattan-tms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trucker-cloud": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "protransport": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "loadsmart": {
+    "logo": "/media/items/logos/loadsmart.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loadsmart.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "truckstop": {
+    "logo": "/media/items/logos/truckstop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/truckstop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "transporeon": {
+    "logo": "/media/items/logos/transporeon.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/transporeon.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dat-solutions": {
+    "logo": "/media/items/logos/dat-solutions.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dat-solutions.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "central-dispatch": {
+    "logo": "/media/items/logos/central-dispatch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/central-dispatch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "revent-tms": {
+    "logo": "/media/items/logos/revent-tms.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/revent-tms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "its-dispatch": {
+    "logo": "/media/items/logos/its-dispatch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/its-dispatch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freight-view": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/freight-view.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipa-freight": {
+    "logo": "/media/items/logos/shipa-freight.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "retrans-tms": {
+    "logo": "/media/items/logos/retrans-tms.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "logistically": {
+    "logo": "/media/items/logos/logistically.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/logistically.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easy-dispatch": {
+    "logo": "/media/items/logos/easy-dispatch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/easy-dispatch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "3gtms": {
+    "logo": "/media/items/logos/3gtms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/3gtms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bluejay": {
+    "logo": "/media/items/logos/bluejay.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bluejay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nshift": {
+    "logo": "/media/items/logos/nshift.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nshift.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freightos": {
+    "logo": "/media/items/logos/freightos.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/freightos.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "datadocks": {
+    "logo": "/media/items/logos/datadocks.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/datadocks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "alpega": {
+    "logo": "/media/items/logos/alpega.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/alpega.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goramp": {
+    "logo": "/media/items/logos/goramp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/goramp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carlo-tms": {
+    "logo": "/media/items/logos/carlo-tms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carlo-tms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yardview": {
+    "logo": "/media/items/logos/yardview.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yardview.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kaleris": {
+    "logo": "/media/items/logos/kaleris.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/kaleris.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "c3solutions": {
+    "logo": "/media/items/logos/c3solutions.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/c3solutions.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vector-yms": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "opendock": {
+    "logo": "/media/items/logos/opendock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opendock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yard-mgmt-inc": {
+    "logo": "/media/items/logos/yard-mgmt-inc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yard-mgmt-inc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "terminal-ind": {
+    "logo": "/media/items/logos/terminal-ind.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "dockzilla": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "symbotic": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "gospotcheck-dock": {
+    "logo": "/media/items/logos/gospotcheck-dock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gospotcheck-dock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docksch": {
+    "logo": "/media/items/logos/docksch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/docksch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "exotrac": {
+    "logo": "/media/items/logos/exotrac.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/exotrac.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "e2open-yms": {
+    "logo": "/media/items/logos/e2open-yms.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "pinclick-yms": {
+    "logo": "/media/items/logos/pinclick-yms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pinclick-yms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trinity-yms": {
+    "logo": "/media/items/logos/trinity-yms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trinity-yms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cargoclix": {
+    "logo": "/media/items/logos/cargoclix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cargoclix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "blue-yonder-yms": {
+    "logo": "/media/items/logos/blue-yonder-yms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/blue-yonder-yms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kinaxis": {
+    "logo": "/media/items/logos/kinaxis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kinaxis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "logiwa": {
+    "logo": "/media/items/logos/logiwa.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "dcs-dock": {
+    "logo": "/media/items/logos/dcs-dock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dcs-dock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sap-tm": {
+    "logo": "/media/items/logos/sap-tm.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "tec-sys": {
+    "logo": "/media/items/logos/tec-sys.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tec-sys.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "softeon": {
+    "logo": "/media/items/logos/softeon.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/softeon.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "infios": {
+    "logo": "/media/items/logos/infios.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/infios.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "depot-dock": {
+    "logo": "/media/items/logos/depot-dock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/depot-dock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flexe": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "made4net": {
+    "logo": "/media/items/logos/made4net.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/made4net.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cartoncloud": {
+    "logo": "/media/items/logos/cartoncloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cartoncloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "e-courier": {
+    "logo": "/media/items/logos/e-courier.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "dispatch-buddy": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "descartes-yms": {
+    "logo": "/media/items/logos/descartes-yms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/descartes-yms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "napse-dock": {
+    "logo": "/media/items/logos/napse-dock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/napse-dock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "extensiv": {
+    "logo": "/media/items/logos/extensiv.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/extensiv.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipper-dock": {
+    "logo": "/media/items/logos/shipper-dock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shipper-dock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deposco": {
+    "logo": "/media/items/logos/deposco.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/deposco.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dockflow": {
+    "logo": "/media/items/logos/dockflow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dockflow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleet-pal": {
+    "logo": "/media/items/logos/fleet-pal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleet-pal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "route-manager": {
+    "logo": "/media/items/logos/route-manager.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/route-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rta-fleet": {
+    "logo": "/media/items/logos/rta-fleet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rta-fleet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trucker-path": {
+    "logo": "/media/items/logos/trucker-path.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trucker-path.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fleet-io": {
+    "logo": "/media/items/logos/fleet-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fleet-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freight-tiger": {
+    "logo": "/media/items/logos/freight-tiger.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freight-tiger.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "route-perfect": {
+    "logo": "/media/items/logos/route-perfect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/route-perfect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shipedge": {
+    "logo": "/media/items/logos/shipedge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shipedge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cargo-stream": {
+    "logo": "/media/items/logos/cargo-stream.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/cargo-stream.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ship-bob": {
+    "logo": "/media/items/logos/ship-bob.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ship-bob.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goramp-dock": {
+    "logo": "/media/items/logos/goramp-dock.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/goramp-dock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "open-dock-app": {
+    "logo": "/media/items/logos/open-dock-app.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/open-dock-app.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

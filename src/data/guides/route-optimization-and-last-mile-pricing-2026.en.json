@@ -1,0 +1,347 @@
+{
+  "slug": "route-optimization-and-last-mile-pricing-2026",
+  "title": "Route Optimization & Last-Mile Delivery Software Pricing Guide (2026)",
+  "subtitle": "A verified USD rate-card comparison across 17 commercial and freemium route planners, dispatch tools, label APIs, and 15 open-source alternatives — with 10–100 vehicle and 100–10,000 order cost scenarios.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational procurement comparison only. All USD prices reflect publicly listed vendor rate cards verified on 2026-12-25 and may change without notice or vary by currency conversion, taxes, add-ons, and negotiated contracts. This guide does NOT constitute FMCSA/ELD compliance certification, DOT hours-of-service legal counsel, hazmat routing approval, commercial truck bridge-clearance validation, or IFTA fuel-tax filing advice. Confirm exact terms, regulatory suitability, and enterprise quotes directly with each vendor and qualified counsel.",
+  "sections": [
+    {
+      "heading": "1. Executive Summary & 2026 Market Structure",
+      "paragraphs": [
+        "Buying route optimization or last-mile dispatch software in 2026 starts with understanding which pricing meter actually drives your bill. Two fleets running the same number of vans can pay very different annual totals depending on whether a vendor bills per driver seat, per monthly stop or order band, via a base platform fee plus extra drivers, as a flat vehicle tier, or through API credit packages.",
+        "Across RouteHarrier's 186-product directory verified on December 25, 2026, route optimization (46 tools) and last-mile delivery dispatch (36 tools) together account for 82 products. Yet only 17 of those 82 products publish verifiable commercial or freemium rate cards online. Fifty require a direct vendor quote, and 15 are open-source repositories that remove license fees in exchange for hosting, mapping, and engineering costs.",
+        "Three practical rules stand out from the 2026 numbers. First, small fleets running fewer than five drivers and fewer than 1,000 monthly orders usually spend less on flat or order-band plans than on premium per-driver seats. Second, overage rates create sharp cost cliffs: once volume crosses 1,750 to 1,800 orders per month on Shipday, its $399/month unlimited-order tier beats paying $0.20 per extra order on lower tiers. Third, published starter rates frequently exclude optional capabilities buyers expect in production, such as in-app navigation, one-time account setup fees, higher stop caps per route, SMS notifications, or carrier postage labels.",
+        "Every dollar figure cited in this guide comes strictly from RouteHarrier's verified December 25, 2026 rate-card snapshot. Where a platform sells strictly by custom quote, we identify it as quote-required and never estimate unpublished prices. Where a scenario uses a vendor's entry-level band as a baseline while higher tiers exist, we label that assumption directly in the table note."
+      ],
+      "bullets": [
+        "82 products span route optimization (46) and last-mile delivery (36) in RouteHarrier's 186-item verified directory.",
+        "17 published rate cards cover 12 route optimization tools (9 commercial, 3 freemium) and 5 last-mile tools (2 commercial, 3 freemium).",
+        "50 route and last-mile vendors are quote-only in the directory, concentrated in enterprise dispatch, field-service suites, and commercial mapping APIs.",
+        "15 open-source repositories provide self-hosted routing solvers, engines, and dispatch codebases with zero recurring vendor seat fees.",
+        "Model both fleet count and monthly stop volume before requesting demos so you do not compare a driver-seat quote against an order-band bill."
+      ],
+      "table": {
+        "headers": ["Directory Category", "Total Tools", "Commercial (Published)", "Freemium (Published)", "Quote-Only", "Open-Source"],
+        "rows": [
+          ["Route Optimization (route-opt)", "46", "9", "3", "20", "14"],
+          ["Last-Mile Delivery (last-mile)", "36", "2", "3", "30", "1"],
+          ["Combined Scope of This Guide", "82", "11", "6", "50", "15"],
+          ["Fleet GPS & ELD Telematics (context)", "40", "3", "0", "34", "3"],
+          ["Freight TMS & Dispatch (context)", "32", "1", "0", "31", "0"],
+          ["Yard & Dock Scheduling (context)", "32", "0", "0", "32", "0"],
+          ["Full RouteHarrier Directory", "186", "15", "6", "147", "18"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Master Verified 2026 Rate-Card Directory (All 17 Vendors)",
+      "paragraphs": [
+        "Before breaking scenarios into vehicle counts and order volumes, procurement teams need a single clean baseline showing every verified public rate card side by side. The table below lists all 12 route optimization tools and 5 last-mile delivery tools with published USD pricing confirmed on December 25, 2026.",
+        "Pay close attention to the Billing Unit column. Vendors labeled per_user or per_vehicle scale linearly with active drivers or vehicles. Vendors labeled per_order_band decouple driver headcount from your base bill, letting you deploy seasonal or part-time drivers without multiplying license seats, but they expose you to surge overage charges during peak months. Flat-tier products bundle fixed capacity, rate caps, or single-driver limits, while base_plus_vehicle structures combine a mandatory account fee with a lower marginal driver rate.",
+        "Note on foreign currency conversion: Stream Logistics publishes GBP-denominated tiers (£50, £200, and £350 per month). USD figures shown below (~$65, ~$259, and ~$452/month) reflect the converted reference snapshot captured on verification day; US buyers should confirm current GBP-to-USD billing terms and card FX fees at checkout."
+      ],
+      "bullets": [
+        "Lowest published solo entry: Straightaway at $95.99/year ($7.99/month equivalent) for up to 250 stops per route.",
+        "Lowest published per-driver fleet seat: Detrack Standard at $29/driver/month (with 5 office users free) and SmartRoutes Standard at $32/vehicle/month.",
+        "Lowest published per-extra-stop overage: Spoke (Circuit) at $0.04 per stop above the 1,000-order allowance.",
+        "Only verified one-time onboarding fee in the 17-vendor set: RouteSavvy charges $99 once for new account setup on top of $30/month recurring.",
+        "API-first options with free tiers: Geoapify ($59–$299/month paid tiers) and Stadia Maps ($0 free 200k credits; $20–$250/month paid tiers)."
+      ],
+      "table": {
+        "headers": ["Vendor", "Category", "Model", "Billing Unit", "Verified Entry Rate (USD)", "Higher Tiers, Allowances & Key Notes"],
+        "rows": [
+          ["OptimoRoute", "route-opt", "commercial", "per_user", "$35.10/driver/mo (annual) / $39.00/mo (list)", "Lite saves 10% billed annually; Pro $44.10/driver/mo billed annually."],
+          ["Upper", "route-opt", "commercial", "per_user", "$40/user/mo (Starter, 250 stops/route)", "Pro $48/user/mo (500 stops); Optimize $71/user/mo (1,500 stops); optional in-app nav $20/driver."],
+          ["Zeo Route Planner", "route-opt", "commercial", "per_vehicle", "$49.92/mo eq ($599/yr per driver)", "Annual fleet rate includes API access."],
+          ["SmartRoutes", "route-opt", "commercial", "per_vehicle", "$32/vehicle/mo (Standard)", "Pro $54/vehicle/mo; Enterprise $65/vehicle/mo; optional $15/vehicle add-on."],
+          ["EasyRoutes", "route-opt", "commercial", "per_vehicle", "$39/driver seat/mo (Standard)", "Premium tier $59/driver seat/mo."],
+          ["Detrack", "last-mile", "commercial", "per_vehicle", "$29/driver/mo (Standard)", "Includes 5 free office users; Advanced tier $39/driver/mo."],
+          ["Routific", "route-opt", "freemium", "per_order_band", "$150/mo (up to 1,000 orders)", "Free starter up to 100 orders; unlimited drivers & dispatchers; higher bands scale by volume (quote)."],
+          ["Spoke (Circuit)", "route-opt", "commercial", "per_order_band", "$125/mo base (1,000 orders incl.)", "Higher tier base $200/mo; $0.04 per extra stop over plan allowance."],
+          ["Shipday", "last-mile", "freemium", "per_order_band", "$99/mo (300 orders incl.)", "$199/mo (750 orders); +$0.20/extra order; $399/mo unlimited per location; free tier available."],
+          ["Tookan", "last-mile", "freemium", "per_order_band", "$0/mo (100 tasks & 2 agents)", "$0.10 per additional task; annual enterprise licenses $4,999–$6,999."],
+          ["RoadWarrior", "route-opt", "commercial", "base_plus_vehicle", "$49/mo base + $20/add'l driver", "Teams base includes 1 driver; Solo plan $10/mo ($120/yr)."],
+          ["Straightaway", "route-opt", "commercial", "flat_tier", "$7.99/mo eq ($95.99/yr)", "Up to 250 stops per route; solo-oriented flat annual rate."],
+          ["RouteSavvy", "route-opt", "commercial", "flat_tier", "$30/mo recurring", "Plus $99 one-time new account setup fee."],
+          ["Stream Logistics", "last-mile", "commercial", "flat_tier", "~$65/mo (£50, up to 10 vehicles)", "Mid band ~$259/mo (£200, up to 30 vehicles); upper band ~$452/mo (£350)."],
+          ["EasyPost", "last-mile", "freemium", "flat_tier", "$20/mo platform fee", "Free tier available; separate per-label shipping charges ($0.03/shipment enterprise ref.); excludes carrier postage."],
+          ["Geoapify", "route-opt", "freemium", "flat_tier", "$59/mo paid entry", "Free tier available; paid tiers $59 / $109 / $179 / $299 monthly by request rate cap."],
+          ["Stadia Maps", "route-opt", "freemium", "flat_tier", "$0/mo (200k credits)", "$20/mo (1M credits), $80/mo (7.5M credits), $250/mo (25M credits)."]
+        ]
+      }
+    },
+    {
+      "heading": "3. Per-Driver & Per-Vehicle Seat Models (10 to 100 Vehicles)",
+      "paragraphs": [
+        "Per-seat route planners remain the easiest format for CFOs to forecast when driver headcount is stable year-round and daily stops per driver stay within plan caps. Six verified vendors in RouteHarrier price primarily per driver or vehicle seat: Detrack, SmartRoutes, OptimoRoute, EasyRoutes, Upper, and Zeo Route Planner. RoadWarrior Teams also scales with driver count via a base fee plus incremental driver fee, while Stream Logistics steps up in vehicle-count flat bands.",
+        "Comparing list rates without checking route caps and add-ons causes budget surprises. Upper Starter costs $40/user/month, which sits close to EasyRoutes Standard ($39/driver) and OptimoRoute Lite monthly ($39/driver). However, Upper Starter limits routes to 250 stops; moving to 500 stops lifts the seat price to $48/user/month, and 1,500 stops requires Optimize at $71/user/month. Adding Upper's optional $20/driver in-app navigation lifts a Starter seat by 50% to $60/driver/month — a $12,000/year swing for a 50-vehicle fleet.",
+        "Similar tier jumps appear across SmartRoutes and Detrack. SmartRoutes Standard ($32/vehicle/month) is $22 cheaper per vehicle than Pro ($54/vehicle/month) and $33 cheaper than Enterprise ($65/vehicle/month), while its optional $15/vehicle add-on pushes Standard to $47/vehicle/month. Detrack Standard ($29/driver/month) stands out for multi-dispatcher teams because it includes 5 office users free before upgrading to Advanced ($39/driver/month). Meanwhile, OptimoRoute gives an exact verified 10% annual billing discount on Lite ($35.10/driver/month annual vs $39.00 monthly list, saving $46.80 per driver each year) and offers Pro at $44.10/driver/month billed annually.",
+        "Zeo Route Planner sells fleet access at $599/year per driver (~$49.92/month equivalent) including API access. Even though its headline monthly equivalent tops the starter tiers of Detrack, SmartRoutes, OptimoRoute, EasyRoutes, and Upper, buyers who need programmatic routing integration without paying separate enterprise API tiers should measure whether bundled API access offsets the seat premium. RoadWarrior Teams charges $49/month base (which includes 1 driver) plus $20 for each additional driver, making it dramatically cheaper as fleets grow: for 10 drivers, RoadWarrior Teams totals $229/month ($49 + 9 × $20), versus $290/month on Detrack Standard and $499.17/month equivalent on Zeo."
+      ],
+      "bullets": [
+        "At 10 vehicles, monthly cost spans from ~$65 (Stream Logistics GBP-converted 10-vehicle band) and $229 (RoadWarrior Teams) to $600 (Upper Starter + $20 in-app nav) or $710 (Upper Optimize).",
+        "At 30 vehicles, annual spend on OptimoRoute Lite drops from $14,040 (monthly list) to $12,636 (annual billing) — a verified $1,404 yearly savings.",
+        "At 50 vehicles, moving from Detrack Standard ($17,400/yr) to Detrack Advanced ($23,400/yr) adds $6,000/yr; moving from Upper Starter ($24,000/yr) to Starter + in-app nav ($36,000/yr) adds $12,000/yr.",
+        "At 100 vehicles, Zeo's exact annual invoice is $59,900/yr (100 × $599), compared with $38,400/yr on SmartRoutes Standard and $24,348/yr on RoadWarrior Teams.",
+        "* Stream Logistics USD equivalents reflect GBP-converted bands (£50 up to 10 vehicles, £200 up to 30 vehicles, £350 upper tier); actual USD invoices vary with FX rates.",
+        "All vehicle scenarios below apply verified starter or listed tier unit rates linearly; enterprise volume discounts may exist above 30–50 seats if negotiated directly."
+      ],
+      "table": {
+        "headers": ["Vendor & Plan Rate (Verified)", "10 Veh / Mo", "15 Veh / Mo", "30 Veh / Mo", "50 Veh / Mo", "100 Veh / Mo", "30 Veh / Year", "100 Veh / Year"],
+        "rows": [
+          ["Stream Logistics (band eq)*", "$65.00", "$259.00", "$259.00", "$452.00", "$452.00", "$3,108.00", "$5,424.00"],
+          ["RoadWarrior Teams ($49 incl. 1 + $20)", "$229.00", "$329.00", "$629.00", "$1,029.00", "$2,029.00", "$7,548.00", "$24,348.00"],
+          ["Detrack Standard ($29/driver)", "$290.00", "$435.00", "$870.00", "$1,450.00", "$2,900.00", "$10,440.00", "$34,800.00"],
+          ["SmartRoutes Standard ($32/veh)", "$320.00", "$480.00", "$960.00", "$1,600.00", "$3,200.00", "$11,520.00", "$38,400.00"],
+          ["OptimoRoute Lite Annual ($35.10)", "$351.00", "$526.50", "$1,053.00", "$1,755.00", "$3,510.00", "$12,636.00", "$42,120.00"],
+          ["OptimoRoute Lite Monthly ($39.00)", "$390.00", "$585.00", "$1,170.00", "$1,950.00", "$3,900.00", "$14,040.00", "$46,800.00"],
+          ["EasyRoutes Standard ($39/driver)", "$390.00", "$585.00", "$1,170.00", "$1,950.00", "$3,900.00", "$14,040.00", "$46,800.00"],
+          ["Detrack Advanced ($39/driver)", "$390.00", "$585.00", "$1,170.00", "$1,950.00", "$3,900.00", "$14,040.00", "$46,800.00"],
+          ["Upper Starter ($40/user, 250 stops)", "$400.00", "$600.00", "$1,200.00", "$2,000.00", "$4,000.00", "$14,400.00", "$48,000.00"],
+          ["OptimoRoute Pro Annual ($44.10)", "$441.00", "$661.50", "$1,323.00", "$2,205.00", "$4,410.00", "$15,876.00", "$52,920.00"],
+          ["SmartRoutes Std + Add-on ($32+$15)", "$470.00", "$705.00", "$1,410.00", "$2,350.00", "$4,700.00", "$16,920.00", "$56,400.00"],
+          ["Upper Pro ($48/user, 500 stops)", "$480.00", "$720.00", "$1,440.00", "$2,400.00", "$4,800.00", "$17,280.00", "$57,600.00"],
+          ["Zeo Fleet Annual ($599/yr eq)", "$499.17", "$748.75", "$1,497.50", "$2,495.83", "$4,991.67", "$17,970.00", "$59,900.00"],
+          ["SmartRoutes Pro ($54/veh)", "$540.00", "$810.00", "$1,620.00", "$2,700.00", "$5,400.00", "$19,440.00", "$64,800.00"],
+          ["EasyRoutes Premium ($59/driver)", "$590.00", "$885.00", "$1,770.00", "$2,950.00", "$5,900.00", "$21,240.00", "$70,800.00"],
+          ["Upper Starter + In-App Nav ($60)", "$600.00", "$900.00", "$1,800.00", "$3,000.00", "$6,000.00", "$21,600.00", "$72,000.00"],
+          ["SmartRoutes Enterprise ($65/veh)", "$650.00", "$975.00", "$1,950.00", "$3,250.00", "$6,500.00", "$23,400.00", "$78,000.00"],
+          ["Upper Optimize ($71/user, 1,500 stops)", "$710.00", "$1,065.00", "$2,130.00", "$3,550.00", "$7,100.00", "$25,560.00", "$85,200.00"]
+        ]
+      }
+    },
+    {
+      "heading": "4. Order-Volume Bands, Free Tiers, & Overage Math",
+      "paragraphs": [
+        "Local retail, pharmacy, bakery, grocery, and courier fleets with part-time drivers often prefer order-volume billing because adding a weekend helper costs zero extra software seats. Four verified platforms in RouteHarrier bill by orders or tasks: Routific, Spoke (Circuit), Shipday, and Tookan. Because their base allowances and per-extra-order overages differ sharply, the cheapest tool at 300 orders can become the most expensive at 5,000 orders.",
+        "Running exact arithmetic reveals a notable pricing quirk on Shipday. Shipday charges $99/month including 300 orders (+$0.20 per extra order), $199/month including 750 orders (+$0.20 per extra order), and $399/month for unlimited orders per location. Because the overage rate stays $0.20 on both metered bands, $99 + 0.20 × (N − 300) equals $39 + $0.20N, whereas $199 + 0.20 × (N − 750) equals $49 + $0.20N. Purely on published base plus overage dollars, the $99 band stays $10/month cheaper than the $199 band at every volume above 300 orders — unless the $199 tier bundles non-order features your team requires or triggers mandatory upgrades. Either way, once volume passes 1,800 orders/month (from the $99 tier) or 1,750 orders/month (from the $199 tier), upgrading to Shipday's $399/month unlimited plan (per location) saves money every single month.",
+        "Spoke (Circuit) uses a much lower marginal overage rate: $0.04 per extra stop over its 1,000-order starter allowance on the $125/month base tier (a higher $200/month base tier also exists; verify its included stop cap directly with Spoke before choosing between tiers). At 2,500 orders/month, Spoke's $125 base model equals $185/month ($0.074/order). At 5,000 orders/month, it reaches $285/month ($0.057/order). It does not cross Shipday's $399/month unlimited single-location plan until 7,850 orders/month.",
+        "Tookan's free tier covers 100 tasks and 2 agents at $0/month, then charges $0.10 per additional task. That gives ultra-light dispatchers the lowest starter bill in the entire market ($20/month at 300 tasks, $90/month at 1,000 tasks), but linear $0.10 metering adds up fast: 5,000 tasks reaches $490/month ($5,880/year) and 10,000 tasks reaches $990/month ($11,880/year). Tookan's published annual enterprise licenses ($4,999–$6,999/year, or ~$416.58–$583.25/month equivalent) cross PAYG metering around 4,266 tasks/month (vs $4,999/year) and 5,932 tasks/month (vs $6,999/year) — and teams needing more than 2 agents must check upgrade rules earlier."
+      ],
+      "bullets": [
+        "Routific offers a $0/month starter up to 100 orders and a flat $150/month plan up to 1,000 orders with unlimited drivers and dispatchers; volumes above 1,000 orders require confirming the higher band rate directly with Routific.",
+        "At 1,000 orders/month, effective cost per order ranges from $0.090 (Tookan PAYG, 2-agent limit) and $0.125 (Spoke) to $0.150 (Routific) and $0.239 (Shipday $99 + 700 overages).",
+        "At 10,000 orders/month, Shipday's $399 unlimited single-location plan averages $0.0399/order — cheaper than Spoke's $125-base model ($485/mo, $0.0485/order) and less than half of Tookan PAYG ($990/mo, $0.0990/order).",
+        "Multi-location operators evaluating Shipday's $399 unlimited tier must multiply by the number of locations, because the published unlimited rate applies per location.",
+        "Notes: *Spoke models $125 base (1,000 orders incl.) + $0.04/extra stop; confirm included allowance on its $200 higher base tier. **Tookan PAYG covers 2 agents max; verify enterprise licenses ($4,999–$6,999/yr) above 2 agents. ***EasyPost shows $20 fee + $0.03/shipment enterprise ref. only; carrier postage is billed separately."
+      ],
+      "table": {
+        "headers": ["Platform (Verified Rate Model)", "100 Ord/Mo", "300 Ord/Mo", "1,000 Ord/Mo", "2,500 Ord/Mo", "5,000 Ord/Mo", "10,000 Ord/Mo", "$/Order @ 10k"],
+        "rows": [
+          ["Routific (Free <=100; $150 <=1,000)", "$0.00", "$150.00", "$150.00", "Higher band (quote)", "Higher band (quote)", "Higher band (quote)", "Quote"],
+          ["Spoke ($125 base incl. 1k + $0.04)*", "$125.00", "$125.00", "$125.00", "$185.00", "$285.00", "$485.00", "$0.0485"],
+          ["Shipday $99 Tier (300 incl. + $0.20)", "$99.00", "$99.00", "$239.00", "$539.00", "$1,039.00", "$2,039.00", "$0.2039"],
+          ["Shipday $199 Tier (750 incl. + $0.20)", "$199.00", "$199.00", "$249.00", "$549.00", "$1,049.00", "$2,049.00", "$0.2049"],
+          ["Shipday $399 Unlimited (per location)", "$399.00", "$399.00", "$399.00", "$399.00", "$399.00", "$399.00", "$0.0399"],
+          ["Tookan PAYG ($0 incl. 100, 2 agts + $0.10)**", "$0.00", "$20.00", "$90.00", "$240.00", "$490.00", "$990.00", "$0.0990"],
+          ["EasyPost ($20 fee + $0.03 ref.)***", "$23.00", "$29.00", "$50.00", "$95.00", "$170.00", "$320.00", "$0.0320"]
+        ]
+      }
+    },
+    {
+      "heading": "4B. Crossover Thresholds: Seat vs Order-Band Break-Even Math",
+      "paragraphs": [
+        "Most growing fleets cross at least one pricing crossover during their first 18 months. A business that starts with three drivers running 900 monthly deliveries pays less per driver seat than on a $150/month order band — until it hires a fourth or fifth driver for weekend spikes while order volume stays near 1,000.",
+        "The table below translates RouteHarrier's verified rates into exact crossover counts so dispatch managers can see when switching billing models lowers annual spend."
+      ],
+      "table": {
+        "headers": ["Comparison Pair", "Exact Crossover Threshold", "Lower-Cost Option Below", "Lower-Cost Option Above", "Caveat to Verify"],
+        "rows": [
+          ["Zeo ($49.92/mo eq) vs Routific ($150, <=1k ord)", "4 drivers ($199.67 vs $150)", "Zeo (1–3 drivers)", "Routific (4+ drivers, <=1k ord)", "Routific requires higher band above 1,000 orders; Zeo bundles API access."],
+          ["Upper Starter ($40) vs Routific ($150, <=1k ord)", "4 drivers ($160 vs $150)", "Upper Starter (1–3 drivers)", "Routific (4+ drivers, <=1k ord)", "Upper caps 250 stops/route; check stop-to-order ratio."],
+          ["OptimoRoute Lite Ann ($35.10) vs Routific ($150)", "5 drivers ($175.50 vs $150)", "OptimoRoute (1–4 drivers)", "Routific (5+ drivers, <=1k ord)", "Monthly list ($39) crosses earlier at 4 drivers ($156)."],
+          ["SmartRoutes Std ($32) vs Routific ($150)", "5 drivers ($160 vs $150)", "SmartRoutes (1–4 drivers)", "Routific (5+ drivers, <=1k ord)", "Check if $15/vehicle add-on is required."],
+          ["Detrack Std ($29) vs Routific ($150)", "6 drivers ($174 vs $150)", "Detrack (1–5 drivers)", "Routific (6+ drivers, <=1k ord)", "Detrack includes 5 free office users."],
+          ["RoadWarrior Teams vs Routific ($150)", "7 drivers ($169 vs $150)", "RoadWarrior (1–6 drivers)", "Routific (7+ drivers, <=1k ord)", "6 drivers on RoadWarrior Teams equals $149/mo."],
+          ["RoadWarrior Teams vs Detrack Std ($29)", "4 drivers ($109 vs $116)", "Detrack (1–3 drivers)", "RoadWarrior Teams (4+ drivers)", "RoadWarrior also offers $10/mo Solo for 1 driver."],
+          ["RoadWarrior Teams vs SmartRoutes Std ($32)", "3 drivers ($89 vs $96)", "SmartRoutes (1–2 drivers)", "RoadWarrior Teams (3+ drivers)", "Verify dispatch & ePOD feature depth."],
+          ["RoadWarrior Teams vs OptimoRoute Lite Ann", "2 drivers ($69 vs $70.20)", "OptimoRoute (1 driver)", "RoadWarrior Teams (2+ drivers)", "OptimoRoute Pro is $44.10/driver/mo billed annually."],
+          ["Shipday $99+$0.20 vs Shipday $399 Unlimited", "1,800 orders/mo", "Shipday $99 Tier", "Shipday $399 Unlimited", "Unlimited cap applies per location; confirm multi-site rules."],
+          ["Spoke ($125+$0.04>1k) vs Shipday $399 Unlim.", "7,850 orders/mo", "Spoke ($125 base model)", "Shipday $399 Unlimited", "Verify Spoke's $200 higher-tier included order count."],
+          ["Tookan PAYG vs $4,999/yr Enterprise", "~4,266 tasks/mo ($416.60)", "Tookan PAYG (<=2 agents)", "Enterprise license (~$416.58/mo eq)", "Enterprise also evaluated for >2 agents and custom terms; upper license $6,999/yr crosses ~5,932 tasks/mo."]
+        ]
+      }
+    },
+    {
+      "heading": "5. Flat Plans, One-Time Setup Fees, Base+Vehicle & Label APIs",
+      "paragraphs": [
+        "Not every buyer needs a full multi-driver dispatch control center. Solo couriers, owner-operators, parcel shippers, and small regional distributors can often cut first-year spend by 50% to 80% with flat-rate solo planners, modest base-plus-driver packages, or multi-currency vehicle bands — provided they factor in setup fees and what is excluded from the headline subscription.",
+        "RouteSavvy illustrates why buyers must always separate Year 1 cash outlay from Year 2+ recurring spend. Its recurring subscription is $30/month ($360/year), yet new accounts pay a $99 one-time setup fee. That lifts Year 1 cost to $459 ($38.25/month effective) before dropping to $360/year in Years 2 and 3 ($1,179 total over 36 months). Straightaway takes the opposite solo approach: $95.99/year ($7.99/month equivalent) with no verified setup fee, capped at up to 250 stops per route. RoadWarrior gives solo drivers a $10/month ($120/year) option while placing multi-driver fleets on Teams ($49/month base including 1 driver + $20 per additional driver).",
+        "Stream Logistics shows how regional currency pricing works in practice. Its verified UK rate card lists £50/month (~$65 USD) up to 10 vehicles, £200/month (~$259 USD) for the mid band (up to 30 vehicles per RouteHarrier's catalog), and £350/month (~$452 USD) for the upper band. At exactly 10 vehicles, ~$65/month is drastically lower than any linear per-seat rival (~$6.50/vehicle/month effective). At 11 vehicles, however, jumping to the £200 (~$259) tier creates a sharp $194/month step-up — still far below 11 seats on Detrack ($319/month) or OptimoRoute Lite annual ($386.10/month), yet important to budget ahead of fleet expansion.",
+        "Finally, do not confuse shipping-label APIs with multi-stop delivery dispatch software. EasyPost charges a $20/month platform fee (with a free tier listed) plus per-label shipping charges, referencing $0.03/shipment at enterprise scale. That $0.03 fee covers EasyPost's label/API orchestration — it does NOT pay for USPS, UPS, FedEx, or regional carrier postage itself. Parcel shippers using EasyPost alongside an own-fleet last-mile tool should track both carrier postage and software platform invoices separately."
+      ],
+      "bullets": [
+        "Setup fee impact: RouteSavvy's $99 one-time fee equals 3.3 months of recurring service and raises Year 1 effective monthly spend from $30.00 to $38.25.",
+        "Solo route comparison: Straightaway ($95.99/yr) saves $24.01/yr compared with RoadWarrior Solo ($120/yr), but confirm team sharing needs before locking in.",
+        "Stream Logistics step-up: Moving from 10 to 11 vehicles shifts the converted monthly bill from ~$65 to ~$259 — check FX rates at invoice time.",
+        "EasyPost separation: Track carrier postage, insurance, address verification, and the $20/mo platform fee (or $0.03/shipment enterprise reference) as distinct GL lines."
+      ],
+      "table": {
+        "headers": ["Vendor & Plan Structure", "Upfront / One-Time Fee", "Year 1 Total (USD)", "Year 2+ Annual (USD)", "3-Year Total (USD)", "Key Scope Boundary"],
+        "rows": [
+          ["Straightaway ($95.99/yr)", "$0 verified", "$95.99", "$95.99", "$287.97", "Up to 250 stops per route; verify multi-seat rules."],
+          ["RoadWarrior Solo ($10/mo, $120/yr)", "$0 verified", "$120.00", "$120.00", "$360.00", "Single driver only; teams require Teams plan."],
+          ["RouteSavvy ($30/mo + $99 setup)", "$99.00", "$459.00", "$360.00", "$1,179.00", "Effective $38.25/mo in Year 1; $30/mo thereafter."],
+          ["Stream Logistics 10-veh (£50 eq)", "$0 verified", "~$780.00", "~$780.00", "~$2,340.00", "GBP-billed; FX fluctuation applies; max 10 vehicles."],
+          ["Stream Logistics 30-veh (£200 eq)", "$0 verified", "~$3,108.00", "~$3,108.00", "~$9,324.00", "GBP-billed; mid band up to 30 vehicles."],
+          ["Stream Logistics Upper (£350 eq)", "$0 verified", "~$5,424.00", "~$5,424.00", "~$16,272.00", "GBP-billed; confirm exact vehicle ceiling with vendor."],
+          ["RoadWarrior Teams (10 drivers)", "$0 verified", "$2,748.00", "$2,748.00", "$8,244.00", "$49 base (incl. 1 driver) + 9 × $20/mo."],
+          ["EasyPost ($20/mo + label fees)", "$0 verified", "$240.00 + labels", "$240.00 + labels", "$720.00 + labels", "$0.03/shipment enterprise ref.; excludes carrier postage."]
+        ]
+      }
+    },
+    {
+      "heading": "6. Routing, Geocoding & Map API Plans (Geoapify vs Stadia Maps)",
+      "paragraphs": [
+        "Product teams building custom dispatch dashboards, customer-facing ETA portals, or internal ERP planners rarely pay per driver seat. Instead, they consume routing, matrix calculation, geocoding, and map-tile APIs. RouteHarrier tracks two commercial/freemium API providers with transparent published USD pricing: Geoapify and Stadia Maps. Larger mapping giants in our directory — HERE Routing, Mapbox Navigation, TomTom Routing API, NextBillion.ai, and Radar — appear as quote-only for verified commercial routing comparisons.",
+        "Stadia Maps prices explicitly by monthly credit bundles. Its $0/month free tier covers 200,000 credits. Paid tiers scale to $20/month for 1 million credits ($20.00 per million), $80/month for 7.5 million credits ($10.67 per million), and $250/month for 25 million credits ($10.00 per million). Notice how effective unit cost drops nearly in half moving from Starter to Standard. Geoapify also offers a free tier alongside four monthly paid tiers — $59, $109, $179, and $299 per month — structured around request rate caps rather than pure credit packs. Because our verified snapshot records the monthly dollar tiers without listing exact requests-per-second or daily credit caps for Geoapify, verify endpoint weights and burst throttling directly on Geoapify's live rate card before sizing production traffic.",
+        "API billing surprises usually happen inside distance-matrix loops rather than simple point-to-point directions. Optimizing 100 stops for a single vehicle requires building a 100 × 100 travel-time matrix (10,000 origin-destination pairs). Re-running uncached matrices every minute as new orders arrive multiplies credit consumption rapidly. Engineering teams should cache static address geocodes, batch nightly planning runs, and confirm whether each vendor counts a matrix cell, a route request, or a map tile load as one credit."
+      ],
+      "bullets": [
+        "Stadia Maps unit economics drop 50% at top scale: $20.00 per 1M credits (Starter) -> $10.67 per 1M (Standard) -> $10.00 per 1M (Pro).",
+        "Geoapify's paid ladder ($59 / $109 / $179 / $299 monthly) is billed monthly by request rate cap — ideal when burst throughput matters more than bulk map tile volume.",
+        "Always check credit weights for geocoding, autocomplete, route directions, matrix elements, and map tiles separately; they rarely consume 1:1.",
+        "Enterprise mapping APIs (HERE, Mapbox, TomTom, NextBillion.ai, Radar) require vendor quotes in our catalog; confirm commercial truck attributes (height/weight/hazmat flags) separately if operating heavy rigs."
+      ],
+      "table": {
+        "headers": ["API Provider", "Tier", "Monthly USD", "Published Allowance / Cap", "Effective $/1M Credits", "Procurement Checkpoints"],
+        "rows": [
+          ["Stadia Maps", "Free", "$0", "200,000 credits/mo", "$0.00", "Verify commercial/staging usage rules & rate limits."],
+          ["Stadia Maps", "Starter", "$20", "1,000,000 credits/mo", "$20.00", "Baseline for small dispatch portals or MVPs."],
+          ["Stadia Maps", "Standard", "$80", "7,500,000 credits/mo", "$10.67", "46.7% lower unit credit price vs Starter."],
+          ["Stadia Maps", "Pro", "$250", "25,000,000 credits/mo", "$10.00", "Confirm overage billing vs hard throttling."],
+          ["Geoapify", "Paid Entry", "$59", "Request rate cap (check live tier table)", "N/A (rate-cap)", "Confirm daily/monthly credits & RPS burst ceiling."],
+          ["Geoapify", "Paid Mid-Low", "$109", "Request rate cap (check live tier table)", "N/A (rate-cap)", "Verify commercial attribution & caching terms."],
+          ["Geoapify", "Paid Mid-High", "$179", "Request rate cap (check live tier table)", "N/A (rate-cap)", "Check SLA commitments & matrix size caps."],
+          ["Geoapify", "Paid High", "$299", "Request rate cap (check live tier table)", "N/A (rate-cap)", "Compare against self-hosted OSRM/GraphHopper cost."]
+        ]
+      }
+    },
+    {
+      "heading": "7. Quote-Only Vendors & Open-Source Build-vs-Buy Alternatives",
+      "paragraphs": [
+        "Fifty route optimization and last-mile products in RouteHarrier's catalog do not display verified public rate cards and therefore require direct sales quotes. Notable quote-only route planners include Route4Me, Badger Maps, MyRouteOnline, Mapline, WorkWave Route Manager, Descartes Route Planner, PTV Group, NextBillion.ai, HERE Routing, Mapbox Navigation, TomTom Routing API, Radar, RouteXL, and Speedy Route. Notable quote-only last-mile dispatch platforms include Onfleet, Locate2u, GSMtasks, eLogii, FarEye, Locus, Bringg, Bringoz, DispatchTrack, Dispatch Science, Track-POD, Cigo Tracker, LogiNext, Shipsy, Urbantz, OneRail, Parcel Perform, project44, and FourKites. Because none of these publish verified USD pricing in our December 25, 2026 snapshot, treat third-party blog estimates with skepticism and demand itemized annual quotes.",
+        "Engineering-led logistics operators have a credible third path: open-source routing engines and last-mile platforms. RouteHarrier tracks 14 active open-source route optimization repositories plus Fleetbase for last-mile dispatch. Combined, these 15 projects cover road-network routing (OSRM, GraphHopper, OpenRouteService, RoutingKit, BRouter, MOTIS), matrix-to-VRP solvers (Google OR-Tools, VROOM, VROOM Express, jsprit, PyVRP, Timefold Solver), PostGIS spatial routing (pgRouting), turn-by-turn text formatting (OSRM Text Instructions), and modular dispatch (Fleetbase).",
+        "Zero license fees never mean zero total cost. Running VROOM + OSRM or GraphHopper reliably requires cloud servers sized for regional OpenStreetMap RAM graphs, automated map-data rebuild jobs, geocoding (often via Geoapify, Stadia Maps, or self-hosted Nominatim), driver mobile apps, push alerts, SSL/monitoring, and on-call engineering hours. Licensing also matters legally: permissive licenses (MIT, BSD-2-Clause, Apache-2.0) allow proprietary commercial modification with minimal obligations, whereas copyleft licenses (GPL-2.0, GPL-3.0, and especially AGPL-3.0 on Fleetbase) can require disclosing modified source code when offered to users over a network. Have counsel review copyleft scope before embedding GPL/AGPL components in SaaS products."
+      ],
+      "bullets": [
+        "Quote-only platforms require itemized RFPs covering minimum seat/order commits, implementation fees, SMS/email overages, API access, and annual renewal caps.",
+        "Most common self-hosted pairing: OSRM (BSD-2-Clause) or GraphHopper (Apache-2.0) for fast road matrices, paired with VROOM (BSD-2-Clause), Google OR-Tools (Apache-2.0), or PyVRP (MIT) for vehicle routing optimization.",
+        "Fleetbase (AGPL-3.0, 5,186 stars) is the sole open-source last-mile operating system in RouteHarrier's catalog — review AGPL-3.0 network-copyleft terms before commercial SaaS resale.",
+        "OpenStreetMap data lacks proprietary live traffic feeds and certified bridge/weight/hazmat restrictions unless paired with specialized commercial datasets."
+      ],
+      "table": {
+        "headers": ["Open-Source Project", "Category", "License", "GitHub Stars", "Last Pushed", "Primary Technical Role"],
+        "rows": [
+          ["Google OR-Tools", "route-opt", "Apache-2.0", "14,771", "2026-12-24", "General combinatorial & VRP optimization solver."],
+          ["OSRM", "route-opt", "BSD-2-Clause", "8,320", "2026-12-24", "High-speed C++ road routing & travel-time matrix backend."],
+          ["GraphHopper", "route-opt", "Apache-2.0", "6,867", "2026-12-22", "Java routing engine for OpenStreetMap with custom profiles."],
+          ["Fleetbase", "last-mile", "AGPL-3.0", "5,186", "2026-12-24", "Modular open-source logistics & last-mile dispatch OS."],
+          ["OpenRouteService", "route-opt", "GPL-3.0", "2,020", "2026-12-25", "API server covering routing, isochrones, & matrices."],
+          ["VROOM", "route-opt", "BSD-2-Clause", "1,958", "2026-12-23", "Lightweight C++ VRP solver integrating with OSRM/ORS/GraphHopper."],
+          ["Timefold Solver", "route-opt", "Apache-2.0", "1,908", "2026-12-23", "Java/Kotlin constraint solver for routing & scheduling."],
+          ["jsprit", "route-opt", "Apache-2.0", "1,843", "2026-11-19", "Java toolkit for rich vehicle routing problems."],
+          ["pgRouting", "route-opt", "GPL-2.0", "1,453", "2026-12-23", "Geospatial routing extension running inside PostgreSQL/PostGIS."],
+          ["BRouter", "route-opt", "MIT", "771", "2026-12-18", "Configurable offline OSM router with elevation profiles."],
+          ["PyVRP", "route-opt", "MIT", "756", "2026-12-24", "Python vehicle routing solver package."],
+          ["MOTIS", "route-opt", "MIT", "663", "2026-12-24", "Multimodal routing, geocoding, and map tiles engine."],
+          ["RoutingKit", "route-opt", "BSD-2-Clause", "491", "2026-12-24", "C++ contraction-hierarchy routing library."],
+          ["OSRM Text Instructions", "route-opt", "BSD-2-Clause", "107", "2026-12-19", "Formats OSRM JSON routes into turn-by-turn text."],
+          ["VROOM Express", "route-opt", "BSD-2-Clause", "86", "2025-10-17", "Node/Express web API wrapper around VROOM."]
+        ]
+      }
+    },
+    {
+      "heading": "8. Procurement Negotiation Checklist & 30-Day Pilot Plan",
+      "paragraphs": [
+        "Even transparent published rate cards hide operational surcharges when contracts transition from a 14-day trial to daily dispatch. Use the checklist below before signing any annual subscription or releasing an RFP to quote-only suppliers."
+      ],
+      "bullets": [
+        "Define what counts as one 'order' or 'stop': Confirm whether pickup + dropoff counts as 1 or 2 billable units, and whether failed delivery reattempts consume extra quota.",
+        "Price peak-season surge months: Test your December or summer peak order volume against vendor overage rates ($0.04 on Spoke vs $0.10 on Tookan vs $0.20 on Shipday) and confirm whether temporary tier upgrades allow downgrading afterward.",
+        "Audit add-on line items: Separate base software seats from optional in-app navigation (e.g., Upper +$20/driver), vehicle add-ons (e.g., SmartRoutes +$15/vehicle), extra dispatcher logins (note Detrack includes 5 office users free), and SMS/WhatsApp customer alert bundles.",
+        "Check one-time setup, migration, and training fees: Ask specifically about onboarding charges like RouteSavvy's $99 setup fee or enterprise professional services.",
+        "Confirm API, webhook, and data export rights: Verify whether CSV/JSON route exports, proof-of-delivery photo retention, and REST API access sit in starter tiers (as in Zeo's $599/yr fleet rate) or require Pro/Enterprise upgrades.",
+        "Lock currency & renewal terms: For non-USD contracts (such as Stream Logistics GBP tiers), document FX invoicing rules; for annual commitments, negotiate a written cap on Year 2 renewal price increases.",
+        "Run a 30-day shadow pilot on real routes: Benchmark route solve time, total planned miles, on-time delivery window adherence, dispatcher click count, driver app crash rate, and offline photo-capture reliability before rolling out fleet-wide.",
+        "Confirm regulatory limits: Consumer/SMB route planners typically optimize standard car/van roads. Verify separately if you require heavy-truck bridge height, axle weight, DOT hours-of-service, or hazmat tunnel restrictions — do not assume a route optimizer provides certified compliance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a fleet pay per driver seat or per monthly order band?",
+      "a": "Choose per-driver seats (Detrack $29, SmartRoutes $32, OptimoRoute Lite $35.10 annual, EasyRoutes $39, Upper $40) when full-time drivers work high stop density every day. Choose order-band tools (Routific $150 up to 1,000 orders, Spoke $125 + $0.04/extra) when many part-time or seasonal drivers share modest monthly order totals. On ≤1,000 orders/month, Routific's $150 flat rate already beats 4 drivers on Zeo or Upper Starter and 5 drivers on OptimoRoute Lite annual or SmartRoutes Standard."
+    },
+    {
+      "q": "Why does Shipday's $99 tier math look cheaper than its $199 tier above 300 orders?",
+      "a": "Both Shipday metered bands charge the same $0.20 per extra order. That puts the $99 plan (300 included) at $39 + $0.20 × orders, and the $199 plan (750 included) at $49 + $0.20 × orders — a flat $10/month difference strictly on published base + overage math. Confirm directly with Shipday whether the $199 tier unlocks extra non-order features or requires upgrading at higher volumes, and note that $399/month unlimited per location beats the $99 plan above 1,800 orders/month."
+    },
+    {
+      "q": "Which verified vendor offers the lowest total bill for 10 drivers?",
+      "a": "Among published commercial rate cards verified on December 25, 2026, Stream Logistics' GBP-converted 10-vehicle band (£50, ~$65/month USD equivalent) is lowest, followed by RoadWarrior Teams at $229/month ($49 base including 1 driver + 9 × $20). Pure per-seat leaders start at $290/month (Detrack Standard), $320/month (SmartRoutes Standard), and $351/month (OptimoRoute Lite annual)."
+    },
+    {
+      "q": "Does Zeo Route Planner really include API access in its $599/year price?",
+      "a": "Yes — RouteHarrier's live-verified December 25, 2026 snapshot confirms Zeo's fleet annual rate is $599/year per driver (~$49.92/month equivalent) including API access. Always confirm exact API endpoint limits, rate caps, and webhook payloads with Zeo before signing if your integration pushes high-frequency order updates."
+    },
+    {
+      "q": "How much can annual billing save compared with paying monthly?",
+      "a": "Savings vary by vendor and are not always published. OptimoRoute explicitly verifies a 10% annual savings on Lite: $35.10/driver/month billed annually versus ~$39.00/driver/month monthly list, saving $46.80 per driver per year ($2,340/year for 50 drivers). Confirm directly whether Upper, SmartRoutes, EasyRoutes, or Detrack offer unpublished annual-prepay discounts."
+    },
+    {
+      "q": "Are there hidden setup fees in published route planners?",
+      "a": "Most verified SMB rate cards do not list separate onboarding charges, but RouteSavvy explicitly charges a $99 one-time new account setup fee on top of its $30/month subscription — making Year 1 $459 ($38.25/month effective) before falling to $360/year in Year 2+. Enterprise quote-only vendors frequently add mandatory implementation, training, and ERP connector fees."
+    },
+    {
+      "q": "What is the difference between EasyPost's $0.03/shipment fee and delivery software fees?",
+      "a": "EasyPost is a multi-carrier shipping label and tracking API, charging a $20/month platform fee (plus free-tier options) and separate per-label shipping fees (referencing $0.03/shipment at enterprise scale). That covers EasyPost API processing only — carrier postage from USPS, UPS, FedEx, or regional couriers is billed separately and makes up the vast majority of total shipping cost."
+    },
+    {
+      "q": "When does Tookan PAYG stop making sense versus an annual enterprise license?",
+      "a": "Tookan gives 100 tasks and 2 agents free, then bills $0.10 per additional task. It reaches the monthly equivalent of Tookan's $4,999/year enterprise license (~$416.58/month) around 4,266 tasks/month, and the $6,999/year tier (~$583.25/month) around 5,932 tasks/month. Fleets needing more than 2 driver/agent accounts should verify license upgrade requirements much earlier."
+    },
+    {
+      "q": "Why are Onfleet, Route4Me, Bringg, and WorkWave missing prices in this guide?",
+      "a": "Onfleet, Route4Me, Bringg, WorkWave Route Manager, DispatchTrack, FarEye, Locus, Descartes, and 42 other route/last-mile vendors in RouteHarrier's catalog require custom vendor quotes and do not publish verifiable fixed rate cards in our December 25, 2026 audit. Rather than invent estimates, we flag all 50 as quote-required and recommend comparing their formal proposals against the 17 published benchmarks here."
+    },
+    {
+      "q": "Can open-source tools like VROOM, OSRM, or Fleetbase replace commercial SaaS completely?",
+      "a": "They eliminate recurring per-driver or per-order license fees, which helps high-volume engineering teams control unit costs. However, you still pay for cloud servers, OpenStreetMap updates, geocoding credits, mobile driver app maintenance, customer tracking SMS, live traffic feeds (if needed), and developer labor. Also review licenses carefully: OSRM (BSD-2-Clause), VROOM (BSD-2-Clause), GraphHopper (Apache-2.0), and Google OR-Tools (Apache-2.0) are permissive, whereas Fleetbase uses AGPL-3.0, OpenRouteService uses GPL-3.0, and pgRouting uses GPL-2.0."
+    }
+  ],
+  "sources": [
+    { "label": "OptimoRoute Pricing (Verified 2026-12-25)", "url": "https://optimoroute.com/pricing/" },
+    { "label": "Upper Pricing (Verified 2026-12-25)", "url": "https://www.upperinc.com/pricing/" },
+    { "label": "Routific Pricing (Verified 2026-12-25)", "url": "https://www.routific.com/pricing" },
+    { "label": "Spoke (Circuit) Dispatch Pricing (Verified 2026-12-25)", "url": "https://www.spoke.com/dispatch/pricing" },
+    { "label": "Zeo Route Planner Pricing (Verified 2026-12-25)", "url": "https://zeorouteplanner.com/pricing/" },
+    { "label": "Straightaway Pricing (Verified 2026-12-25)", "url": "https://www.getstraightaway.com/pricing" },
+    { "label": "SmartRoutes Pricing (Verified 2026-12-25)", "url": "https://smartroutes.io/pricing/" },
+    { "label": "RouteSavvy Pricing (Verified 2026-12-25)", "url": "https://www.routesavvy.com/pricing/" },
+    { "label": "RoadWarrior Pricing (Verified 2026-12-25)", "url": "https://roadwarrior.app/pricing/" },
+    { "label": "Geoapify Pricing (Verified 2026-12-25)", "url": "https://www.geoapify.com/pricing" },
+    { "label": "Stadia Maps Pricing (Verified 2026-12-25)", "url": "https://stadiamaps.com/pricing/" },
+    { "label": "EasyRoutes Pricing (Verified 2026-12-25)", "url": "https://www.easyroutes.app/pricing" },
+    { "label": "Detrack Pricing (Verified 2026-12-25)", "url": "https://www.detrack.com/pricing/" },
+    { "label": "Shipday Pricing (Verified 2026-12-25)", "url": "https://www.shipday.com/pricing" },
+    { "label": "Tookan Pricing (Verified 2026-12-25)", "url": "https://jungleworks.com/tookan/pricing/" },
+    { "label": "Stream Logistics Pricing (Verified 2026-12-25)", "url": "https://www.go2stream.com/pricing/" },
+    { "label": "EasyPost Pricing (Verified 2026-12-25)", "url": "https://www.easypost.com/pricing" },
+    { "label": "Google OR-Tools GitHub Repository", "url": "https://github.com/google/or-tools" },
+    { "label": "OSRM Backend GitHub Repository", "url": "https://github.com/Project-OSRM/osrm-backend" },
+    { "label": "GraphHopper GitHub Repository", "url": "https://github.com/graphhopper/graphhopper" },
+    { "label": "VROOM GitHub Repository", "url": "https://github.com/VROOM-Project/vroom" },
+    { "label": "OpenRouteService GitHub Repository", "url": "https://github.com/GIScience/openrouteservice" },
+    { "label": "Fleetbase GitHub Repository", "url": "https://github.com/fleetbase/fleetbase" },
+    { "label": "Timefold Solver GitHub Repository", "url": "https://github.com/TimefoldAI/timefold-solver" },
+    { "label": "jsprit GitHub Repository", "url": "https://github.com/graphhopper/jsprit" },
+    { "label": "PyVRP GitHub Repository", "url": "https://github.com/PyVRP/PyVRP" },
+    { "label": "pgRouting GitHub Repository", "url": "https://github.com/pgRouting/pgrouting" },
+    { "label": "BRouter GitHub Repository", "url": "https://github.com/abrensch/brouter" },
+    { "label": "MOTIS GitHub Repository", "url": "https://github.com/motis-project/motis" },
+    { "label": "RoutingKit GitHub Repository", "url": "https://github.com/RoutingKit/RoutingKit" },
+    { "label": "OSRM Text Instructions GitHub Repository", "url": "https://github.com/Project-OSRM/osrm-text-instructions" },
+    { "label": "VROOM Express GitHub Repository", "url": "https://github.com/VROOM-Project/vroom-express" }
+  ]
+}

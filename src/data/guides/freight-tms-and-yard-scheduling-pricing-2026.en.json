@@ -1,0 +1,1174 @@
+{
+  "slug": "freight-tms-and-yard-scheduling-pricing-2026",
+  "title": "2026 Freight TMS & Yard Dock Scheduling Software Costs",
+  "subtitle": "Published small-carrier TMS rates, why 63 of 64 Freight TMS and Yard/Dock platforms in RouteHarrier are quote-only, concrete RFP scoping factors, and full vendor verification tables.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational comparison only. This guide is not FMCSA or ELD compliance certification, DOT hours-of-service legal counsel, hazmat routing approval, or IFTA fuel-tax filing advice. Software pricing, contract terms, and product tiers change without notice; verify all quotes and regulatory suitability directly with each vendor and qualified professionals before purchase.",
+  "sections": [
+    {
+      "heading": "1. Executive Summary: Public Pricing Almost Disappears in Freight TMS and Yard Software",
+      "paragraphs": [
+        "Buyers moving from route optimization apps into freight transportation management systems (TMS) or warehouse yard and dock scheduling run into an immediate pricing wall. Out of 186 logistics software listings verified by RouteHarrier on 2026-12-25, exactly 64 products sit in the freight-tms and yard-dock categories. Across those 64 platforms, only one vendor publishes a standard USD rate card online: TruckLogics.",
+        "The remaining 63 listings operate strictly as quote-only commercial products, representing 98.4% of the two categories combined. Within freight-tms specifically, 31 of 32 platforms (96.9%) require a custom sales quote, and only five even publish a dedicated pricing page path. Within yard-dock scheduling, all 32 of 32 platforms (100.0%) require custom quotes, with six offering a dedicated pricing page that explains scoping factors without listing public dollar rates.",
+        "This gap creates real budgeting risk for fleet owners, freight brokers, third-party logistics operators (3PLs), and warehouse managers. Without a realistic cost frame before calling sales reps, buyers often overlook EDI connector charges, multi-facility door licensing, per-partner mapping fees, carrier portal terms, and multi-month onboarding expenses.",
+        "This guide separates verified public pricing from quote-only procurement variables. It covers TruckLogics published rates, adjacent fleet GPS and dispatch costs from RouteHarrier's verified dataset, core pricing drivers for both TMS and dock scheduling, complete 32-by-32 vendor checklists, illustrative implementation timelines, and a weighted RFP scorecard."
+      ],
+      "bullets": [
+        "Only 1 of 32 Freight TMS products in the catalog publishes USD rates (TruckLogics at $35.96/mo starter and $89.96/mo larger tier, billed yearly).",
+        "Zero of 32 Yard & Dock Scheduling products publish a standard USD rate card online; every listing requires a custom quote.",
+        "Zero of the 18 verified open-source repositories in RouteHarrier sit in freight-tms or yard-dock; open-source coverage concentrates in route-opt (14), fleet-gps (3), and last-mile (1).",
+        "No price is invented in this guide for any quote-only vendor. Every missing rate is explicitly marked as custom quote / not published."
+      ],
+      "table": {
+        "headers": [
+          "Category",
+          "Total Listed",
+          "Commercial (Published)",
+          "Freemium (Published)",
+          "Open-Source",
+          "Quote-Only",
+          "Quote-Only Share"
+        ],
+        "rows": [
+          [
+            "Route Optimization",
+            "46",
+            "9",
+            "3",
+            "14",
+            "20",
+            "43.5%"
+          ],
+          [
+            "Last-Mile Delivery",
+            "36",
+            "2",
+            "3",
+            "1",
+            "30",
+            "83.3%"
+          ],
+          [
+            "Fleet GPS & Telematics",
+            "40",
+            "3",
+            "0",
+            "3",
+            "34",
+            "85.0%"
+          ],
+          [
+            "Freight TMS",
+            "32",
+            "1",
+            "0",
+            "0",
+            "31",
+            "96.9%"
+          ],
+          [
+            "Yard & Dock Scheduling",
+            "32",
+            "0",
+            "0",
+            "0",
+            "32",
+            "100.0%"
+          ],
+          [
+            "Total Catalog",
+            "186",
+            "15",
+            "6",
+            "18",
+            "147",
+            "79.0%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Verified Small-Carrier TMS Pricing: TruckLogics Rate Card & Adjacent Stack Costs",
+      "paragraphs": [
+        "For owner-operators and small trucking fleets searching for immediate, published pricing without booking a discovery call, TruckLogics is the single verified Freight TMS benchmark in RouteHarrier's 2026 catalog. Its published annual-billing starter TMS tier is $35.96 per month ($431.52 per year), and its larger carrier tier is $89.96 per month ($1,079.52 per year). The step between those two published tiers equals $54.00 per month, or $648.00 per year.",
+        "Two caveats matter when reading that figure. First, our verified record captures annual billing equivalents only; it does not assume a separate month-to-month surcharge, add-on fee, or tax rate beyond what was verified directly on the vendor's pricing page. Second, TruckLogics serves small to growing carrier workflows under a flat-tier model, which does not mirror enterprise brokerages running high-volume EDI freight tenders or shippers managing multi-site ocean, rail, and parcel networks.",
+        "Small carriers also rarely buy a TMS in isolation. Dispatchers commonly pair a core load-management tool with standalone fleet GPS tracking or light last-mile proof-of-delivery tools. Because those products sit in separate RouteHarrier categories, keeping each published line item distinct prevents double-counting or misleading apples-to-oranges comparisons.",
+        "Using only verified list rates from RouteHarrier's 2026 rate sheet, a 5-truck fleet pairing TruckLogics starter ($35.96/mo) with One Step GPS ($13.95/vehicle/mo) totals $105.71/mo ($1,268.52/yr) before taxes, optional add-ons, or separate ELD compliance hardware. A 10-truck fleet pairing the larger TruckLogics tier ($89.96/mo) with 10 One Step GPS subscriptions totals $229.46/mo ($2,753.52/yr). Scaling the same combination to 25 trucks reaches $438.71/mo ($5,264.52/yr). These combined totals reflect published list math only and do not imply vendor bundle discounts or FMCSA compliance certification."
+      ],
+      "bullets": [
+        "TruckLogics starter TMS: $35.96/mo billed yearly ($431.52/yr). Confirm truck, user, and dispatch limits on the live checkout page before ordering.",
+        "TruckLogics larger carrier tier: $89.96/mo billed yearly ($1,079.52/yr). Confirm IFTA export formats, settlement tools, and add-on module fees.",
+        "One Step GPS (separate fleet-gps category): $13.95/vehicle/mo with free tracking device and no long-term contract.",
+        "Force Fleet Tracking (separate fleet-gps category): $10/device/mo starter or $20/device/mo pro, plus $59 or $149 one-time hardware.",
+        "Momentum IoT (separate fleet-gps category): $16/asset/mo billed annually ($20/asset/mo month-to-month)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Pricing Unit",
+          "Published Monthly Rate (USD)",
+          "Annualized Total (USD)",
+          "Verified Billing Notes"
+        ],
+        "rows": [
+          [
+            "TruckLogics (Starter)",
+            "freight-tms",
+            "Flat tier",
+            "$35.96/mo",
+            "$431.52/yr",
+            "Billed yearly; starter small-carrier TMS"
+          ],
+          [
+            "TruckLogics (Larger Tier)",
+            "freight-tms",
+            "Flat tier",
+            "$89.96/mo",
+            "$1,079.52/yr",
+            "Billed yearly; larger carrier tier"
+          ],
+          [
+            "One Step GPS",
+            "fleet-gps",
+            "Per vehicle",
+            "$13.95/vehicle/mo",
+            "$167.40/vehicle/yr",
+            "Free tracking device; no long-term contract"
+          ],
+          [
+            "Force Fleet Tracking (Starter)",
+            "fleet-gps",
+            "Per device",
+            "$10.00/device/mo",
+            "$120.00/device/yr",
+            "Plus $59 or $149 one-time hardware"
+          ],
+          [
+            "Force Fleet Tracking (Pro)",
+            "fleet-gps",
+            "Per device",
+            "$20.00/device/mo",
+            "$240.00/device/yr",
+            "Plus $59 or $149 one-time hardware"
+          ],
+          [
+            "Momentum IoT (Annual / Monthly)",
+            "fleet-gps",
+            "Per asset",
+            "$16.00 annual / $20.00 monthly",
+            "$192.00/asset/yr (annual)",
+            "$240.00/yr if kept month-to-month"
+          ],
+          [
+            "Detrack (Standard / Advanced)",
+            "last-mile",
+            "Per driver",
+            "$29.00 / $39.00 per driver/mo",
+            "$348.00 / $468.00 per driver/yr",
+            "5 office users free on base plan"
+          ],
+          [
+            "Stream Logistics (10-Vehicle)",
+            "last-mile",
+            "Flat tier",
+            "~$65.00/mo (£50 equiv.)",
+            "~$780.00/yr",
+            "Higher verified tiers: £200 (~$259/mo) & £350 (~$452/mo)"
+          ],
+          [
+            "EasyPost (Platform Reference)",
+            "last-mile",
+            "Flat + per label",
+            "$20.00/mo + label charges",
+            "$240.00/yr + labels",
+            "$0.03/shipment enterprise reference noted"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Why 63 of 64 Freight TMS and Yard/Dock Vendors Require Custom Quotes",
+      "paragraphs": [
+        "Unlike consumer SaaS or single-depot route planners where one driver equals one predictable seat, freight execution and warehouse yards vary wildly across operating models. A 4-truck flatbed carrier, a 40-seat domestic freight brokerage, a global ocean freight forwarder, and a retail shipper moving 15,000 palletized loads per month can all appear in the same Freight TMS directory even though their infrastructure, support, and transaction loads differ by orders of magnitude.",
+        "Five structural drivers explain why vendors withhold fixed online price cards. First, licensing mixes diverge sharply between asset-based fleets (priced by power unit or active truck) and non-asset brokerages or shippers (priced by load volume, freight spend percentage, dispatcher seats, or connected trading partners). Publishing one simple number either scares off small accounts or misleads large ones.",
+        "Second, external data feeds carry real variable wholesale costs. Connecting a brokerage TMS to load boards, rating APIs, credit bureaus, customs filing portals, parcel labels, or EDI Value-Added Networks (VANs) introduces per-transaction or per-trading-partner fees that vendors pass through or bundle uniquely for each customer.",
+        "Third, yard and dock systems scale across physical site geometry rather than headcount alone. A dry warehouse with 6 manual doors and 20 daily appointments needs a lightweight booking calendar and SMS check-in. A cold-storage distribution center running 80 doors, two security gates, spotter tractors, drop-trailer pools, and automated camera gates requires dedicated hardware provisioning, multi-shift onboarding, and strict timestamp auditing.",
+        "Fourth, enterprise deals absorb sizable implementation labor. Data migration from legacy spreadsheets or older ERP software, custom bill-of-lading (BOL) templates, warehouse management system (WMS) mappings, and carrier training sessions are commonly quoted separately or amortized into multi-year contracts. Finally, competitive discounting and annual renewal escalators give enterprise sales teams pricing flexibility tied to contract length—something a public web table immediately constrains."
+      ],
+      "bullets": [
+        "Business model mismatch: Asset carrier, freight broker, 3PL warehouse, freight forwarder, and shipper deployments consume completely different modules.",
+        "Wholesale connector costs: EDI 204/214/210/990 transactions, load boards, carrier vetting tools, and ocean/air tracking feeds rarely share flat unit costs.",
+        "Physical site complexity: Gate kiosks, yard spotter tablets, RFID/LPR hardware, and multi-shift peak surges drive Yard/Dock quoting.",
+        "Onboarding labor: Master data cleanup, WMS/ERP synchronization, and change management often cost more in year one than software seats alone."
+      ]
+    },
+    {
+      "heading": "4. Freight TMS Procurement & Quote-Scoping Dimensions",
+      "paragraphs": [
+        "When contacting quote-only TMS vendors, vague inquiries such as \"how much for 25 users?\" produce apples-to-oranges proposals that collapse during contract review. Prepare a single standardized scoping sheet before speaking to sales so every quote rests on identical operational counts.",
+        "Power-unit and user counts form the baseline, yet they rarely tell the whole story. Separate active trucks, idle or seasonal trailers, full-time dispatchers, brokerage sales reps, accounting staff, and read-only customer seats. Ask explicitly whether driver mobile app access counts as a billed seat or is included per truck.",
+        "Integration scope deserves equally tight written boundaries. Freight workflows depend on EDI message types—most commonly EDI 204 (load tender), 990 (response to tender), 214 (shipment status), and 210 (freight invoice)—alongside modern REST APIs and webhooks. Verify whether EDI setup is billed per trading partner, per document set, or inside a flat integration tier, and confirm whether a third-party VAN surcharge applies.",
+        "Operational add-ons often swing the total bill more than base subscription pricing. Confirm pricing for load board connections, automated rate confirmation PDFs, carrier onboarding packets, factoring exports, detention and layover accessorial tracking, document imaging/OCR, and accounting exports (including fuel-tax spreadsheet prep). Remember that software-generated IFTA summaries assist bookkeeping only and do not constitute formal IFTA fuel-tax filing advice or FMCSA compliance certification."
+      ],
+      "bullets": [
+        "Count active trucks, trailers, drivers, dispatchers, brokers, accounting users, and read-only customer logins separately.",
+        "Require itemized fees for EDI 204/990/214/210 mapping, AS2/VAN traffic, and REST API rate caps.",
+        "Confirm whether load board postings, lane rate benchmarks, and carrier insurance checks require separate vendor subscriptions.",
+        "Verify how detention, TONU (truck ordered not used), layover, and lumper fees are logged, approved, and exported onto invoices.",
+        "Ask for written implementation timelines, milestone acceptance tests, and exact data export formats if you exit later."
+      ],
+      "table": {
+        "headers": [
+          "Procurement Dimension",
+          "Typical Pricing Unit",
+          "What to Confirm in Writing",
+          "Common Hidden Cost Trigger",
+          "Sales-Call Verification Question"
+        ],
+        "rows": [
+          [
+            "Power Units & Assets",
+            "Per truck / trailer / chassis",
+            "Whether spare, parked, or seasonal units incur full monthly fees",
+            "Trailer pools or owner-operator units billed like active tractors",
+            "How do you prorate idle trucks and mid-month fleet additions?"
+          ],
+          [
+            "Internal User Seats",
+            "Per user or flat role tier",
+            "Included dispatcher, broker, billing, and read-only executive roles",
+            "Separate fees for accounting seats or mobile driver logins",
+            "Does a truck fee include both dispatcher and driver app access?"
+          ],
+          [
+            "Load / Order Volume",
+            "Monthly shipment bands",
+            "What counts as one load (multi-stop vs split tender vs canceled)",
+            "Overages charged automatically on seasonal peak months",
+            "Are canceled or voided tenders excluded from billed load counts?"
+          ],
+          [
+            "EDI & API Connectors",
+            "Per partner / per transaction / tier",
+            "Included EDI 204, 990, 214, 210 sets and REST API throughput",
+            "Per-trading-partner mapping fees and VAN kilo-character fees",
+            "List every one-time and recurring fee to add one new EDI shipper."
+          ],
+          [
+            "Load Boards & Rating",
+            "Third-party license or add-on",
+            "Native integrations versus pass-through subscriptions",
+            "Buying separate DAT/Truckstop or rating API licenses outside the TMS",
+            "Which load board or rate-index subscriptions are bundled vs bring-your-own?"
+          ],
+          [
+            "Carrier & Shipper Portals",
+            "Included or per portal user",
+            "Free carrier bidding, document upload, and tracking links",
+            "Forced carrier fees that reduce bid participation",
+            "Will outside carriers pay any fee to accept tenders or upload PODs?"
+          ],
+          [
+            "Detention & Accessorials",
+            "Core workflow or module add-on",
+            "Geofence arrival timestamps, free-time rules, approval alerts",
+            "Manual email reconciliation or extra fees for SMS escalation alerts",
+            "Can detention clocks auto-populate invoice line items with timestamps?"
+          ],
+          [
+            "Accounting & Compliance Prep",
+            "Included export or ERP connector",
+            "QuickBooks/NetSuite/ERP sync, driver settlement, IFTA CSV prep",
+            "Paid custom CSV scripts or unsupported accounting versions",
+            "Is two-way ERP invoice sync included or quoted as a custom project?"
+          ],
+          [
+            "Implementation & Training",
+            "One-time fee or retainer",
+            "Data migration scope, hours capped, sandbox availability",
+            "Hourly overruns when cleaning messy customer/carrier spreadsheets",
+            "Is onboarding fixed-fee with written go-live milestones?"
+          ],
+          [
+            "Contract & Renewal Terms",
+            "Annual or multi-year lock",
+            "Renewal uplift cap, SLA credits, and full exit data export rights",
+            "Uncapped annual renewal uplifts or multi-month auto-renewal notice windows",
+            "What is the maximum annual renewal increase written into the MSA?"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Yard & Dock Scheduling Procurement Dimensions",
+      "paragraphs": [
+        "Yard management systems (YMS) and dock appointment schedulers optimize a different bottleneck from over-the-road dispatch: warehouse throughput, gate queues, trailer yard inventory, and detention charges caused by missed dock windows. Because the physical footprint varies dramatically by warehouse, buyers should anchor every vendor RFP around exact facility and door counts.",
+        "Start by documenting active inbound, outbound, and cross-dock doors separately from storage staging bays and drop-trailer parking spots. Clarify whether seasonal pop-up docks or overflow lots trigger higher subscription tiers. Also capture daily average and peak-season appointment counts, shift hours, and average dwell times—especially if refrigerated trailers require reefer temperature or fuel-level checks at the gate.",
+        "Carrier friction determines whether a dock scheduler actually succeeds. If outside carriers must create paid accounts, complete lengthy onboarding wizards, or wait on manual warehouse approval emails just to reserve a 60-minute unload window, compliance falls apart and phone/email scheduling persists. Ask every vendor to confirm in writing whether carrier self-service booking is completely free and mobile-friendly.",
+        "Finally, separate pure software scheduling from physical yard automation. Basic appointment booking needs only a browser and a tablet at the guard desk. Full yard visibility adds mobile apps for yard jockeys/spotters, trailer barcode/QR check-ins, RFID readers, automated license-plate/DOT-number cameras, or weigh-scale integrations. Those hardware and cabling costs typically belong in a separate facilities capital line item."
+      ],
+      "bullets": [
+        "Separate active dock doors (live load/unload) from drop-trailer stalls and overflow parking spaces.",
+        "Verify free, frictionless carrier booking portals—avoid products that levy surprise per-appointment fees on carriers without approval.",
+        "Audit timestamp precision for gate-in, dock-in, dock-out, and gate-out events to document detention disputes.",
+        "Check bi-directional WMS and ERP sync so purchase orders (POs) and transfer orders drive appointment validation automatically.",
+        "Confirm offline fallback procedures at security gates if cellular or warehouse Wi-Fi briefly drops during peak shifts."
+      ],
+      "table": {
+        "headers": [
+          "Yard / Dock Dimension",
+          "Typical Unit",
+          "Operational Scope to Specify",
+          "Hidden Fee / Risk Trigger",
+          "RFP Proof Required"
+        ],
+        "rows": [
+          [
+            "Facility / Site Count",
+            "Per warehouse / DC",
+            "Number of distinct street addresses and security gates",
+            "Multi-gate plants billed as separate sites",
+            "Confirm site definition for multi-building campuses"
+          ],
+          [
+            "Dock Door Count",
+            "Per active door / band",
+            "Inbound, outbound, live-load, and cross-dock doors",
+            "Staging or reserve doors counted toward door caps",
+            "Written door schedule showing base vs expansion price"
+          ],
+          [
+            "Appointment Volume",
+            "Monthly bookings / unlimited",
+            "Average and peak-season daily inbound/outbound trucks",
+            "SMS/email notification overages or booking caps",
+            "Clarify overage pricing during holiday/harvest surges"
+          ],
+          [
+            "Carrier Self-Service Portal",
+            "Free or per booking",
+            "Rule-based lead times, rescheduling, no-show scoring",
+            "Vendors charging carriers fees per booked slot",
+            "Written confirmation of zero carrier booking fees"
+          ],
+          [
+            "Gate Check-In & Kiosks",
+            "Per tablet / kiosk / driver QR",
+            "Self-check-in kiosks, guard shack UI, multilingual driver flows",
+            "Ruggedized hardware, mounts, wiring, and SIM plans",
+            "Hardware bill of materials vs software-only quote"
+          ],
+          [
+            "Yard Spotter / Jockey App",
+            "Per spotter device or module",
+            "Task queues, move priority, drop-trailer stall maps",
+            "Spotter workflows gated behind higher YMS tiers",
+            "Live sandbox demo assigning a trailer move in 3 taps"
+          ],
+          [
+            "Detention & Dwell Tracking",
+            "Core feature or analytics add-on",
+            "Gate-in to gate-out logs, free-time alerts, dispute exports",
+            "PDF/CSV exports lacking immutable audit timestamps",
+            "Sample exported detention log with UTC/local timestamps"
+          ],
+          [
+            "Automated Gate Tech (LPR/RFID)",
+            "Optional custom integration",
+            "Camera OCR, RFID tags, automated barrier arms, scales",
+            "Maintenance contracts and third-party integrator markups",
+            "Separate phase-2 quote so phase-1 software is unbundled"
+          ],
+          [
+            "WMS / ERP / TMS Sync",
+            "Per connector / API calls",
+            "PO/ASN validation, door assignment by pallet type or SKU",
+            "Middleware fees or custom ERP consulting retainers",
+            "List of certified connectors and real-time vs batch sync"
+          ],
+          [
+            "Multi-Shift Support & SLA",
+            "Support tier uplift",
+            "24/7 dock outage coverage, weekend peak hours, training",
+            "Standard email-only support leaving night shifts stuck",
+            "Written escalation SLA covering peak operating hours"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Complete Catalog Verification: All 32 Freight TMS Platforms",
+      "paragraphs": [
+        "The table below records all 32 Freight TMS listings verified in RouteHarrier's catalog as of 2026-12-25. Every vendor name and URL is copied directly from the verified catalog. RouteHarrier marks 1 platform (TruckLogics) as commercial with published annual-billing USD tiers and marks the other 31 platforms as quote-only commercial products.",
+        "Notice a useful buyer cue in the pricing links: five vendors maintain a dedicated pricing URL path (Rose Rocket, TruckLogics, Tailwind TMS, Alvys, and Dr Dispatch), yet four of those five still direct buyers into a quote request or tier explanation without displaying a public universal USD rate card. The remaining 27 vendors route buyers straight to their main product or corporate homepage, confirming that enterprise and mid-market freight execution remains overwhelmingly sales-led.",
+        "Treat this directory as a structured RFP starting shortlist rather than a feature-ranking list. Because quote-only platforms customize scope by asset count, brokerage volume, regional coverage, and EDI workload, never substitute an assumed price for any missing rate card."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Pricing Model Status",
+          "Verified Public Rate",
+          "Official Pricing / Site URL",
+          "Verification Note"
+        ],
+        "rows": [
+          [
+            "Rose Rocket",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.roserocket.com/pricing",
+            "No public USD rate"
+          ],
+          [
+            "TruckLogics",
+            "Published",
+            "$35.96/mo; $89.96/mo tier",
+            "https://www.trucklogics.com/pricing/",
+            "Annual billing"
+          ],
+          [
+            "Tailwind TMS",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.tailwindtransportationsoftware.com/pricing/",
+            "No public USD rate"
+          ],
+          [
+            "Alvys",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://alvys.com/pricing/",
+            "No public USD rate"
+          ],
+          [
+            "Dr Dispatch",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.drdispatch.com/pricing",
+            "No public USD rate"
+          ],
+          [
+            "AscendTMS",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.inmotionglobal.com/",
+            "Contact sales"
+          ],
+          [
+            "Tai Software",
+            "Quote (home)",
+            "Custom quote",
+            "https://tai-software.com/",
+            "Contact sales"
+          ],
+          [
+            "Turvo",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.turvo.com/",
+            "Contact sales"
+          ],
+          [
+            "Magaya",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.magaya.com/",
+            "Contact sales"
+          ],
+          [
+            "CargoWise",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.cargowise.com/",
+            "Contact sales"
+          ],
+          [
+            "Flexport",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.flexport.com/",
+            "Contact sales"
+          ],
+          [
+            "Manhattan Associates",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.manh.com/",
+            "Contact sales"
+          ],
+          [
+            "Kuebix",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.kuebix.com/",
+            "Contact sales"
+          ],
+          [
+            "FreightPOP",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.freightpop.com/",
+            "Contact sales"
+          ],
+          [
+            "Transporeon",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.transporeon.com/",
+            "Contact sales"
+          ],
+          [
+            "Shipwell",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.shipwell.com/",
+            "Contact sales"
+          ],
+          [
+            "DAT Freight",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.dat.com/",
+            "Contact sales"
+          ],
+          [
+            "Truckstop",
+            "Quote (home)",
+            "Custom quote",
+            "https://truckstop.com/",
+            "Contact sales"
+          ],
+          [
+            "Loadsmart",
+            "Quote (home)",
+            "Custom quote",
+            "https://loadsmart.com/",
+            "Contact sales"
+          ],
+          [
+            "Central Dispatch",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.centraldispatch.com/",
+            "Contact sales"
+          ],
+          [
+            "PCS Software",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.pcssoft.com/",
+            "Contact sales"
+          ],
+          [
+            "ITS Dispatch",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.truckstop.com/product/tms/",
+            "Contact sales"
+          ],
+          [
+            "3GTMS",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.3gtms.com/",
+            "Contact sales"
+          ],
+          [
+            "e2open TMS",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.e2open.com/",
+            "Contact sales"
+          ],
+          [
+            "Logistically",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.logisticallyinc.com/",
+            "Contact sales"
+          ],
+          [
+            "Torqata",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.qwyk.io/",
+            "Contact sales"
+          ],
+          [
+            "Freightos",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.freightos.com/",
+            "Contact sales"
+          ],
+          [
+            "nShift",
+            "Quote (home)",
+            "Custom quote",
+            "https://nshift.com/",
+            "Contact sales"
+          ],
+          [
+            "Alpega TMS",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.alpegagroup.com/",
+            "Contact sales"
+          ],
+          [
+            "Cargoo",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.cargoo.com/",
+            "Contact sales"
+          ],
+          [
+            "Trucker Path",
+            "Quote (home)",
+            "Custom quote",
+            "https://truckerpath.com/",
+            "Contact sales"
+          ],
+          [
+            "FreightTiger",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.freighttiger.com/",
+            "Contact sales"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Complete Catalog Verification: All 32 Yard & Dock Scheduling Platforms",
+      "paragraphs": [
+        "All 32 Yard and Dock Scheduling listings in RouteHarrier's 2026 catalog operate under a quote-only commercial model. Six vendors publish a dedicated pricing URL path (Opendock, DataDocks, GoRamp, YardView, CartonCloud, and Extensiv), while 26 link directly to their main corporate or solution pages. None of the 32 entries displays a verified, flat universal USD rate card in our dataset.",
+        "Several vendors in this group overlap conceptually with broader warehouse management (WMS) or transportation management suites—for example, broader supply-chain suites appear alongside standalone dock appointment calendars and pure yard visibility tools. When shortlisting from this table, ask early whether dock scheduling is sold as a standalone module or requires licensing an underlying WMS/TMS platform. Unbundled standalone dock schedulers generally go live faster and cost less in implementation labor than full suite migrations."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Pricing Model Status",
+          "Verified Public Rate",
+          "Official Pricing / Site URL",
+          "Verification Note"
+        ],
+        "rows": [
+          [
+            "Opendock",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.opendock.com/pricing/",
+            "No public USD rate"
+          ],
+          [
+            "DataDocks",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://datadocks.com/pricing",
+            "No public USD rate"
+          ],
+          [
+            "GoRamp",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.goramp.com/pricing",
+            "No public USD rate"
+          ],
+          [
+            "YardView",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.yardview.com/pricing",
+            "No public USD rate"
+          ],
+          [
+            "C3 Solutions",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.c3solutions.com/",
+            "By site & doors"
+          ],
+          [
+            "Kaleris",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.kaleris.com/",
+            "By site & doors"
+          ],
+          [
+            "Yard Management Solutions",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.yardmanagementsolutions.com/",
+            "By site & doors"
+          ],
+          [
+            "Exotrac",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.exotrac.com/",
+            "By site & doors"
+          ],
+          [
+            "Peripass",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.peripass.com/",
+            "By site & doors"
+          ],
+          [
+            "Cargoclix",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.cargoclix.com/",
+            "By site & doors"
+          ],
+          [
+            "MyCarrier",
+            "Quote (home)",
+            "Custom quote",
+            "https://go.mycarrier.io/",
+            "By site & doors"
+          ],
+          [
+            "DockScheduler",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.myq.io/",
+            "By site & doors"
+          ],
+          [
+            "Transplace",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.uberfreight.com/",
+            "By site & doors"
+          ],
+          [
+            "Blue Yonder",
+            "Quote (home)",
+            "Custom quote",
+            "https://blueyonder.com/",
+            "By site & doors"
+          ],
+          [
+            "Oracle OTM",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.oracle.com/scm/logistics/transportation-management/",
+            "By site & doors"
+          ],
+          [
+            "Körber Yard",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.koerber-supplychain.com/",
+            "By site & doors"
+          ],
+          [
+            "Generix Group",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.generixgroup.com/",
+            "By site & doors"
+          ],
+          [
+            "Softeon",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.softeon.com/",
+            "By site & doors"
+          ],
+          [
+            "Tecsys",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.tecsys.com/",
+            "By site & doors"
+          ],
+          [
+            "Made4net",
+            "Quote (home)",
+            "Custom quote",
+            "https://made4net.com/",
+            "By site & doors"
+          ],
+          [
+            "Infios",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.infios.com/",
+            "By site & doors"
+          ],
+          [
+            "CartonCloud",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.cartoncloud.com/pricing/",
+            "No public USD rate"
+          ],
+          [
+            "Extensiv",
+            "Quote (/pricing)",
+            "Custom quote",
+            "https://www.extensiv.com/pricing",
+            "No public USD rate"
+          ],
+          [
+            "Deposco",
+            "Quote (home)",
+            "Custom quote",
+            "https://deposco.com/",
+            "By site & doors"
+          ],
+          [
+            "Descartes YMS",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.descartes.com/solutions/transportation-management",
+            "By site & doors"
+          ],
+          [
+            "Qad Precision",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.qad.com/",
+            "By site & doors"
+          ],
+          [
+            "ShipX",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.shipx.com/",
+            "By site & doors"
+          ],
+          [
+            "Dockflow",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.dockflow.com/",
+            "By site & doors"
+          ],
+          [
+            "AppointmentPlus",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.daysmart.com/appointments/",
+            "By site & doors"
+          ],
+          [
+            "CargoStream",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.cargostream.com/",
+            "By site & doors"
+          ],
+          [
+            "TransFollow",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.transfollow.org/",
+            "By site & doors"
+          ],
+          [
+            "Shipedge",
+            "Quote (home)",
+            "Custom quote",
+            "https://www.shipedge.com/",
+            "By site & doors"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Implementation Timelines, Hidden Costs & Parallel Testing Strategy",
+      "paragraphs": [
+        "Software subscription pricing tells only part of the year-one budget story. Across freight TMS and yard management projects, internal staff time, messy master data, EDI partner testing, and shift-level change management often rival or exceed annual license fees. Asterisks (*) in the table below mark illustrative planning estimates for buyer scheduling—not vendor guarantees or SLA quotes.",
+        "A small carrier deploying a flat-tier tool like TruckLogics can typically load trucks, drivers, customers, and rate templates inside one to two weeks. By contrast, a brokerage replacing a legacy TMS with ten active EDI shipper feeds usually spends 8 to 16 weeks coordinating partner testing, accounting sync checks, and broker retraining. Multi-site yard rollouts require physical walkthroughs of gate lanes, Wi-Fi dead zones, spotter radios, and security booth routines before turning off clipboards or spreadsheets.",
+        "Running a parallel test before cutover catches expensive mistakes. On TMS rollouts, duplicate 20–50 representative live loads inside the new system and compare invoices, driver settlements, and EDI status payloads against the legacy tool. On dock scheduling rollouts, shadow one peak inbound day per door group to test carrier check-in speed, detention timestamps, and exception handling when a truck arrives two hours late."
+      ],
+      "bullets": [
+        "Clean carrier SCAC codes, MC/DOT records, warehouse door rules, PO formats, and customer billing terms before kickoff—dirty data stalls migrations.",
+        "Freeze scope changes during parallel testing; log nice-to-have tweaks for phase 2 instead of slipping go-live dates.",
+        "Watch for hidden year-one charges: fixed onboarding fees, per-EDI-partner mapping fees, SMS overages, historical archive imports, and early-termination penalties.",
+        "Demand a written rollback plan so dispatchers and guard shacks can revert cleanly if a cutover weekend uncovers blocking defects."
+      ],
+      "table": {
+        "headers": [
+          "Deployment Scope (Illustrative)",
+          "Typical Planning Timeline*",
+          "Primary Milestones",
+          "Internal Team Effort",
+          "Top Delay Risk"
+        ],
+        "rows": [
+          [
+            "Small Carrier Starter TMS (1–10 trucks)",
+            "1–2 weeks",
+            "Import trucks/drivers, billing templates, 10 test loads",
+            "1 owner/dispatcher, part-time",
+            "Skipping settlement & PDF invoice checks"
+          ],
+          [
+            "Mid-Market Carrier / Brokerage TMS (10–100+ loads/day)",
+            "6–14 weeks",
+            "Data cleanup, load board + ERP sync, 1st EDI partners, parallel run",
+            "Ops lead, billing lead, IT/vendor PM",
+            "Slow EDI partner testing schedules"
+          ],
+          [
+            "Enterprise Multi-Mode TMS / Forwarding Suite",
+            "16–36+ weeks",
+            "Process redesign, multi-ERP connectors, global sites, staged rollout",
+            "Dedicated PM, IT, finance, site leads",
+            "Scope creep & custom workflow requests"
+          ],
+          [
+            "Single-Site Dock Appointment Scheduler (5–25 doors)",
+            "2–4 weeks",
+            "Door rule setup, carrier portal invite, tablet check-in pilot",
+            "Warehouse mgr, 2 leads, carrier outreach",
+            "Carriers ignoring new portal without notice"
+          ],
+          [
+            "Multi-Site Yard + Dock Rollout (2–10 facilities)",
+            "8–16 weeks",
+            "Site mapping, WMS sync, spotter training, phased depot cutover",
+            "Regional ops, IT, guard-shack trainers",
+            "Wi-Fi dead zones & spotter resistance"
+          ],
+          [
+            "Enterprise YMS + Automated Gate Hardware",
+            "16–28+ weeks",
+            "Civil/electrical work, LPR/RFID install, gate testing, WMS sync",
+            "Facilities, IT, vendor, security team",
+            "Hardware lead times & permitting delays"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "9. Standardized RFP Scorecard & 3-Year Total Cost Template",
+      "paragraphs": [
+        "Because 63 of 64 Freight TMS and Yard/Dock platforms in our verified directory publish custom quotes, procurement teams win leverage by forcing every bidder into the same 3-year Total Cost of Ownership (TCO) workbook. Require vendors to split recurring license fees, variable usage charges (loads, EDI messages, SMS, bookings), one-time onboarding/migration fees, hardware or third-party add-ons, and contractual annual renewal uplift caps.",
+        "Never compare a Year-1 discounted quote against another vendor's steady-state Year-3 rate. Calculate cumulative 36-month cash outflow including expected fleet, load, or warehouse-door growth. If a vendor declines to disclose overage rates, EDI partner setup fees, or exit data-export formats before contract signature, downgrade their score accordingly—unpriced variables routinely surface as surprise invoices six months after go-live.",
+        "The weighted scorecard below sums to 100% and balances operational fit, integration readiness, commercial predictability, implementation realism, and regulatory boundary clarity. Adjust weights by +/-5 points to match your highest cost driver (for example, heavy EDI brokerages may raise Integration weight while single-site warehouses emphasize Carrier Portal Friction)."
+      ],
+      "table": {
+        "headers": [
+          "RFP Criterion",
+          "Weight",
+          "Freight TMS Evidence Required",
+          "Yard / Dock Evidence Required",
+          "Score 1–5 Rule"
+        ],
+        "rows": [
+          [
+            "Core Workflow Fit",
+            "25%",
+            "Live demo: quote -> tender -> dispatch -> POD -> invoice",
+            "Live demo: PO booking -> gate check-in -> door -> gate-out",
+            "5 = zero workarounds on real orders; 1 = major gaps"
+          ],
+          [
+            "3-Year TCO & Fee Clarity",
+            "25%",
+            "Itemized 36-mo sheet incl. load, seat, EDI, renewal cap",
+            "Itemized 36-mo sheet incl. site, door, SMS, carrier fees",
+            "5 = all fees capped in writing; 1 = opaque quotes"
+          ],
+          [
+            "EDI / API / WMS Integrations",
+            "15%",
+            "Named EDI 204/990/214/210, ERP, load board specs & fees",
+            "Certified WMS/ERP/TMS connectors & webhook docs",
+            "5 = native certified sync; 1 = custom project only"
+          ],
+          [
+            "Carrier & Driver Usability",
+            "10%",
+            "Mobile POD/status UI & free outside carrier portal",
+            "Frictionless booking link & multilingual driver check-in",
+            "5 = zero carrier fees & fast UX; 1 = heavy friction"
+          ],
+          [
+            "Implementation & Support SLA",
+            "10%",
+            "Fixed-fee milestones, sandbox, named PM, exit export",
+            "On-site/remote training, peak-hour support SLA, Wi-Fi plan",
+            "5 = clear milestones & SLA credits; 1 = vague hours"
+          ],
+          [
+            "Detention & Reporting Audit",
+            "5%",
+            "Timestamped accessorials, lane margin, CSV/IFTA prep",
+            "Gate-in/dock-out audit trail & carrier no-show reports",
+            "5 = immutable timestamp export; 1 = manual spreadsheets"
+          ],
+          [
+            "Security & Data Ownership",
+            "5%",
+            "SSO/MFA, RBAC, encryption, 30-day data export clause",
+            "Role permissions, driver PII retention, clean exit export",
+            "5 = contractual export & SSO; 1 = locked proprietary data"
+          ],
+          [
+            "Regulatory Boundary Honesty",
+            "5%",
+            "Clear scope vs certified ELD, HOS legal, hazmat, tax advice",
+            "Clear gate/safety policy separation vs DOT rules",
+            "5 = clear non-advice scope; 1 = overbroad claims"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "10. Matching Software Strategy to Fleet or Warehouse Size",
+      "paragraphs": [
+        "Procurement mistakes happen when buyers overbuy enterprise software too early or patch mission-critical multi-site freight operations with disconnected spreadsheets for too long. Match your buying path to operational complexity and verified commercial structure:",
+        "First, verify whether you actually need a Freight TMS or Yard suite at all. Last-mile parcel or local delivery teams focused on multi-stop route sequencing, driver ETAs, and photo proof-of-delivery often spend far less—and gain public pricing clarity—inside RouteHarrier's route-opt or last-mile categories rather than paying for full truckload brokerage modules. Conversely, shippers and warehouses losing hours weekly to detention disputes and unscheduled trucks see faster payback from standalone dock scheduling than from an over-engineered global TMS.",
+        "Second, remember the open-source gap confirmed by our catalog audit: zero of the 18 verified open-source logistics repositories in RouteHarrier provide a full Freight TMS or Yard/Dock appointment suite. Teams considering self-hosted components for routing matrices, VRP optimization, or raw GPS tracking should pair this guide with RouteHarrier's 2026 Open-Source Routing, VRP & GPS Audit before attempting custom development."
+      ],
+      "bullets": [
+        "Owner-operators & 1–10 trucks: Start with published flat-tier pricing such as TruckLogics ($35.96/mo or $89.96/mo billed yearly). Pair separately with verified GPS tracking (e.g., One Step GPS $13.95/vehicle/mo) only if needed, and verify ELD/FMCSA compliance separately through an authorized ELD provider.",
+        "Mid-market carriers & freight brokers (10–100+ loads/day): Shortlist 3–5 quote-only vendors using the standardized RFP sheet above. Cap EDI trading-partner mapping fees, confirm load board terms, and test real rate-confirmation and invoice flows before signing.",
+        "Single-warehouse operators (5–25 dock doors): Prioritize standalone dock scheduling vendors (especially checking whether a dedicated pricing page clarifies door tiers). Demand free carrier portals and timestamped gate-to-dock detention logs.",
+        "Multi-facility shippers & 3PL networks: Budget realistic 8–36 week timelines, require WMS/ERP connector proof in writing, separate phase-2 gate automation hardware quotes from phase-1 software, and negotiate capped multi-year renewal increases."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do 63 of 64 Freight TMS and Yard/Dock platforms in RouteHarrier require custom quotes?",
+      "a": "Freight TMS and Yard/Dock vendors serve wildly different operating models—asset carriers, non-asset brokers, 3PL warehouses, freight forwarders, and global shippers. Because variable EDI transaction costs, load board connectors, warehouse door counts, hardware kiosks, and onboarding labor differ sharply per buyer, 31 of 32 Freight TMS items (96.9%) and all 32 of 32 Yard/Dock items (100.0%) quote individually rather than posting a universal rate card."
+    },
+    {
+      "q": "What is the verified published price for TruckLogics in 2026?",
+      "a": "Per RouteHarrier's live verification on 2026-12-25 at trucklogics.com/pricing/, TruckLogics lists a starter TMS tier at $35.96/mo billed yearly ($431.52/yr) and a larger carrier tier at $89.96/mo billed yearly ($1,079.52/yr). Verify exact truck limits, included features, taxes, and any month-to-month billing difference directly on the vendor's checkout page before purchasing."
+    },
+    {
+      "q": "Are any Freight TMS or Yard/Dock scheduling tools included in RouteHarrier's open-source directory?",
+      "a": "No. Across all 18 verified open-source repositories in RouteHarrier's 2026 catalog (68,060 total GitHub stars), 14 sit in route-opt, 3 in fleet-gps, and 1 in last-mile (Fleetbase). Zero verified repositories provide a dedicated Freight TMS brokerage/EDI suite or a Yard/Dock appointment scheduler. Teams can self-host routing engines, VRP solvers, or GPS tracking, then integrate them with commercial TMS or dock software."
+    },
+    {
+      "q": "Which metrics change a Freight TMS quote the most?",
+      "a": "The biggest pricing levers are active power-unit/truck counts, monthly load volume bands, dispatcher/broker/accounting seat counts, EDI trading-partner setups (204/990/214/210) and VAN fees, third-party load board or rating API subscriptions, ERP/accounting sync requirements, and one-time implementation or data migration scope."
+    },
+    {
+      "q": "Which factors drive Yard & Dock scheduling pricing across warehouses?",
+      "a": "Vendors primarily scope quotes by warehouse/facility count, active dock door count (inbound, outbound, cross-dock), monthly appointment volume, SMS/alert counts, yard spotter mobile apps, WMS/ERP integrations, and optional automated gate hardware such as kiosks, RFID readers, or license-plate cameras."
+    },
+    {
+      "q": "How can detention tracking justify a Yard/Dock scheduling investment?",
+      "a": "Detention and demurrage disputes frequently stall because carriers and warehouses disagree on exact arrival, dock-in, and release times. Capturing immutable gate-in, dock-in, dock-out, and gate-out timestamps inside one shared log gives both operations and billing verifiable evidence to reduce unscheduled peak congestion and speed up dispute resolution. Actual dollar savings depend on your facility's dwell hours and carrier contracts."
+    },
+    {
+      "q": "Does a Freight TMS or dock scheduler satisfy FMCSA ELD, DOT HOS, hazmat, or IFTA filing requirements?",
+      "a": "No. Buying a TMS, dispatch board, GPS tracker, or dock scheduler does not automatically grant FMCSA/ELD compliance certification, DOT hours-of-service legal compliance, hazmat routing authorization, or official IFTA fuel-tax filing approval. Verify ELD device registration on official agency lists and consult qualified legal, safety, or tax professionals for regulatory compliance."
+    },
+    {
+      "q": "What hidden fees should buyers ask quote-only vendors to cap or exclude in writing?",
+      "a": "Ask specifically for written caps or exclusions on one-time setup/onboarding fees, per-EDI-partner mapping fees, API overage tiers, SMS/notification charges, forced carrier-portal booking fees, idle/seasonal truck charges, custom report/export fees, data-retrieval charges upon cancellation, and annual contract renewal uplift percentages."
+    },
+    {
+      "q": "How long should buyers budget for implementation and parallel testing?",
+      "a": "As illustrative planning ranges only (not vendor SLAs): a 1–10 truck starter TMS typically takes 1–2 weeks; a single-site dock scheduler (5–25 doors) takes 2–4 weeks; a mid-market carrier or brokerage TMS with EDI/ERP sync takes 6–14 weeks; multi-site yard rollouts take 8–16 weeks; and enterprise multi-mode TMS or automated-gate YMS projects often span 16–36+ weeks. Always run a parallel load or appointment test before switching off legacy records."
+    },
+    {
+      "q": "Should a small carrier buy an all-in-one suite or combine TruckLogics with separate GPS tracking?",
+      "a": "Compare total annual cost and workflow fit side by side. On published verified rates alone, pairing TruckLogics starter ($35.96/mo) with 5 One Step GPS trackers ($13.95/vehicle/mo) totals $105.71/mo ($1,268.52/yr), while larger tier ($89.96/mo) plus 10 One Step GPS units totals $229.46/mo ($2,753.52/yr). Keep compliance devices separate unless a vendor confirms certified ELD status in writing, and avoid locking into an oversized enterprise TMS until load volume, EDI mandates, or brokerage seats clearly require it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "TruckLogics Official Pricing Page (Verified 2026-12-25)",
+      "url": "https://www.trucklogics.com/pricing/"
+    },
+    {
+      "label": "One Step GPS Pricing Page (Verified 2026-12-25)",
+      "url": "https://www.onestepgps.com/pricing"
+    },
+    {
+      "label": "Force Fleet Tracking Pricing Page (Verified 2026-12-25)",
+      "url": "https://www.forcefleettracking.com/pricing"
+    },
+    {
+      "label": "Momentum IoT Pricing Page (Verified 2026-12-25)",
+      "url": "https://momentumiot.com/pricing/"
+    },
+    {
+      "label": "Detrack Pricing Page (Verified 2026-12-25)",
+      "url": "https://www.detrack.com/pricing/"
+    },
+    {
+      "label": "Stream Logistics Pricing Page (Verified 2026-12-25)",
+      "url": "https://www.go2stream.com/pricing/"
+    },
+    {
+      "label": "EasyPost Pricing Page (Verified 2026-12-25)",
+      "url": "https://www.easypost.com/pricing"
+    },
+    {
+      "label": "Rose Rocket Pricing Page (Quote-Only)",
+      "url": "https://www.roserocket.com/pricing"
+    },
+    {
+      "label": "Tailwind TMS Pricing Page (Quote-Only)",
+      "url": "https://www.tailwindtransportationsoftware.com/pricing/"
+    },
+    {
+      "label": "Alvys Pricing Page (Quote-Only)",
+      "url": "https://alvys.com/pricing/"
+    },
+    {
+      "label": "Dr Dispatch Pricing Page (Quote-Only)",
+      "url": "https://www.drdispatch.com/pricing"
+    },
+    {
+      "label": "Opendock Pricing Page (Quote-Only)",
+      "url": "https://www.opendock.com/pricing/"
+    },
+    {
+      "label": "DataDocks Pricing Page (Quote-Only)",
+      "url": "https://datadocks.com/pricing"
+    },
+    {
+      "label": "GoRamp Pricing Page (Quote-Only)",
+      "url": "https://www.goramp.com/pricing"
+    },
+    {
+      "label": "YardView Pricing Page (Quote-Only)",
+      "url": "https://www.yardview.com/pricing"
+    },
+    {
+      "label": "CartonCloud Pricing Page (Quote-Only)",
+      "url": "https://www.cartoncloud.com/pricing/"
+    },
+    {
+      "label": "Extensiv Pricing Page (Quote-Only)",
+      "url": "https://www.extensiv.com/pricing"
+    },
+    {
+      "label": "Descartes YMS Solutions Page (Quote-Only)",
+      "url": "https://www.descartes.com/solutions/transportation-management"
+    },
+    {
+      "label": "Oracle OTM Solutions Page (Quote-Only)",
+      "url": "https://www.oracle.com/scm/logistics/transportation-management/"
+    },
+    {
+      "label": "Manhattan Associates Official Site (Quote-Only)",
+      "url": "https://www.manh.com/"
+    },
+    {
+      "label": "CargoWise Official Site (Quote-Only)",
+      "url": "https://www.cargowise.com/"
+    },
+    {
+      "label": "Truckstop TMS Product Page (Quote-Only)",
+      "url": "https://www.truckstop.com/product/tms/"
+    }
+  ]
+}

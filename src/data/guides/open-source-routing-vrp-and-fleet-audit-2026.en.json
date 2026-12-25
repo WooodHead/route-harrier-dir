@@ -1,0 +1,1035 @@
+{
+  "slug": "open-source-routing-vrp-and-fleet-audit-2026",
+  "title": "2026 Open-Source Routing, VRP & GPS Audit (18 Repos)",
+  "subtitle": "Verbatim snapshot of all 18 verified open-source logistics repositories (68,060 total GitHub stars), SPDX license obligation matrix, OpenStreetMap hosting trade-offs, commercial break-even math, and an 8-step migration checklist.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational comparison only. This guide is not FMCSA or ELD compliance certification, DOT hours-of-service legal counsel, hazmat routing approval, or IFTA fuel-tax filing advice. Open-source license notes are engineering orientation rather than formal legal advice—consult qualified intellectual-property counsel before commercial distribution or SaaS hosting. All self-hosted cloud and labor figures are illustrative planning estimates, not vendor quotes.",
+  "sections": [
+    {
+      "heading": "1. Executive Summary: 18 Verified Open-Source Repositories, 68,060 Total Stars",
+      "paragraphs": [
+        "Logistics software buyers evaluating self-hosted engines face a fragmented ecosystem. Out of 186 total products verified in RouteHarrier's catalog on 2026-12-25, exactly 18 listings (9.7%) are open-source repositories—accounting for 68,060 cumulative GitHub stars. Fourteen repositories sit in route-opt (42,014 stars), three sit in fleet-gps (20,860 stars), and one sits in last-mile (5,186 stars). Zero verified open-source repositories cover full Freight TMS brokerage/EDI suites or warehouse Yard/Dock scheduling.",
+        "License hygiene matters just as much as star counts. Fourteen of the 18 repositories (77.8% of repos, 48,165 stars or 70.8% of stars) use permissive SPDX licenses: Apache-2.0 (6 repos, 35,013 stars), BSD-2-Clause (5 repos, 10,962 stars), and MIT (3 repos, 2,190 stars). The remaining four repositories (22.2% of repos, 19,895 stars or 29.2% of stars) use copyleft SPDX licenses: AGPL-3.0 (2 repos, 16,422 stars), GPL-3.0 (1 repo, 2,020 stars), and GPL-2.0 (1 repo, 1,453 stars).",
+        "Maintenance freshness is strong across nearly the whole cohort: 17 of 18 repositories received commits in November or December 2026 (within roughly five weeks of the 2026-12-25 verification snapshot). One repository—VROOM-Project/vroom-express—was last pushed on 2025-10-17, roughly 14 months earlier. Teams selecting that Node-Express wrapper should audit dependency vulnerabilities and consider calling the actively maintained VROOM engine directly if needed."
+      ],
+      "bullets": [
+        "Exact audit coverage: 18 of 18 verified open-source repos, summing to 68,060 GitHub stars (verified 2026-12-25).",
+        "Category gap warning: Open-source options are strong in routing, VRP solving, and GPS tracking, yet nonexistent in RouteHarrier's Freight TMS and Yard/Dock categories.",
+        "Permissive vs copyleft split: 14 permissive repos (Apache-2.0, BSD-2-Clause, MIT) vs 4 copyleft repos (AGPL-3.0, GPL-3.0, GPL-2.0).",
+        "Freshness flag: 17 repos pushed Nov–Dec 2026; VROOM-Project/vroom-express last pushed 2025-10-17."
+      ],
+      "table": {
+        "headers": [
+          "Category",
+          "Repo Count",
+          "Share of Repos",
+          "Total Stars",
+          "Share of Stars",
+          "SPDX License Breakdown"
+        ],
+        "rows": [
+          [
+            "Route Optimization & Solvers",
+            "14",
+            "77.8%",
+            "42,014",
+            "61.7%",
+            "BSD-2-Clause (5), Apache-2.0 (4), MIT (3), GPL-3.0 (1), GPL-2.0 (1)"
+          ],
+          [
+            "Fleet GPS & Location",
+            "3",
+            "16.7%",
+            "20,860",
+            "30.6%",
+            "Apache-2.0 (2), AGPL-3.0 (1)"
+          ],
+          [
+            "Last-Mile Logistics OS",
+            "1",
+            "5.6%",
+            "5,186",
+            "7.6%",
+            "AGPL-3.0 (1)"
+          ],
+          [
+            "Freight TMS (Gap)",
+            "0",
+            "0.0%",
+            "0",
+            "0.0%",
+            "—"
+          ],
+          [
+            "Yard & Dock (Gap)",
+            "0",
+            "0.0%",
+            "0",
+            "0.0%",
+            "—"
+          ],
+          [
+            "Total Verified OSS",
+            "18",
+            "100.0%",
+            "68,060",
+            "100.0%",
+            "14 Permissive / 4 Copyleft"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Complete Verbatim Inventory: All 18 Verified Open-Source Repositories",
+      "paragraphs": [
+        "The table below lists all 18 verified open-source repositories verbatim with exact GitHub owner/repo identifiers, SPDX license tags, star counts, and last-push dates captured on 2026-12-25. Every number reconciles directly against RouteHarrier's catalog snapshot, summing to exactly 68,060 stars.",
+        "Functionally, these 18 repositories divide into four technical layers rather than one-for-one commercial substitutes. Routing and matrix engines (OSRM, GraphHopper, OpenRouteService, pgRouting, BRouter, RoutingKit, MOTIS, plus OSRM Text Instructions) calculate paths and travel-time matrices over road graphs. VRP and scheduling solvers (Google OR-Tools, Timefold Solver, jsprit, VROOM, VROOM Express, PyVRP) optimize multi-stop assignments under time-window and capacity rules. Fleetbase offers a modular last-mile logistics operating system. Finally, Traccar, Traccar Web, and Dawarich handle GPS ingestion, dashboards, or self-hosted location history.",
+        "Keep one crucial caveat in mind: star counts measure developer popularity, not commercial readiness or regulatory compliance. Dawarich holds 11,236 stars as a self-hosted Google Timeline alternative for personal location history, whereas Traccar (8,409 stars) explicitly targets fleet GPS tracking across 200+ device protocols. None of the 18 repositories replaces certified FMCSA ELD hardware or legal hazmat routing approvals."
+      ],
+      "table": {
+        "headers": [
+          "Name",
+          "GitHub Repo",
+          "Category",
+          "SPDX License",
+          "Stars",
+          "Last Push (pushedAt)",
+          "Primary Role"
+        ],
+        "rows": [
+          [
+            "OpenRouteService",
+            "GIScience/openrouteservice",
+            "route-opt",
+            "GPL-3.0",
+            "2,020",
+            "2026-12-25",
+            "Full route planner HTTP API with OSM profiles"
+          ],
+          [
+            "GraphHopper",
+            "graphhopper/graphhopper",
+            "route-opt",
+            "Apache-2.0",
+            "6,867",
+            "2026-12-22",
+            "Java routing engine & standalone web server for OSM"
+          ],
+          [
+            "OSRM",
+            "Project-OSRM/osrm-backend",
+            "route-opt",
+            "BSD-2-Clause",
+            "8,320",
+            "2026-12-24",
+            "High-speed C++ routing engine backend for OSM"
+          ],
+          [
+            "VROOM",
+            "VROOM-Project/vroom",
+            "route-opt",
+            "BSD-2-Clause",
+            "1,958",
+            "2026-12-23",
+            "Vehicle routing optimization solver engine (C++)"
+          ],
+          [
+            "Google OR-Tools",
+            "google/or-tools",
+            "route-opt",
+            "Apache-2.0",
+            "14,771",
+            "2026-12-24",
+            "Operations research & VRP constraint solver suite"
+          ],
+          [
+            "jsprit",
+            "graphhopper/jsprit",
+            "route-opt",
+            "Apache-2.0",
+            "1,843",
+            "2026-11-19",
+            "Java toolkit for rich vehicle routing problems"
+          ],
+          [
+            "PyVRP",
+            "PyVRP/PyVRP",
+            "route-opt",
+            "MIT",
+            "756",
+            "2026-12-24",
+            "Python package for vehicle routing optimization"
+          ],
+          [
+            "pgRouting",
+            "pgRouting/pgrouting",
+            "route-opt",
+            "GPL-2.0",
+            "1,453",
+            "2026-12-23",
+            "PostgreSQL/PostGIS spatial routing extension"
+          ],
+          [
+            "BRouter",
+            "abrensch/brouter",
+            "route-opt",
+            "MIT",
+            "771",
+            "2026-12-18",
+            "Configurable offline OSM router with elevation (Java/Android)"
+          ],
+          [
+            "RoutingKit",
+            "RoutingKit/RoutingKit",
+            "route-opt",
+            "BSD-2-Clause",
+            "491",
+            "2026-12-24",
+            "C++ library for advanced route planning"
+          ],
+          [
+            "MOTIS",
+            "motis-project/motis",
+            "route-opt",
+            "MIT",
+            "663",
+            "2026-12-24",
+            "Multimodal routing, geocoding, and map tiles"
+          ],
+          [
+            "Timefold Solver",
+            "TimefoldAI/timefold-solver",
+            "route-opt",
+            "Apache-2.0",
+            "1,908",
+            "2026-12-23",
+            "Java/Kotlin scheduling and VRP constraint solver"
+          ],
+          [
+            "OSRM Text Instructions",
+            "Project-OSRM/osrm-text-instructions",
+            "route-opt",
+            "BSD-2-Clause",
+            "107",
+            "2026-12-19",
+            "Turn-by-turn text instructions from OSRM responses"
+          ],
+          [
+            "VROOM Express",
+            "VROOM-Project/vroom-express",
+            "route-opt",
+            "BSD-2-Clause",
+            "86",
+            "2025-10-17",
+            "Node-Express HTTP wrapper for VROOM API"
+          ],
+          [
+            "Fleetbase",
+            "fleetbase/fleetbase",
+            "last-mile",
+            "AGPL-3.0",
+            "5,186",
+            "2026-12-24",
+            "Modular logistics and supply chain operating system"
+          ],
+          [
+            "Traccar",
+            "traccar/traccar",
+            "fleet-gps",
+            "Apache-2.0",
+            "8,409",
+            "2026-12-24",
+            "GPS tracking server supporting 200+ device protocols"
+          ],
+          [
+            "Traccar Web",
+            "traccar/traccar-web",
+            "fleet-gps",
+            "Apache-2.0",
+            "1,215",
+            "2026-12-24",
+            "Web dashboard frontend for Traccar GPS server"
+          ],
+          [
+            "Dawarich",
+            "Freika/dawarich",
+            "fleet-gps",
+            "AGPL-3.0",
+            "11,236",
+            "2026-12-25",
+            "Self-hosted location history alternative to Google Timeline"
+          ],
+          [
+            "Total (18/18 Repos)",
+            "—",
+            "—",
+            "6 SPDX Licenses",
+            "68,060",
+            "2026-12-25",
+            "RouteHarrier verified snapshot"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. SPDX License Obligation Matrix (Internal Use, SaaS & Commercial Redistribution)",
+      "paragraphs": [
+        "Choosing an open-source routing or GPS repository without reading its SPDX license can stall a fundraising diligence review, block enterprise customers, or force unexpected source-code disclosures. The matrix below summarizes practical engineering obligations across the six SPDX licenses appearing inside RouteHarrier's 18-repository audit. Always confirm specific release tags and third-party dependencies with intellectual-property counsel before launching a commercial product.",
+        "Permissive licenses (MIT, BSD-2-Clause, and Apache-2.0) cover 14 of the 18 audited repositories. They generally allow proprietary internal use, commercial SaaS hosting, and closed-source redistribution provided copyright notices and disclaimers remain intact. Apache-2.0 adds explicit patent-grant language plus a requirement to preserve NOTICE files and document material changes to modified files.",
+        "Copyleft licenses require much closer review. GPL-2.0 (pgRouting/pgrouting) and GPL-3.0 (GIScience/openrouteservice) protect downstream users when modified software is distributed; how they interact with unmodified hosted HTTP APIs versus linked extensions should be validated legally. AGPL-3.0 (fleetbase/fleetbase and Freika/dawarich) goes further by explicitly triggering source-disclosure obligations when users interact with a modified version over a network—making it essential to review whether you plan to alter source code inside a multi-tenant commercial SaaS."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Audited Repos (Count & Names)",
+          "Internal Company Use",
+          "Modified Hosted SaaS",
+          "Closed-Source Distribution",
+          "Patent Clause",
+          "Key Notice / Source Obligation"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "3 — PyVRP/PyVRP, abrensch/brouter, motis-project/motis",
+            "Allowed",
+            "Allowed (no source trigger)",
+            "Allowed",
+            "None explicit",
+            "Retain copyright notice and permission text"
+          ],
+          [
+            "BSD-2-Clause",
+            "5 — Project-OSRM/osrm-backend, VROOM-Project/vroom, RoutingKit/RoutingKit, Project-OSRM/osrm-text-instructions, VROOM-Project/vroom-express",
+            "Allowed",
+            "Allowed (no source trigger)",
+            "Allowed",
+            "None explicit",
+            "Retain copyright notice and disclaimer in source/binary"
+          ],
+          [
+            "Apache-2.0",
+            "6 — graphhopper/graphhopper, google/or-tools, graphhopper/jsprit, TimefoldAI/timefold-solver, traccar/traccar, traccar/traccar-web",
+            "Allowed",
+            "Allowed (no source trigger)",
+            "Allowed",
+            "Yes (explicit grant + retaliation)",
+            "Retain LICENSE, NOTICE files, and state changes made"
+          ],
+          [
+            "GPL-2.0",
+            "1 — pgRouting/pgrouting",
+            "Generally allowed internally",
+            "Review coupling & distribution with counsel",
+            "Requires GPL-2.0 source release",
+            "None explicit",
+            "Copyleft applies to distributed derivative works"
+          ],
+          [
+            "GPL-3.0",
+            "1 — GIScience/openrouteservice",
+            "Generally allowed internally",
+            "Review standalone API vs linking with counsel",
+            "Requires GPL-3.0 source release",
+            "Yes (express patent grant)",
+            "Copyleft + installation info if distributed"
+          ],
+          [
+            "AGPL-3.0",
+            "2 — fleetbase/fleetbase, Freika/dawarich",
+            "Internal-only unmodified review advised",
+            "Network use triggers source disclosure if modified",
+            "Requires AGPL-3.0 source release",
+            "Yes (express patent grant)",
+            "Must offer corresponding source to remote network users"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. OpenStreetMap Data, Tiles, Geocoding & Memory Planning",
+      "paragraphs": [
+        "Teams often download a routing solver expecting a zero-dollar replacement for Google Maps or OptimoRoute, only to discover that open-source code ships without live map tiles, traffic feeds, or geocoding endpoints. Pure VRP solvers such as Google OR-Tools, PyVRP, Timefold Solver, jsprit, and VROOM need a separate travel-time matrix before they can sequence a single stop.",
+        "Self-hosting OpenStreetMap (OSM) road graphs brings three recurring resource demands: (1) disk space and download bandwidth for regional or planet .osm.pbf extracts; (2) preprocessing RAM spikes when engines build Contraction Hierarchies (CH) or Multi-Level Dijkstra (MLD) routing graphs—build memory is frequently higher than steady-state serving memory, encouraging a separate build server or scheduled cloud job; and (3) ongoing refresh pipelines so new subdivisions, turn bans, and speed corrections actually reach drivers.",
+        "Commercial trucking introduces a safety-critical limitation: community-maintained OSM tags for bridge heights, axle weights, seasonal road bans, and hazmat corridors are incomplete in many regions. Never treat default OSM truck profiles as official hazmat routing approval or legal clearance verification.",
+        "Many engineering teams take a pragmatic hybrid path: self-host a permissive VRP solver (such as OR-Tools, PyVRP, or VROOM) while buying hosted map tiles, geocoding, or matrix credits from a published-price API vendor. Two verified RouteHarrier benchmarks fit that hybrid pattern: Stadia Maps ($0/mo for 200k credits, $20/mo for 1M, $80/mo for 7.5M, $250/mo for 25M) and Geoapify ($59 / $109 / $179 / $299 per month billed monthly by request rate cap). Remember to comply with OSM ODbL attribution requirements regardless of hosting model. Asterisks (*) in the table below mark illustrative planning estimates, not vendor benchmarks or quotes."
+      ],
+      "bullets": [
+        "Separate graph-build RAM spikes from runtime serving RAM; never resize production down to build specs or pay peak RAM 24/7 unnecessarily.",
+        "Confirm who maintains geocoding (address-to-coordinate typos) and vector/raster map tiles—solvers alone do not render UI maps.",
+        "Audit OSM commercial truck tags locally before dispatching heavy vehicles; default OSM speeds reflect free-flow assumptions, not live traffic.",
+        "Hybrid shortcut: pair self-hosted OR-Tools/PyVRP/VROOM with verified Stadia Maps ($0–$250/mo tiers) or Geoapify ($59–$299/mo tiers) to cut DevOps load."
+      ],
+      "table": {
+        "headers": [
+          "OSM Scope Tier (Illustrative Only*)",
+          "Typical Extract Scope",
+          "Graph Preprocessing RAM Need*",
+          "Steady-State Runtime Class*",
+          "Suggested Refresh Cadence*",
+          "Main Operational Trade-Off"
+        ],
+        "rows": [
+          [
+            "Metro / Single-State",
+            "Regional extract (~0.2–1.5 GB PBF)",
+            "Low–Moderate (4–8 GB burst)",
+            "2 vCPU / 4–8 GB RAM",
+            "Weekly or monthly",
+            "Fast rebuilds; cannot route cross-country loads"
+          ],
+          [
+            "Single Country (Medium)",
+            "Country extract (~1.5–6 GB PBF)",
+            "Moderate (8–24 GB burst)",
+            "4 vCPU / 8–16 GB RAM",
+            "Weekly or biweekly",
+            "Balanced cost for single-market delivery fleets"
+          ],
+          [
+            "Continental (NA / Europe)",
+            "Multi-country extract (~10–35 GB PBF)",
+            "High (32–96+ GB burst)",
+            "4–8 vCPU / 32–64 GB RAM",
+            "Monthly (scheduled build VM)",
+            "Needs dedicated preprocessing VM + SSD throughput"
+          ],
+          [
+            "Global Planet",
+            "Full planet extract (~70–85+ GB PBF)",
+            "Very High (128–256+ GB burst)",
+            "8–16 vCPU / 96–192 GB RAM",
+            "Monthly or staged regions",
+            "Heavy storage, RAM, backup, and QA burden"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Illustrative Self-Hosted Cost Scenarios (Planning Assumptions, NOT Vendor Quotes)",
+      "paragraphs": [
+        "Software downloads from GitHub carry a $0 license fee, yet reliable production operations carry real cloud, database, monitoring, map-API, and engineering costs. Every dollar figure in the table below is an ILLUSTRATIVE PLANNING ASSUMPTION built to help buyers avoid unrealistic $0 budgets—none of these numbers are cloud vendor quotes or guaranteed SLAs.",
+        "For clarity, each scenario splits Cash Infrastructure (compute, build jobs, backups, monitoring, and optional verified Stadia Maps / Geoapify API tiers) from Assigned Maintenance Labor (modeled at an illustrative $75/hr blended engineer rate). Small technical teams with spare internal developer capacity sometimes look only at cash cloud bills; finance leaders and owner-operators without spare engineers must count opportunity cost and on-call risk.",
+        "Notice also what these scenarios exclude: mobile driver apps (camera proof-of-delivery, offline barcode scanning, customer SMS links), GPS hardware trackers and cellular SIM plans, installation labor, certified ELD hardware, and formal IP legal review. Adding any of those pushes year-one cost meaningfully higher. Asterisks (*) denote illustrative planning assumptions."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative Scenario*",
+          "Example OSS Stack",
+          "Cloud Infra & Backups*",
+          "Map / Tile API (Verified Tiers)",
+          "Cash-Only Subtotal*",
+          "Illustrative Maint. Labor (@$75/hr)*",
+          "Fully Loaded Monthly Estimate*"
+        ],
+        "rows": [
+          [
+            "A. Lean Routing + VRP API (Regional)",
+            "OSRM + VROOM (or PyVRP)",
+            "$75–$150/mo",
+            "$0–$20/mo (Stadia Maps)",
+            "$75–$170/mo",
+            "4 hrs = $300/mo",
+            "$375–$470/mo (mid ~$450)"
+          ],
+          [
+            "B. Multi-Engine Routing + GPS (Country)",
+            "GraphHopper/OR-Tools + Traccar & Traccar Web",
+            "$220–$420/mo",
+            "$59–$109/mo (Geoapify)",
+            "$279–$529/mo",
+            "10–12 hrs = $750–$900/mo",
+            "$1,029–$1,429/mo (mid ~$1,300)"
+          ],
+          [
+            "C. Full Last-Mile OS + GPS (Multi-Region)",
+            "Fleetbase + OSRM/VROOM + Traccar",
+            "$450–$900/mo",
+            "$80–$250/mo (Stadia Maps)",
+            "$530–$1,150/mo",
+            "20–28 hrs = $1,500–$2,100/mo",
+            "$2,030–$3,250/mo (mid ~$2,640)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Commercial vs Open-Source Break-Even Analysis (Per-Driver & Per-Vehicle)",
+      "paragraphs": [
+        "To quantify when self-hosting actually saves money, the table below scales verified 2026 commercial per-driver and per-vehicle rate cards from RouteHarrier's dataset across 5, 10, 25, and 50 units, then shows the exact unit count where monthly SaaS bills exceed two illustrative self-hosted planning midpoints: $450/mo (Scenario A: lean routing + VRP) and $1,300/mo (Scenario B: country routing + Traccar GPS with assigned maintenance labor).",
+        "A clear pattern emerges immediately. Commercial route-optimization tools priced around $32–$50 per driver/month cross the $450/mo lean benchmark at roughly 10 to 15 drivers, and cross the $1,300/mo fully loaded benchmark around 27 to 41 drivers (19 drivers on Upper Optimize at $71/driver/mo). Remember that commercial SaaS includes driver mobile apps, UI support, and hosting—capabilities that require extra build time on OSS.",
+        "By contrast, low-cost GPS tracking SaaS takes far more vehicles to justify self-hosting Traccar with paid engineer labor: Force Fleet Tracking Starter ($10/device/mo, plus $59 or $149 hardware) hits $450/mo at 45 devices and $1,300/mo at 130 devices; One Step GPS ($13.95/vehicle/mo with free device) hits $450/mo at 33 vehicles and $1,300/mo at 94 vehicles; Momentum IoT ($16/asset/mo annual) hits $450/mo at 29 assets and $1,300/mo at 82 assets. Also note Straightaway ($7.99/mo flat up to 250 stops/route) and RouteSavvy ($30/mo + $99 one-time setup) are omitted from linear per-driver rows because their pricing is flat-tier rather than linear per driver."
+      ],
+      "table": {
+        "headers": [
+          "Commercial Platform (Verified 2026)",
+          "Cat.",
+          "Unit Rate",
+          "5 Units",
+          "10 Units",
+          "25 Units",
+          "50 Units",
+          "Break-Even Units ($450 / $1,300)*"
+        ],
+        "rows": [
+          [
+            "Force Fleet Tracking (Starter) (+$59/$149 hw)",
+            "fleet-gps",
+            "$10.00",
+            "$50.00",
+            "$100.00",
+            "$250.00",
+            "$500.00",
+            "45 / 130"
+          ],
+          [
+            "One Step GPS (Free device)",
+            "fleet-gps",
+            "$13.95",
+            "$69.75",
+            "$139.50",
+            "$348.75",
+            "$697.50",
+            "33 / 94"
+          ],
+          [
+            "Momentum IoT (Annual) (Annual billing)",
+            "fleet-gps",
+            "$16.00",
+            "$80.00",
+            "$160.00",
+            "$400.00",
+            "$800.00",
+            "29 / 82"
+          ],
+          [
+            "Momentum IoT (Monthly) (Month-to-month)",
+            "fleet-gps",
+            "$20.00",
+            "$100.00",
+            "$200.00",
+            "$500.00",
+            "$1,000.00",
+            "23 / 65"
+          ],
+          [
+            "Force Fleet Tracking (Pro) (+$59/$149 hw)",
+            "fleet-gps",
+            "$20.00",
+            "$100.00",
+            "$200.00",
+            "$500.00",
+            "$1,000.00",
+            "23 / 65"
+          ],
+          [
+            "Detrack (Standard) (5 office free)",
+            "last-mile",
+            "$29.00",
+            "$145.00",
+            "$290.00",
+            "$725.00",
+            "$1,450.00",
+            "16 / 45"
+          ],
+          [
+            "SmartRoutes (Entry) ($32/$54/$65 tiers)",
+            "route-opt",
+            "$32.00",
+            "$160.00",
+            "$320.00",
+            "$800.00",
+            "$1,600.00",
+            "15 / 41"
+          ],
+          [
+            "OptimoRoute Lite (Annual) (10% annual savings)",
+            "route-opt",
+            "$35.10",
+            "$175.50",
+            "$351.00",
+            "$877.50",
+            "$1,755.00",
+            "13 / 38"
+          ],
+          [
+            "OptimoRoute Lite (Monthly) (Monthly list est.)",
+            "route-opt",
+            "$39.00",
+            "$195.00",
+            "$390.00",
+            "$975.00",
+            "$1,950.00",
+            "12 / 34"
+          ],
+          [
+            "EasyRoutes (Standard) (Premium $59)",
+            "route-opt",
+            "$39.00",
+            "$195.00",
+            "$390.00",
+            "$975.00",
+            "$1,950.00",
+            "12 / 34"
+          ],
+          [
+            "Detrack (Advanced) (Per driver)",
+            "last-mile",
+            "$39.00",
+            "$195.00",
+            "$390.00",
+            "$975.00",
+            "$1,950.00",
+            "12 / 34"
+          ],
+          [
+            "Upper (Starter) (250 stops/route)",
+            "route-opt",
+            "$40.00",
+            "$200.00",
+            "$400.00",
+            "$1,000.00",
+            "$2,000.00",
+            "12 / 33"
+          ],
+          [
+            "OptimoRoute Pro (Annual) (Annual billing)",
+            "route-opt",
+            "$44.10",
+            "$220.50",
+            "$441.00",
+            "$1,102.50",
+            "$2,205.00",
+            "11 / 30"
+          ],
+          [
+            "Upper (Professional) (500 stops/route)",
+            "route-opt",
+            "$48.00",
+            "$240.00",
+            "$480.00",
+            "$1,200.00",
+            "$2,400.00",
+            "10 / 28"
+          ],
+          [
+            "Zeo Route Planner ($599/yr incl. API)",
+            "route-opt",
+            "$49.92",
+            "$249.60",
+            "$499.20",
+            "$1,248.00",
+            "$2,496.00",
+            "10 / 27"
+          ],
+          [
+            "Upper (Optimize) (1,500 stops/route)",
+            "route-opt",
+            "$71.00",
+            "$355.00",
+            "$710.00",
+            "$1,775.00",
+            "$3,550.00",
+            "7 / 19"
+          ],
+          [
+            "RoadWarrior Teams ($49 base incl. 1 + $20/extra)",
+            "route-opt",
+            "$49+$20",
+            "$129.00",
+            "$229.00",
+            "$529.00",
+            "$1,029.00",
+            "22 / 64"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Order-Band & Flat-Tier Commercial Dispatch Break-Even Reference",
+      "paragraphs": [
+        "Not every commercial competitor bills per driver. Several RouteHarrier-verified dispatch platforms charge flat monthly tiers or per-order allowances plus explicit overage fees. The table below models exact verified math strictly where per-order overage rates are publicly stated—avoiding unsupported extrapolation where higher-tier pricing is not published.",
+        "Two verified findings stand out for growing fleets. On Spoke (Circuit), $125/mo covers 1,000 stops with $0.04 per extra stop—reaching $285/mo at 5,000 stops and $485/mo at 10,000 stops (crossing the $450/mo illustrative lean self-hosted midpoint just above 9,125 stops!). On Shipday, the $99/mo plan (300 orders + $0.20/extra) crosses the $399/mo unlimited-per-location plan at exactly 1,800 orders per location; buyers should check which workflow extras separate the $199/mo tier (750 included orders) from the $99/mo base plan. On Tookan, $0/mo covers 100 tasks and 2 agents plus $0.10/extra task, meaning 5,000 tasks reaches $490/mo ($5,880/yr)—right inside Tookan's published $4,999–$6,999 annual enterprise license band."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Verified 2026)",
+          "Published Rule",
+          "1,000 Orders/Mo",
+          "2,000 Orders/Mo",
+          "5,000 Orders/Mo",
+          "10,000 Orders/Mo",
+          "Comparison Note vs OSS"
+        ],
+        "rows": [
+          [
+            "Routific",
+            "$150/mo up to 1,000 orders (free <=100); unlimited drivers",
+            "$150.00",
+            "Higher band*",
+            "Higher band*",
+            "Higher band*",
+            "Unpublished above 1,000; do not extrapolate"
+          ],
+          [
+            "Spoke (Circuit)",
+            "$125/mo base incl. 1,000 stops + $0.04/extra stop",
+            "$125.00",
+            "$165.00",
+            "$285.00",
+            "$485.00",
+            "Exceeds $450/mo lean OSS est. past 9,125 stops"
+          ],
+          [
+            "Shipday ($99 tier math)",
+            "$99/mo incl. 300 orders + $0.20/extra",
+            "$239.00",
+            "$439.00",
+            "$1,039.00",
+            "$2,039.00",
+            "Beats $399 unlimited/loc only below 1,800 orders"
+          ],
+          [
+            "Shipday ($199 tier math)",
+            "$199/mo incl. 750 orders + $0.20/extra",
+            "$249.00",
+            "$449.00",
+            "$1,049.00",
+            "$2,049.00",
+            "Confirm extra features vs $99 tier before picking"
+          ],
+          [
+            "Shipday ($399 unlimited)",
+            "$399/mo unlimited orders per location",
+            "$399.00",
+            "$399.00",
+            "$399.00",
+            "$399.00",
+            "Flat cap per depot stays below $450 lean OSS est."
+          ],
+          [
+            "Tookan (pay-per-task)",
+            "$0/mo incl. 100 tasks & 2 agents + $0.10/extra",
+            "$90.00",
+            "$190.00",
+            "$490.00",
+            "$990.00",
+            "Annual enterprise licenses listed $4,999–$6,999"
+          ],
+          [
+            "Stream Logistics (flat)",
+            "£50 (~$65) <=10 veh; £200 (~$259); £350 (~$452)",
+            "~$65–$452",
+            "Tiered by veh",
+            "Tiered by veh",
+            "Tiered by veh",
+            "Vehicle-capped flat pricing, not per-order"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Architecture Choices & Common Engineering Pitfalls",
+      "paragraphs": [
+        "Teams that succeed with open-source routing and GPS tools pick minimal, cohesive stacks aligned to their programming language rather than assembling five overlapping repositories at once:",
+        "First, C++ high-throughput dispatch teams frequently pair OSRM (BSD-2-Clause, 8,320 stars) with VROOM (BSD-2-Clause, 1,958 stars) to compute matrices and VRP routes rapidly without copyleft triggers—optionally adding OSRM Text Instructions (BSD-2-Clause) if custom turn prompts are needed, while auditing VROOM Express maintenance dates (last pushed 2025-10-17) before exposing it directly to the public internet. Second, Java/Kotlin enterprises often choose GraphHopper (Apache-2.0, 6,867 stars) alongside jsprit (Apache-2.0, 1,843 stars) or Timefold Solver (Apache-2.0, 1,908 stars) for custom vehicle profiles and complex business constraints. Third, Python operations-research teams pair PyVRP (MIT, 756 stars) or Google OR-Tools (Apache-2.0, 14,771 stars) with hosted matrix/tile APIs such as Geoapify or Stadia Maps. Fourth, fleet-tracking builders choose Traccar + Traccar Web (both Apache-2.0) for 200+ GPS device protocols, while keeping Dawarich (AGPL-3.0) focused on location-history timelines and evaluating Fleetbase (AGPL-3.0) carefully for network-disclosure triggers.",
+        "Five recurring pitfalls derail self-hosted projects: underestimating free-flow OSM vs rush-hour traffic errors; under-budgeting driver mobile apps and offline POD capture; forgetting GPS tracker hardware, cellular SIMs, and installation labor; ignoring regulatory boundaries (FMCSA/ELD, DOT HOS, hazmat, IFTA); and mixing GPL/AGPL code into proprietary SaaS products without legal review."
+      ],
+      "bullets": [
+        "Free-flow travel-time trap: Static OSM speeds miss rush-hour congestion unless calibrated with historical GPS speed profiles or live traffic APIs.",
+        "Missing mobile POD layer: Routing engines output JSON coordinates, not photo capture, signatures, customer ETA links, or barcode scanning.",
+        "Hardware & SIM reality: Traccar eliminates per-seat tracking software fees, not tracker purchases, SIM plans, waterproof mounts, or vehicle wiring.",
+        "Database spatial lock-in: pgRouting (GPL-2.0) shines inside existing PostgreSQL/PostGIS teams, yet review distribution obligations before shipping closed appliances.",
+        "Maintenance flag: Because VROOM-Project/vroom-express last pushed 2025-10-17, pin dependencies and evaluate invoking the VROOM binary directly."
+      ]
+    },
+    {
+      "heading": "9. 8-Step Open-Source Migration & Evaluation Checklist",
+      "paragraphs": [
+        "Never migrate live fleet dispatch or customer delivery promises onto a newly cloned GitHub repo overnight. Use the structured 8-step gate checklist below to test technical accuracy, legal safety, total cost, and rollback readiness before retiring any commercial subscription.",
+        "Give Step 5 (shadow-mode replay against 30 days of historical orders) real weight: comparing actual odometer miles, late arrivals, solve latency, and peak RAM on your real addresses exposes geocoding misses and OSM turn-restriction errors far more reliably than synthetic demos."
+      ],
+      "table": {
+        "headers": [
+          "Step",
+          "Evaluation Activity",
+          "Deliverable Artifact",
+          "Primary Owner",
+          "Pass Criteria",
+          "Stop / Rollback Trigger"
+        ],
+        "rows": [
+          [
+            "1",
+            "Separate Core vs Add-Ons",
+            "Scope boundary sheet (matrix, VRP, app, GPS, TMS)",
+            "Ops + Eng Lead",
+            "Clear list of OSS modules vs commercial tools kept",
+            "Expecting OSS routing to act as certified ELD or TMS"
+          ],
+          [
+            "2",
+            "SPDX License & Legal Review",
+            "Signed license matrix incl. NOTICE & AGPL check",
+            "Legal / IP Counsel",
+            "No unapproved GPL/AGPL exposure in SaaS/distribution",
+            "Unresolved AGPL-3.0 modification obligation"
+          ],
+          [
+            "3",
+            "Freshness & Bus-Factor Audit",
+            "Maintainer snapshot (pushedAt, CVEs, wrapper status)",
+            "Tech Lead",
+            "Active releases, patched deps, clear upgrade path",
+            "Stale wrapper (e.g., review vroom-express) with open CVEs"
+          ],
+          [
+            "4",
+            "OSM Corridor Coverage Audit",
+            "Sample 100 real depots, alleys, bridges & turns",
+            "Ops + GIS Eng",
+            "Geocoding match >=98%; no illegal truck-route errors",
+            "Missing clearances or blocked turn bans on core lanes"
+          ],
+          [
+            "5",
+            "30-Day Shadow-Mode Benchmark",
+            "Historical order comparison (miles, ETAs, RAM, latency)",
+            "Eng + Dispatch",
+            "Route quality meets/beats baseline; RAM within budget",
+            "ETA misses spike or solver timeouts under peak batch"
+          ],
+          [
+            "6",
+            "Full TCO & Hybrid API Pricing",
+            "36-mo budget: infra + build VM + tiles + labor hrs",
+            "Finance + Eng",
+            "Verified net savings vs commercial SaaS break-even",
+            "Fully loaded OSS exceeds SaaS without custom need"
+          ],
+          [
+            "7",
+            "Security, Privacy & Fallback Test",
+            "TLS, RBAC, PII retention plan, API failover runbook",
+            "Security / DevOps",
+            "Clean backups, tested restore, commercial fallback ready",
+            "Unencrypted GPS telemetry or no tested backup restore"
+          ],
+          [
+            "8",
+            "Phased Pilot & Cutover Gates",
+            "1-depot / 10%-route pilot KPIs & rollback playbook",
+            "Ops + Eng Lead",
+            "2–4 weeks stable KPIs before retiring commercial plan",
+            "Dispatch reverts >2×/week or missed SLA threshold hit"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "10. Practical Decision Rules: When to Self-Host vs Buy Commercial SaaS",
+      "paragraphs": [
+        "Open-source routing, VRP, and fleet-tracking repositories are powerful tools when matched to the right team, scale, and problem. Treat the rules below as practical buying rules rather than ideology:"
+      ],
+      "bullets": [
+        "Buy commercial SaaS when you have fewer than 10–15 drivers (for routing) or fewer than 30–80 vehicles (for GPS), lack a dedicated engineer, or need mobile POD apps and customer SMS tracking immediately.",
+        "Adopt a hybrid stack when you have custom routing rules or API optimization needs plus lean ops staff: pair MIT/Apache-2.0/BSD-2-Clause solvers (OR-Tools, PyVRP, VROOM) with verified tile/matrix APIs (Stadia Maps $0–$250/mo or Geoapify $59–$299/mo).",
+        "Self-host full stacks when you run 25–100+ vehicles, embed optimization inside your own commercial product (using permissive licenses), require strict on-premise data residency, or already maintain PostgreSQL/PostGIS and DevOps pipelines.",
+        "Never substitute open-source software for certified regulatory products: FMCSA/ELD compliance, DOT hours-of-service logging, hazmat route authorization, and formal IFTA tax filing require separate verified tools and professional guidance.",
+        "For full Freight TMS brokerage, EDI 204/214/210 billing, or Yard & Dock scheduling—where RouteHarrier records 0 verified open-source repositories—read our companion guide on 2026 Freight TMS & Yard Dock Scheduling Software Costs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many open-source repositories are in RouteHarrier's 2026 audit, and what is the exact star total?",
+      "a": "RouteHarrier verified 18 open-source repositories as of 2026-12-25, totaling exactly 68,060 GitHub stars: 14 in route-opt (42,014 stars), 3 in fleet-gps (20,860 stars), and 1 in last-mile (5,186 stars). Zero verified open-source repos sit in freight-tms or yard-dock."
+    },
+    {
+      "q": "Which SPDX licenses are generally simplest for proprietary commercial logistics software?",
+      "a": "The 14 permissive repositories use MIT (3), BSD-2-Clause (5), or Apache-2.0 (6). These generally permit commercial SaaS hosting and closed-source redistribution when copyright notices (and Apache-2.0 NOTICE files/change statements) are preserved. Confirm exact terms and dependencies with IP counsel."
+    },
+    {
+      "q": "How do GPL-2.0, GPL-3.0, and AGPL-3.0 differ for hosted fleet platforms?",
+      "a": "GPL-2.0 (pgRouting/pgrouting) and GPL-3.0 (GIScience/openrouteservice) focus primarily on distributing modified derivative works. AGPL-3.0 (fleetbase/fleetbase and Freika/dawarich) extends copyleft obligations to network interaction—if you modify the code and offer it as a hosted service, you generally must make the corresponding source available to users. Review specific deployments with legal counsel."
+    },
+    {
+      "q": "Why is VROOM-Project/vroom-express highlighted separately in this audit?",
+      "a": "Seventeen of the 18 audited repositories received pushes in November or December 2026. VROOM-Project/vroom-express was last pushed on 2025-10-17—roughly 14 months before our verification date. Before exposing that Node-Express wrapper in production, audit its dependency tree or call the actively updated VROOM-Project/vroom binary directly."
+    },
+    {
+      "q": "Can Traccar, Dawarich, or Fleetbase replace a certified FMCSA ELD?",
+      "a": "No. None of the 18 verified open-source repositories is an FMCSA-registered Electronic Logging Device (ELD), DOT hours-of-service legal compliance engine, or IFTA tax-filing certifier. Traccar tracks GPS telemetry across 200+ device protocols, Dawarich tracks self-hosted location history, and Fleetbase provides modular logistics ops—verify statutory ELD registration separately."
+    },
+    {
+      "q": "Can I trust raw OpenStreetMap routing for commercial semi-trucks or hazmat loads?",
+      "a": "Do not rely on default OpenStreetMap graphs alone for legal truck or hazmat routing. Bridge clearances, axle-weight limits, seasonal bans, and hazmat corridors are community-maintained and often incomplete. Validate routes locally and obtain authorized hazmat routing approvals through qualified safety and commercial channels."
+    },
+    {
+      "q": "At what fleet size does self-hosted route optimization typically break even?",
+      "a": "Using RouteHarrier's verified commercial per-driver rates ($32–$50/driver/mo for most standard tiers) against illustrative fully loaded self-hosted estimates, a lean regional API (~$450/mo mid-point) matches SaaS around 10–15 drivers, while a country-scale HA routing+GPS deployment (~$1,300/mo mid-point) matches around 27–41 drivers. Cash-only hosting without assigned engineering labor shifts break-even lower, though it hides staff opportunity cost."
+    },
+    {
+      "q": "Should a small fleet self-host Traccar to avoid paying $10–$16/vehicle/mo?",
+      "a": "Usually not solely to save subscription dollars if you must pay for engineering time. Force Fleet Tracking Starter ($10/device/mo), One Step GPS ($13.95/vehicle/mo), and Momentum IoT ($16/asset/mo annual) require 29–45 vehicles to match an illustrative $450/mo budget and 82–130 vehicles to match $1,300/mo. Self-hosting Traccar makes stronger sense when you already run DevOps, need 200+ protocol flexibility, or require strict data ownership."
+    },
+    {
+      "q": "What hidden costs surprise teams moving from commercial SaaS to open-source logistics software?",
+      "a": "The biggest unbudgeted items are OSM graph preprocessing RAM servers, geocoding and map tile API fees, driver mobile app UX (photos, signatures, offline sync), GPS tracker hardware plus cellular SIM plans, security/CVE patching labor, on-call incident handling, and legal counsel reviewing GPL/AGPL exposure."
+    },
+    {
+      "q": "Can I combine an open-source VRP solver with commercial map tiles or routing APIs?",
+      "a": "Yes—this hybrid approach is common and reduces infrastructure burden. Teams run MIT or Apache-2.0 solvers like PyVRP, Google OR-Tools, or VROOM internally while purchasing hosted map tiles, geocoding, or matrix credits from published-rate providers such as Stadia Maps ($0/$20/$80/$250 monthly tiers) or Geoapify ($59/$109/$179/$299 monthly tiers)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenRouteService (GIScience/openrouteservice)",
+      "url": "https://github.com/GIScience/openrouteservice"
+    },
+    {
+      "label": "GraphHopper (graphhopper/graphhopper)",
+      "url": "https://github.com/graphhopper/graphhopper"
+    },
+    {
+      "label": "OSRM (Project-OSRM/osrm-backend)",
+      "url": "https://github.com/Project-OSRM/osrm-backend"
+    },
+    {
+      "label": "VROOM (VROOM-Project/vroom)",
+      "url": "https://github.com/VROOM-Project/vroom"
+    },
+    {
+      "label": "Google OR-Tools (google/or-tools)",
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "label": "jsprit (graphhopper/jsprit)",
+      "url": "https://github.com/graphhopper/jsprit"
+    },
+    {
+      "label": "PyVRP (PyVRP/PyVRP)",
+      "url": "https://github.com/PyVRP/PyVRP"
+    },
+    {
+      "label": "pgRouting (pgRouting/pgrouting)",
+      "url": "https://github.com/pgRouting/pgrouting"
+    },
+    {
+      "label": "BRouter (abrensch/brouter)",
+      "url": "https://github.com/abrensch/brouter"
+    },
+    {
+      "label": "RoutingKit (RoutingKit/RoutingKit)",
+      "url": "https://github.com/RoutingKit/RoutingKit"
+    },
+    {
+      "label": "MOTIS (motis-project/motis)",
+      "url": "https://github.com/motis-project/motis"
+    },
+    {
+      "label": "Timefold Solver (TimefoldAI/timefold-solver)",
+      "url": "https://github.com/TimefoldAI/timefold-solver"
+    },
+    {
+      "label": "OSRM Text Instructions (Project-OSRM/osrm-text-instructions)",
+      "url": "https://github.com/Project-OSRM/osrm-text-instructions"
+    },
+    {
+      "label": "VROOM Express (VROOM-Project/vroom-express)",
+      "url": "https://github.com/VROOM-Project/vroom-express"
+    },
+    {
+      "label": "Fleetbase (fleetbase/fleetbase)",
+      "url": "https://github.com/fleetbase/fleetbase"
+    },
+    {
+      "label": "Traccar (traccar/traccar)",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "label": "Traccar Web (traccar/traccar-web)",
+      "url": "https://github.com/traccar/traccar-web"
+    },
+    {
+      "label": "Dawarich (Freika/dawarich)",
+      "url": "https://github.com/Freika/dawarich"
+    },
+    {
+      "label": "OptimoRoute Pricing (Verified 2026-12-25)",
+      "url": "https://optimoroute.com/pricing/"
+    },
+    {
+      "label": "Upper Pricing (Verified 2026-12-25)",
+      "url": "https://www.upperinc.com/pricing/"
+    },
+    {
+      "label": "Routific Pricing (Verified 2026-12-25)",
+      "url": "https://www.routific.com/pricing"
+    },
+    {
+      "label": "Spoke / Circuit Pricing (Verified 2026-12-25)",
+      "url": "https://www.spoke.com/dispatch/pricing"
+    },
+    {
+      "label": "Zeo Route Planner Pricing (Verified 2026-12-25)",
+      "url": "https://zeorouteplanner.com/pricing/"
+    },
+    {
+      "label": "Straightaway Pricing (Verified 2026-12-25)",
+      "url": "https://www.getstraightaway.com/pricing"
+    },
+    {
+      "label": "SmartRoutes Pricing (Verified 2026-12-25)",
+      "url": "https://smartroutes.io/pricing/"
+    },
+    {
+      "label": "RouteSavvy Pricing (Verified 2026-12-25)",
+      "url": "https://www.routesavvy.com/pricing/"
+    },
+    {
+      "label": "RoadWarrior Pricing (Verified 2026-12-25)",
+      "url": "https://roadwarrior.app/pricing/"
+    },
+    {
+      "label": "EasyRoutes Pricing (Verified 2026-12-25)",
+      "url": "https://www.easyroutes.app/pricing"
+    },
+    {
+      "label": "Detrack Pricing (Verified 2026-12-25)",
+      "url": "https://www.detrack.com/pricing/"
+    },
+    {
+      "label": "Shipday Pricing (Verified 2026-12-25)",
+      "url": "https://www.shipday.com/pricing"
+    },
+    {
+      "label": "Tookan Pricing (Verified 2026-12-25)",
+      "url": "https://jungleworks.com/tookan/pricing/"
+    },
+    {
+      "label": "Stream Logistics Pricing (Verified 2026-12-25)",
+      "url": "https://www.go2stream.com/pricing/"
+    },
+    {
+      "label": "One Step GPS Pricing (Verified 2026-12-25)",
+      "url": "https://www.onestepgps.com/pricing"
+    },
+    {
+      "label": "Force Fleet Tracking Pricing (Verified 2026-12-25)",
+      "url": "https://www.forcefleettracking.com/pricing"
+    },
+    {
+      "label": "Momentum IoT Pricing (Verified 2026-12-25)",
+      "url": "https://momentumiot.com/pricing/"
+    },
+    {
+      "label": "Geoapify Pricing (Verified 2026-12-25)",
+      "url": "https://www.geoapify.com/pricing"
+    },
+    {
+      "label": "Stadia Maps Pricing (Verified 2026-12-25)",
+      "url": "https://stadiamaps.com/pricing/"
+    }
+  ]
+}
